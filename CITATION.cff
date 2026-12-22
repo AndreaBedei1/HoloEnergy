@@ -23,9 +23,9 @@ authors:
     given-names: Roberto
     affiliation: "University of Bologna"
     orcid: "https://orcid.org/0000-0002-1298-7960"
-version: 1.0.0
+version: 1.0.1
 date-released: "2026-12-22"
-doi: "10.5281/zenodo.25523602"
+doi: "10.5281/zenodo.25523601"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25523602"

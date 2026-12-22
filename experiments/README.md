@@ -52,8 +52,10 @@ the run reports (`collect_run_numbers.py` → `run_numbers.json`) and from the c
 1. Build HoloOcean 2.3.0 with the drag-units patch ([../patches](../patches),
    [../docs/holoocean_patched_build.md](../docs/holoocean_patched_build.md)) and check it:
    `python tools/check_holoocean_backend.py --binary <Holodeck.exe>` must report PASS.
-2. Use a Python 3.10 environment with HoloOcean 2.3.0, `holo_desert` 1.1.0 and HoloEnergy
+2. Use a Python 3.10 environment with HoloOcean 2.3.0, `holo_desert` and HoloEnergy
    (`results/final/environment.json` and `environment_freeze.txt` record the versions used).
+   The recorded runs used `holo_desert` 1.1.0; release 1.2.0, installed by `setup-backend`,
+   changes only its web dashboard and gives identical DESERT results.
 3. For communication runs, start the DESERT Underwater engine image of `holo_desert` as a
    separate container on a free port and pass `--port`.
 4. From a clean checkout of the recorded commit:

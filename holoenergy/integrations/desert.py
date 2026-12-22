@@ -6,7 +6,7 @@ values of ``NetworkSession.step``/``run_until``/``HoloOceanLink.sync``, or a per
 scheduling, MAC, routing, PHY decisions, delivery and latency are untouched.
 ``holo_desert`` is optional: nothing here imports it.
 
-Event schema used (holo_desert 1.1.0, DESERT observer extensions ``bridge.cc`` and
+Event schema used (holo_desert 1.1.0 and 1.2.0, DESERT observer extensions ``bridge.cc`` and
 ``optical-em.h``): ``phy_[control_]{tx,rx}_{start,end}`` with ``time`` (simulated s),
 ``node`` (numeric) or host-enriched ``node_id``, ``interface_index``, ``duration_s``,
 ``phy_bits``, ``outcome`` (receptions) and ``medium`` (``optical``/``em``; absent for

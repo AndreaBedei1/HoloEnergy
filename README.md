@@ -52,7 +52,7 @@ warning.
 | --- | --- |
 | Energy model, Python API, command line | Python 3.10–3.13, NumPy ≥ 1.24, PyYAML 6 (any OS) |
 | Native missions and web application runs | Windows 64-bit, GPU, HoloOcean 2.3.0 with the drag correction in [`patches/`](patches) |
-| Communication energy (optional) | `holo_desert` 1.1.0, DESERT Underwater 4.0 in Docker |
+| Communication energy (optional) | [`holo_desert`](https://github.com/AndreaBedei1/HoloWithDesertCommunications) 1.2.0 ([doi:10.5281/zenodo.25526110](https://doi.org/10.5281/zenodo.25526110)), DESERT Underwater 4.0 in Docker |
 
 ## Installation
 
@@ -177,7 +177,7 @@ are best used to compare configurations and missions ([verification](docs/verifi
 ## Citation and licence
 
 If you use HoloEnergy, please cite the software with its version ([CITATION.cff](CITATION.cff); release
-v1.0.0 is archived at Zenodo, [doi:10.5281/zenodo.25523602](https://doi.org/10.5281/zenodo.25523602)) and
+all versions are archived at Zenodo, [doi:10.5281/zenodo.25523601](https://doi.org/10.5281/zenodo.25523601)) and
 cite [HoloOcean](https://byu-holoocean.github.io/holoocean-docs/v2.3.0/) and
 [DESERT Underwater](https://github.com/signetlabdei/DESERT_Underwater) where you use them.
 

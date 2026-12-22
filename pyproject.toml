@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "holoenergy"
-version = "1.0.0"
+version = "1.0.1"
 description = "Evidence-aware mission-energy simulation for underwater robots in HoloOcean"
 readme = "README.md"
 license = "MIT"

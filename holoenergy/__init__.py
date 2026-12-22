@@ -1,6 +1,6 @@
 """Energy accounting for marine robot simulation, without hardware interfaces."""
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 # Imported after the version because logging uses it for run metadata.
 from .decision import assess_energy_requirement, compare_energy

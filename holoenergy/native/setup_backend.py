@@ -32,10 +32,11 @@ PATCHED_TREES = {
     "drag": "2c86274c85a4bbd956313d8ac3f9328e334d7707",
     "sonar-drag": "19bfdeeccba97e63d4b0359d81973993547db27b",
 }
-# holo_desert 1.1.0 (default branch of HoloWithDesertCommunications), pinned.
+# holo_desert 1.2.0: commit of release tag v1.2.0 of HoloWithDesertCommunications
+# (archived at Zenodo, doi:10.5281/zenodo.25526110), pinned.
 DESERT_PACKAGE = (
     "holoocean-desert @ git+https://github.com/AndreaBedei1/HoloWithDesertCommunications.git"
-    "@3bf403cfaa19fbb93b0d3c8e3110d42ea3842fa7"
+    "@10268fc2da5f63015b81915fd2afb813bf686bb7"
 )
 
 
