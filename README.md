@@ -177,7 +177,7 @@ are best used to compare configurations and missions ([verification](docs/verifi
 ## Citation and licence
 
 If you use HoloEnergy, please cite the software with its version ([CITATION.cff](CITATION.cff); release
-all versions are archived at Zenodo, [doi:10.5281/zenodo.25523601](https://doi.org/10.5281/zenodo.25523601)) and
+v1.0.1 is archived at Zenodo, [doi:10.5281/zenodo.25526745](https://doi.org/10.5281/zenodo.25526745)) and
 cite [HoloOcean](https://byu-holoocean.github.io/holoocean-docs/v2.3.0/) and
 [DESERT Underwater](https://github.com/signetlabdei/DESERT_Underwater) where you use them.
 
