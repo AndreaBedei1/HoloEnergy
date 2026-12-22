@@ -1,0 +1,20 @@
+{
+  "title": "HoloEnergy: an evidence-aware framework for mission-energy simulation of underwater robots",
+  "description": "Python framework for estimating mission energy in underwater robotics, coupling battery voltage and current limits to vehicle actuation in HoloOcean and integrating DESERT Underwater communication events. Includes configurable energy models, parameter provenance, a local web application, documented examples, and experimental verification data.",
+  "creators": [
+    {
+      "name": "Bedei, Andrea"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "upload_type": "software",
+  "keywords": [
+    "underwater robotics",
+    "mission energy",
+    "battery model",
+    "HoloOcean",
+    "DESERT Underwater",
+    "reproducibility"
+  ]
+}
