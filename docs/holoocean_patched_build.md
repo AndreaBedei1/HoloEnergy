@@ -21,7 +21,7 @@ Two separate packages are produced:
 
 | Route | Result | When to use it |
 | --- | --- | --- |
-| [Bundled HoloOcean-Research-Patches installer](../patches/installer), profile `drag` | isolated `runtime/` with the rebuilt executable, a Python environment with the HoloOcean client, a `provenance.json` receipt | recommended installation ([README](../README.md#installation)); `holoenergy setup-backend` configures HoloEnergy from the receipt |
+| [HoloOcean-Research-Patches](https://github.com/AndreaBedei1/HoloOcean-Research-Patches) installer, profile `drag` (v1.2.0 or later) | isolated `runtime/` with the rebuilt executable, a Python environment with the HoloOcean client, a `provenance.json` receipt | recommended installation ([README](../README.md#installation)); `holoenergy setup-backend` configures HoloEnergy from the receipt |
 | Same installer, profile `sonar-drag` | as above, plus the sonar-octree patch | projects that also need runtime sonar rebuilds |
 | `tools/build_patched_holoocean.py` (this document) | drag-only `patched-after` package and an unpatched `rebuilt-before` control, each with a build manifest | exact reproduction of the backend behind the published results, and the control build |
 

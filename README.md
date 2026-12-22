@@ -64,20 +64,23 @@ python -m pip install -e .
 
 **With HoloOcean (Windows).** HoloOcean 2.3.0 applies 1 % of the drag force its vehicle model
 declares ([details](docs/holoocean_backend.md)). The installer of
-[HoloOcean-Research-Patches](patches/installer) included in this repository builds a
+[HoloOcean-Research-Patches](https://github.com/AndreaBedei1/HoloOcean-Research-Patches) builds a
 corrected copy in a new folder with its own Python environment, leaving any existing installation
 untouched. It needs Git, Python 3.12, Unreal Engine 5.3, Visual Studio 2022 with the C++ desktop
 tools and HoloOcean 2.3.0 access ([HoloOcean installation guide](https://byu-holoocean.github.io/holoocean-docs/v2.3.0/usage/installation.html));
 `install.py --check` reports what is missing.
 
 ```powershell
-# 1. HoloEnergy and corrected HoloOcean backend
-git clone https://github.com/AndreaBedei1/HoloEnergy.git
-cd HoloEnergy
-py -3.12 patches/installer/install.py --check
-py -3.12 patches/installer/install.py --profile drag --output ../holoocean-drag
+# 1. Corrected HoloOcean backend
+git clone https://github.com/AndreaBedei1/HoloOcean-Research-Patches.git
+cd HoloOcean-Research-Patches; git switch --detach v1.2.0
+py -3.12 install.py --check
+py -3.12 install.py --profile drag --output ..\holoocean-drag
+cd ..
 
 # 2. HoloEnergy in the backend's Python environment
+git clone https://github.com/AndreaBedei1/HoloEnergy.git
+cd HoloEnergy
 $py = (Resolve-Path ..\holoocean-drag\.venv\Scripts\python.exe).Path
 & $py -m pip install -e .
 & $py -m holoenergy.cli setup-backend ..\holoocean-drag
