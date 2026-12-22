@@ -78,8 +78,8 @@ reproducibility metadata are described in [../docs/native_runs.md](../docs/nativ
 
 ## Portable provenance records
 
-Run summaries and reports record the git state of the checkout that produced them. From v0.4.0
-the committed copies keep the status codes of that state but not the file paths, and Windows
+Run summaries and reports record the git state of the checkout that produced them. The
+committed copies keep the status codes of that state but not the file paths, and Windows
 toolchain folders appear as `<ProgramFiles>`; numbers are unchanged.
 [`results/provenance_sanitisation.json`](results/provenance_sanitisation.json) lists, for each
 rewritten file, the SHA-256 of the original content (the value that `final_runs.json`,

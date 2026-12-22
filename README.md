@@ -1,7 +1,5 @@
 # HoloEnergy
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25521923.svg)](https://doi.org/10.5281/zenodo.25521923)
-
 [![CI](https://github.com/AndreaBedei1/HoloEnergy/actions/workflows/ci.yml/badge.svg)](https://github.com/AndreaBedei1/HoloEnergy/actions/workflows/ci.yml)
 [![Python 3.10–3.13](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)](pyproject.toml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)

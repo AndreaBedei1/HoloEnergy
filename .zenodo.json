@@ -3,7 +3,29 @@
   "description": "Python framework for estimating mission energy in underwater robotics, coupling battery voltage and current limits to vehicle actuation in HoloOcean and integrating DESERT Underwater communication events. Includes configurable energy models, parameter provenance, a local web application, documented examples, and experimental verification data.",
   "creators": [
     {
-      "name": "Bedei, Andrea"
+      "name": "Bedei, Andrea",
+      "affiliation": "University of Bologna",
+      "orcid": "0009-0006-0359-2269"
+    },
+    {
+      "name": "Bacchiani, Lorenzo",
+      "affiliation": "University of Bologna",
+      "orcid": "0000-0002-4305-7491"
+    },
+    {
+      "name": "Melis, Andrea",
+      "affiliation": "University of Bologna",
+      "orcid": "0000-0002-0101-2551"
+    },
+    {
+      "name": "Pau, Giovanni",
+      "affiliation": "University of Bologna",
+      "orcid": "0000-0003-2216-7170"
+    },
+    {
+      "name": "Girau, Roberto",
+      "affiliation": "University of Bologna",
+      "orcid": "0000-0002-1298-7960"
     }
   ],
   "license": "mit",

@@ -235,7 +235,7 @@ official binary (toolchain and sampled behaviour match the `v2.3.0` tag).
 | [`experiments/results/holoocean_backend/source_inspection.json`](../experiments/results/holoocean_backend/source_inspection.json) | source paths, hashes and line anchors of the inspected HoloOcean files |
 | [`experiments/results/native/backend`](../experiments/results/native/backend) | backend checks and build manifests of the packages used for the native results |
 | [`figures/verified_backend`](figures/verified_backend), [`figures/holoocean_drag_units.png`](figures/holoocean_drag_units.png) | figures (PNG) with their CSV, drawn by `tools/plot_verified_backend.py` and `tools/plot_holoocean_drag_audit.py` from the archived reports |
-| release asset `holoenergy_backend_logs.zip` (v0.4.0) | console logs of the campaign runs and Unreal build logs of the two packages, listed with their hashes in `archive_index.json` and in the asset's MANIFEST.json |
+| release asset `holoenergy_backend_logs.zip` (v1.0.0) | console logs of the campaign runs and Unreal build logs of the two packages, listed with their hashes in `archive_index.json` and in the asset's MANIFEST.json |
 
 ```powershell
 $py = '<HoloOcean 2.3.0 python>'

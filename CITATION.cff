@@ -5,11 +5,28 @@ title: "HoloEnergy: an evidence-aware framework for mission-energy simulation of
 authors:
   - family-names: Bedei
     given-names: Andrea
-version: 0.4.0
+    affiliation: "University of Bologna"
+    orcid: "https://orcid.org/0009-0006-0359-2269"
+  - family-names: Bacchiani
+    given-names: Lorenzo
+    affiliation: "University of Bologna"
+    orcid: "https://orcid.org/0000-0002-4305-7491"
+  - family-names: Melis
+    given-names: Andrea
+    affiliation: "University of Bologna"
+    orcid: "https://orcid.org/0000-0002-0101-2551"
+  - family-names: Pau
+    given-names: Giovanni
+    affiliation: "University of Bologna"
+    orcid: "https://orcid.org/0000-0003-2216-7170"
+  - family-names: Girau
+    given-names: Roberto
+    affiliation: "University of Bologna"
+    orcid: "https://orcid.org/0000-0002-1298-7960"
+version: 1.0.0
 date-released: "2026-12-22"
 repository-code: "https://github.com/AndreaBedei1/HoloEnergy"
 url: "https://github.com/AndreaBedei1/HoloEnergy"
-doi: "10.5281/zenodo.25521923"
 license: MIT
 abstract: >-
   Python framework that simulates the electrical energy of an underwater robot during a
