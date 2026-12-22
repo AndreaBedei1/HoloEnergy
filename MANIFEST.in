@@ -2,7 +2,8 @@ include README.md uv.lock .gitattributes
 include LICENSE NOTICE CITATION.cff
 recursive-include docs *.md
 recursive-include docs/figures *.png *.csv
-recursive-include patches *.patch *.md *.txt
+recursive-include patches *.patch *.md *.txt *.py *.json
+include patches/installer/LICENSE
 recursive-include configs *.yaml *.json
 recursive-include examples *.py
 recursive-include tools *.py
