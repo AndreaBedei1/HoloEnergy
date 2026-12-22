@@ -1,0 +1,10 @@
+# Nortek DVL 1000 (300 m). Average power is quoted for 1 Hz sampling, altitude mode, greatest pulse.
+name: dvl
+device: nortek_dvl1000_300m
+category: sensors
+simulation_sensor: DVLSensor
+includes: [dvl]
+supply_V: [12, 48]
+states:
+  ACTIVE: {evidence: nortek_dvl1000_300m.power_average}
+initial_state: ACTIVE

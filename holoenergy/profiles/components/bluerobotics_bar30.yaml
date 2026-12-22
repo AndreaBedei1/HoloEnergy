@@ -1,0 +1,12 @@
+# Blue Robotics Bar30 (MS5837-30BA based). The page gives a peak current only; ACTIVE is the arithmetic
+# upper bound 1.25 mA x 5.5 V (no power figure, no voltage for the current).
+name: depth_sensor
+device: bluerobotics_bar30
+category: sensors
+simulation_sensor: DepthSensor
+includes: [pressure]
+active_is_upper_bound: true
+supply_V: [2.5, 5.5]
+states:
+  ACTIVE: {evidence: bluerobotics_bar30.power_peak_bound}
+initial_state: ACTIVE

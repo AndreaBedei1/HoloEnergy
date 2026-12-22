@@ -1,0 +1,10 @@
+# Cerulean Tracker 650 DVL: typical power averaged over 1 s (supply voltage for the figure not stated).
+name: dvl
+device: cerulean_tracker_650
+category: sensors
+simulation_sensor: DVLSensor
+includes: [dvl]
+supply_V: [10, 30]
+states:
+  ACTIVE: {evidence: cerulean_tracker_650.power_typical}
+initial_state: ACTIVE

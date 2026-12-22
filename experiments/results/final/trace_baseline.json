@@ -1,0 +1,230 @@
+{
+  "kind": "structure comparison on the same HoloOcean traces; not an accuracy ranking",
+  "baseline": {
+    "thrust": "per-actuator applied thrust of the native 100 Hz trace",
+    "curve": "manufacturer T200 table (same profile as HoloEnergy)",
+    "voltage_V": 14.8,
+    "hotel_W": 5.75,
+    "hotel_W_by_run": {
+      "EXP6-S0-propulsion-only": 0.0
+    },
+    "payload": "scheduled sonar/lights (EXP6 S5) are not representable without a component model and are excluded from the baseline total",
+    "excludes": [
+      "battery voltage coupling",
+      "derating",
+      "converter and battery losses",
+      "component schedules",
+      "evidence grades",
+      "decisions"
+    ]
+  },
+  "control": "the same integration at the per-tick recorded bus voltage instead of 14.8 V; a ratio of 1 attributes the whole baseline difference to the bus voltage",
+  "rows": [
+    {
+      "run": "EXP3-L8-HV-headon0.2",
+      "duration_s": 90.00000000000914,
+      "mean_bus_voltage_V": 16.779563471273367,
+      "holoenergy_propulsion_Wh": 0.3459110407646189,
+      "baseline_propulsion_Wh": 0.31630888624606823,
+      "baseline_over_holoenergy_propulsion": 0.9144226375280864,
+      "control_recorded_voltage_over_holoenergy_propulsion": 1.0000000000000002,
+      "holoenergy_terminal_Wh": 0.48966104076462413,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 0.4600588862460376,
+      "baseline_over_holoenergy_total": 0.9395456202266742,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.0004614547682458663,
+        "converters": -8.388351741612289e-20
+      }
+    },
+    {
+      "run": "EXP3-L8-HV-headon0.5",
+      "duration_s": 90.00000000000914,
+      "mean_bus_voltage_V": 16.523515954725006,
+      "holoenergy_propulsion_Wh": 6.3857877528901525,
+      "baseline_propulsion_Wh": 6.108092892470169,
+      "baseline_over_holoenergy_propulsion": 0.9565136094142338,
+      "control_recorded_voltage_over_holoenergy_propulsion": 0.999999999999999,
+      "holoenergy_terminal_Wh": 6.529537752890159,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 6.251842892470139,
+      "baseline_over_holoenergy_total": 0.9574709771304861,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.08839733353492135,
+        "converters": -1.6579330501068996e-18
+      }
+    },
+    {
+      "run": "EXP3-L8-HV-headon0.8",
+      "duration_s": 90.00000000000914,
+      "mean_bus_voltage_V": 16.16503104903859,
+      "holoenergy_propulsion_Wh": 14.687129942240775,
+      "baseline_propulsion_Wh": 14.094042751877582,
+      "baseline_over_holoenergy_propulsion": 0.9596185781227787,
+      "control_recorded_voltage_over_holoenergy_propulsion": 1.0000000000000004,
+      "holoenergy_terminal_Wh": 14.830879942240779,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 14.237792751877551,
+      "baseline_over_holoenergy_total": 0.9600099796726141,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.4632016039554091,
+        "converters": -1.652998725553011e-19
+      }
+    },
+    {
+      "run": "EXP3-L8-HV-sway0.5",
+      "duration_s": 90.00000000000914,
+      "mean_bus_voltage_V": 16.469324594856722,
+      "holoenergy_propulsion_Wh": 7.637423851155791,
+      "baseline_propulsion_Wh": 7.368492343105433,
+      "baseline_over_holoenergy_propulsion": 0.9647876675052334,
+      "control_recorded_voltage_over_holoenergy_propulsion": 1.0000000000000002,
+      "holoenergy_terminal_Wh": 7.781173851155797,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 7.512242343105402,
+      "baseline_over_holoenergy_total": 0.9654381828250183,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.12662840269741168,
+        "converters": -4.1941758708061456e-20
+      }
+    },
+    {
+      "run": "EXP3-L8-HV-oblique0.5",
+      "duration_s": 90.00000000000914,
+      "mean_bus_voltage_V": 16.560010278960068,
+      "holoenergy_propulsion_Wh": 5.51980456597596,
+      "baseline_propulsion_Wh": 5.236929097194991,
+      "baseline_over_holoenergy_propulsion": 0.948752629662903,
+      "control_recorded_voltage_over_holoenergy_propulsion": 1.0000000000000002,
+      "holoenergy_terminal_Wh": 5.663554565975966,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 5.38067909719496,
+      "baseline_over_holoenergy_total": 0.9500533692249755,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.06793973437269853,
+        "converters": 7.40148683083438e-21
+      }
+    },
+    {
+      "run": "EXP3-L8-HV-heave",
+      "duration_s": 20.000000000000327,
+      "mean_bus_voltage_V": 16.78855821114361,
+      "holoenergy_propulsion_Wh": 0.0436446763828419,
+      "baseline_propulsion_Wh": 0.04304331934501507,
+      "baseline_over_holoenergy_propulsion": 0.9862215260218257,
+      "control_recorded_voltage_over_holoenergy_propulsion": 0.9999999999999997,
+      "holoenergy_terminal_Wh": 0.07558912082728719,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 0.07498776378946029,
+      "baseline_over_holoenergy_total": 0.9920443969813998,
+      "holoenergy_only_Wh": {
+        "battery_losses": 5.932287398384009e-05,
+        "converters": -1.110223024625156e-19
+      }
+    },
+    {
+      "run": "EXP5-transit-c0",
+      "duration_s": 77.00000000000249,
+      "mean_bus_voltage_V": 16.7692050145981,
+      "holoenergy_propulsion_Wh": 0.5239241062992406,
+      "baseline_propulsion_Wh": 0.503547321116902,
+      "baseline_over_holoenergy_propulsion": 0.9611073723515591,
+      "control_recorded_voltage_over_holoenergy_propulsion": 0.9999999999999993,
+      "holoenergy_terminal_Wh": 0.6469102174103561,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 0.6265334322279907,
+      "baseline_over_holoenergy_total": 0.9685013706168754,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.0014980705476117548,
+        "converters": 3.305997451106019e-19
+      }
+    },
+    {
+      "run": "EXP5-transit-c0.4",
+      "duration_s": 77.00000000000249,
+      "mean_bus_voltage_V": 16.536493818600523,
+      "holoenergy_propulsion_Wh": 5.096660952484296,
+      "baseline_propulsion_Wh": 4.893761810812606,
+      "baseline_over_holoenergy_propulsion": 0.9601897902247569,
+      "control_recorded_voltage_over_holoenergy_propulsion": 0.9999999999999994,
+      "holoenergy_terminal_Wh": 5.219647063595412,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 5.016747921923694,
+      "baseline_over_holoenergy_total": 0.9611278043899091,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.11131318260290059,
+        "converters": -7.302800339756583e-19
+      }
+    },
+    {
+      "run": "EXP5-station-c0",
+      "duration_s": 90.00000000000914,
+      "mean_bus_voltage_V": 16.79402332061575,
+      "holoenergy_propulsion_Wh": 0.0,
+      "baseline_propulsion_Wh": 0.0,
+      "baseline_over_holoenergy_propulsion": null,
+      "control_recorded_voltage_over_holoenergy_propulsion": null,
+      "holoenergy_terminal_Wh": 0.1437500000000052,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 0.14374999999996935,
+      "baseline_over_holoenergy_total": 0.9999999999997505,
+      "holoenergy_only_Wh": {
+        "battery_losses": 3.894853961031402e-05,
+        "converters": 0.0
+      }
+    },
+    {
+      "run": "EXP6-S0-propulsion-only",
+      "duration_s": 77.00000000000249,
+      "mean_bus_voltage_V": 16.714994130757763,
+      "holoenergy_propulsion_Wh": 1.640004616356524,
+      "baseline_propulsion_Wh": 1.5710143682228068,
+      "baseline_over_holoenergy_propulsion": 0.9579328939408794,
+      "control_recorded_voltage_over_holoenergy_propulsion": 1.0000000000000009,
+      "holoenergy_terminal_Wh": 1.640004616356524,
+      "baseline_hotel_W": 0.0,
+      "baseline_total_Wh": 1.5710143682228068,
+      "baseline_over_holoenergy_total": 0.9579328939408794,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.019103207179318984,
+        "converters": 0.0
+      }
+    },
+    {
+      "run": "EXP6-S5-inspection-scheduled",
+      "duration_s": 77.00000000000249,
+      "mean_bus_voltage_V": 16.691839143028485,
+      "holoenergy_propulsion_Wh": 1.6385675584984953,
+      "baseline_propulsion_Wh": 1.5710143682228068,
+      "baseline_over_holoenergy_propulsion": 0.9587730210296663,
+      "control_recorded_voltage_over_holoenergy_propulsion": 1.0000000000000004,
+      "holoenergy_terminal_Wh": 2.1163592251651275,
+      "baseline_hotel_W": 5.75,
+      "baseline_total_Wh": 1.6940004793338956,
+      "baseline_over_holoenergy_total": 0.8004314481166223,
+      "holoenergy_only_Wh": {
+        "battery_losses": 0.023851276313513407,
+        "converters": -5.147487374617689e-17
+      }
+    }
+  ],
+  "provenance": {
+    "git": {
+      "commit": "db37290ca3c30310e171cd579a19aac44764c7f7",
+      "dirty": false
+    },
+    "inputs": {
+      "experiments/results/final/native/EXP3/EXP3-L8-HV-headon0.2.summary.json": "2378c6830a0f2062147f088e47414740172d3e64ae4b15d769accffdb1aa2696",
+      "experiments/results/final/native/EXP3/EXP3-L8-HV-headon0.5.summary.json": "1ceae7312c26413b5a1779e2adacc770038324865fc606150b8683ce61b247ed",
+      "experiments/results/final/native/EXP3/EXP3-L8-HV-headon0.8.summary.json": "d290c06ef74d74e394c1da5b186394673ee4c12a6ef4a503bd6f548f77429488",
+      "experiments/results/final/native/EXP3/EXP3-L8-HV-sway0.5.summary.json": "72a1fe4df0a578dd4bdae5bf29534c711b177b797535232196d550dbd00c7699",
+      "experiments/results/final/native/EXP3/EXP3-L8-HV-oblique0.5.summary.json": "c9f22f15315de54d21002c5e9430b38596a5e52a613751da5c3ec829a2f6ba0f",
+      "experiments/results/final/native/EXP3/EXP3-L8-HV-heave.summary.json": "4c7326c69ae94f761c02d6e5a41bb1f41a8d68359bcd222aa5a868b2172e0607",
+      "experiments/results/final/native/EXP5/EXP5-transit-c0.summary.json": "26c25042b35e34a93737dbcf9c64cad0bc8dd5864e88a9235a604cba3ab104fa",
+      "experiments/results/final/native/EXP5/EXP5-transit-c0.4.summary.json": "8095b85aa1d20a228f201ab42fa8b711f1dd0187510d860fa1f33f4cf22ef9e8",
+      "experiments/results/final/native/EXP5/EXP5-station-c0.summary.json": "6d14669d0897c448e19c2b68c8936be1ca721663b5081a3bcf9b025e72e1b49a",
+      "experiments/results/final/native/EXP6/EXP6-S0-propulsion-only.summary.json": "a278ebe3ea949a1918dcf0fc2225173868ca18aad68264223e6f580f7db1b917",
+      "experiments/results/final/native/EXP6/EXP6-S5-inspection-scheduled.summary.json": "9e992fe5da5ecedb1e32bd0b47bfd9ceb11ca8766e0769732f348dfb239b5a19"
+    }
+  }
+}

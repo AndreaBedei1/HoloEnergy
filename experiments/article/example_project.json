@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "id": "p-c2517ab07070",
+ "name": "Out-and-back with acoustic modem",
+ "created": "2026-12-03T20:46:44",
+ "modified": "2026-12-03T20:46:49",
+ "variant_of": null,
+ "robot": {
+  "kind": "predefined",
+  "key": "bluerov2-heavy",
+  "derived_from": null,
+  "dynamics": null,
+  "document": {
+   "profile": "package:vehicles/bluerov2_heavy_holoocean.yaml",
+   "components": [
+    {
+     "profile": "package:components/bluerobotics_navigator.yaml"
+    },
+    {
+     "profile": "package:components/raspberry_pi_4b.yaml",
+     "initial_state": "VIDEO"
+    },
+    {
+     "profile": "package:components/bluerobotics_lowlight_usb_camera.yaml"
+    },
+    {
+     "profile": "package:components/bluerobotics_lumen.yaml",
+     "name": "light_1"
+    },
+    {
+     "profile": "package:components/bluerobotics_lumen.yaml",
+     "name": "light_2"
+    },
+    {
+     "name": "tether_interface",
+     "device": "bluerobotics_fathom_x_tether_interface",
+     "category": "auxiliaries",
+     "status": "unconfigured",
+     "states": {
+      "ACTIVE": {
+       "evidence": "bluerobotics_fathom_x.power"
+      }
+     }
+    },
+    {
+     "name": "esc_standby",
+     "device": "bluerobotics_basic_esc",
+     "category": "auxiliaries",
+     "status": "unconfigured",
+     "states": {
+      "ACTIVE": {
+       "evidence": "bluerobotics_t200.esc_idle_power"
+      }
+     }
+    },
+    {
+     "name": "modem",
+     "category": "communications",
+     "device": "evologics_s2cm_18_34_1000m",
+     "states": {
+      "TX": {
+       "evidence": "evologics_s2cm_18_34.tx_1000m"
+      },
+      "RX": {
+       "evidence": "evologics_s2cm_18_34.rx"
+      },
+      "LISTEN": {
+       "evidence": "evologics_s2cm_18_34.rx"
+      },
+      "SLEEP": {
+       "evidence": "evologics_s2cm_18_34.standby"
+      }
+     },
+     "initial_state": "LISTEN",
+     "notes": "acoustic modem",
+     "relation": "representative"
+    }
+   ]
+  }
+ },
+ "mission": {
+  "schema_version": 1,
+  "name": "out-and-back",
+  "mode": "preset",
+  "preset": "out-and-back",
+  "scenario": {
+   "mode": "create",
+   "world": "SimpleUnderwater",
+   "agent_type": "BlueROV2",
+   "agent_name": "rov0",
+   "location": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "rotation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ticks_per_sec": 100,
+   "document": null
+  },
+  "environment": {},
+  "communications": {
+   "enabled": true,
+   "modem": "modem",
+   "medium": "acoustic",
+   "host": "127.0.0.1",
+   "port": 5581,
+   "destination_m": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "message_bytes": 32,
+   "interval_s": 3.0,
+   "active_phases": [
+    "out",
+    "back"
+   ],
+   "during_piloting": true,
+   "mac": "csma_aloha",
+   "ack": false
+  },
+  "phases": [
+   {
+    "name": "descend",
+    "objective": {
+     "type": "depth",
+     "depth_change_m": 2.0,
+     "speed_m_s": 0.2
+    },
+    "transition": {
+     "type": "arrival",
+     "timeout_s": 60.0,
+     "tolerance_m": 0.5
+    },
+    "equipment": {
+     "camera": "OFF",
+     "light_1": "OFF",
+     "light_2": "OFF"
+    },
+    "offline": null
+   },
+   {
+    "name": "out",
+    "objective": {
+     "type": "transit",
+     "heading_deg": 0.0,
+     "distance_m": 25.0,
+     "speed_m_s": 0.5
+    },
+    "transition": {
+     "type": "arrival",
+     "timeout_s": 120.0,
+     "tolerance_m": 0.5
+    },
+    "equipment": {},
+    "offline": null
+   },
+   {
+    "name": "turn",
+    "objective": {
+     "type": "hold",
+     "heading_deg": 180.0
+    },
+    "transition": {
+     "type": "time",
+     "duration_s": 12.0
+    },
+    "equipment": {},
+    "offline": null
+   },
+   {
+    "name": "back",
+    "objective": {
+     "type": "return",
+     "speed_m_s": 0.5,
+     "heading_deg": 180.0
+    },
+    "transition": {
+     "type": "arrival",
+     "timeout_s": 120.0,
+     "tolerance_m": 0.5
+    },
+    "equipment": {},
+    "offline": null
+   }
+  ]
+ },
+ "simulation": {
+  "manual": {
+   "dead_zone": 0.1
+  }
+ },
+ "revision": 4
+}

@@ -1,0 +1,12 @@
+# Blueprint Subsea Oculus M1200d. The M-Series datasheet gives only the family range 10-35 W
+# (model and range dependent): ACTIVE uses the published maximum and is labelled an upper bound.
+# No HoloOcean sensor is mapped: the electrical load is modelled, the sonar measurement is not simulated.
+name: imaging_sonar_oculus
+device: blueprint_oculus_m1200d
+category: sensors
+relation: representative
+active_is_upper_bound: true
+supply_V: [18, 32]
+states:
+  ACTIVE: {evidence: blueprint_oculus_m1200d.power_range, use: value_max}
+initial_state: ACTIVE

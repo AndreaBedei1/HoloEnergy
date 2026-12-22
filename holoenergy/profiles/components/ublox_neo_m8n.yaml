@@ -1,0 +1,13 @@
+# u-blox NEO-M8N GNSS. Powers are current x 3.0 V from Table 11 (GPS+GLONASS typical, GPS-only as minimum).
+# Surface-only GNSS: keep SLEEP (backup battery current only) while submerged unless the mission says otherwise.
+name: gnss
+device: ublox_neo_m8n
+category: sensors
+simulation_sensor: GPSSensor
+supply_V: [2.7, 3.6]
+states:
+  STARTING: {evidence: ublox_neo_m8n.power_acquisition}
+  ACTIVE: {evidence: ublox_neo_m8n.power_tracking}
+  POWER_SAVE: {evidence: ublox_neo_m8n.power_save_1hz}
+  SLEEP: {evidence: ublox_neo_m8n.power_backup}
+initial_state: SLEEP

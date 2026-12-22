@@ -1,0 +1,8 @@
+# Advanced Navigation Certus OEM GNSS-aided INS: 2.64 W typical, 4.5 W maximum (record value_max).
+name: ins
+device: advancednavigation_certus_oem
+category: sensors
+supply_V: [9, 30]
+states:
+  ACTIVE: {evidence: advancednavigation_certus_oem.power_consumption}
+initial_state: ACTIVE

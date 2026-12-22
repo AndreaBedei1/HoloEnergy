@@ -1,0 +1,9 @@
+# Imagenex 852 Ultra-Miniature scanning sonar: "less than 3.6 W" is a limit (upper bound); the page intro says about 2.5 W.
+name: scanning_sonar
+device: imagenex_852
+category: sensors
+active_is_upper_bound: true
+supply_V: [9, 50]
+states:
+  ACTIVE: {evidence: imagenex_852.power_max}
+initial_state: ACTIVE

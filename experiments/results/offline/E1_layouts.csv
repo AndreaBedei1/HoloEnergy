@@ -1,0 +1,106 @@
+scenario,layout,allocation,geometry_grade,description,actuators,rank,duration_s,propulsion_energy_Wh,peak_propulsion_power_W,peak_thruster_force_N,infeasible_time_fraction,mean_wrench_residual_N
+station_0,L8-HV,redistributed,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV,pseudoinverse,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV,power_irls,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L6-STD,redistributed,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L6-STD,pseudoinverse,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L6-STD,power_irls,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L4-H45,redistributed,C,4 vectored horizontals only (layout class of Delgado-P 2026),4,3,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L4-2H2V,redistributed,D,2 stern horizontals + 2 centreline verticals (benchmark design),4,4,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-VEC30,redistributed,D,"8 thrusters, 3D-vectored (horizontals +/-20 deg, verticals tilted 30 deg outward)",8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV-a30,redistributed,D,Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV-a35,redistributed,D,Heavy with horizontal thrusters at 35 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV-a40,redistributed,D,Heavy with horizontal thrusters at 40 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV-a50,redistributed,D,Heavy with horizontal thrusters at 50 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV-a55,redistributed,D,Heavy with horizontal thrusters at 55 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0,L8-HV-a60,redistributed,D,Heavy with horizontal thrusters at 60 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.0,0.0,0.0,0.0,0.0
+station_0.2,L8-HV,redistributed,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,0.15790206817383068,26.684198320613277,3.3128491663911563,0.0,1.5062025700748901e-16
+station_0.2,L8-HV,pseudoinverse,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,0.15790206817383068,26.684198320613277,3.3128491663911563,0.0,1.5062025700748901e-16
+station_0.2,L8-HV,power_irls,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,0.15790206817383068,26.684198320613277,3.312849166391157,0.0,1.006313922609424e-15
+station_0.2,L6-STD,redistributed,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,0.1579020681738306,26.684198320613277,3.312849166391235,0.0,4.4776814957213294e-14
+station_0.2,L6-STD,pseudoinverse,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,0.1579020681738306,26.684198320613277,3.312849166391235,0.0,4.4776814957213294e-14
+station_0.2,L6-STD,power_irls,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,0.1579020681738307,26.684198320613277,3.312849166391242,0.0,1.93669761392792e-14
+station_0.2,L4-H45,redistributed,C,4 vectored horizontals only (layout class of Delgado-P 2026),4,3,30.00000000000189,0.1579020681738306,26.684198320613277,3.312849166391235,0.0,4.4776814957213294e-14
+station_0.2,L4-2H2V,redistributed,D,2 stern horizontals + 2 centreline verticals (benchmark design),4,4,30.00000000000189,0.13107313596767847,22.828747684720007,4.685076221206775,0.0,1.6414277344741494e-15
+station_0.2,L8-VEC30,redistributed,D,"8 thrusters, 3D-vectored (horizontals +/-20 deg, verticals tilted 30 deg outward)",8,6,30.00000000000189,0.20484286145814812,34.707566931803676,4.129411249033212,0.0,1.1482251356723613e-15
+station_0.2,L8-HV-a30,redistributed,D,Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.12048412437410543,21.423561385240017,2.7049300174876465,0.0,9.177843670234965e-17
+station_0.2,L8-HV-a35,redistributed,D,Heavy with horizontal thrusters at 35 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.12860327706073163,22.712215135230522,2.859710998629889,0.0,1.8030021919913764e-16
+station_0.2,L8-HV-a40,redistributed,D,Heavy with horizontal thrusters at 40 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.13895388070230252,24.37645438004286,3.057966325120326,0.0,3.75995531006389e-16
+station_0.2,L8-HV-a50,redistributed,D,Heavy with horizontal thrusters at 50 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.18330005455851828,29.382189990930705,3.644342353994263,0.0,1.4821252922888207e-15
+station_0.2,L8-HV-a55,redistributed,D,Heavy with horizontal thrusters at 55 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.21472455347272598,36.22532893624612,4.084090562551778,0.0,8.14163551391776e-17
+station_0.2,L8-HV-a60,redistributed,D,Heavy with horizontal thrusters at 60 deg (45 deg = BlueROV2),8,6,30.00000000000189,0.26214627193535694,45.657495369440014,4.685076221206775,0.0,0.0
+station_0.5,L8-HV,redistributed,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,3.120132180190863,568.6285868956535,22.096829056274657,0.0,1.2493709770448766e-15
+station_0.5,L8-HV,pseudoinverse,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,3.120132180190863,568.6285868956535,22.096829056274657,0.0,1.2493709770448766e-15
+station_0.5,L8-HV,power_irls,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,3.120132180190863,568.6285868956535,22.096829056274657,0.0,5.129795954909491e-15
+station_0.5,L6-STD,redistributed,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,3.120132180190861,568.6285868956531,22.09682905627518,0.0,2.8707358229302154e-13
+station_0.5,L6-STD,pseudoinverse,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,3.120132180190861,568.6285868956531,22.09682905627518,0.0,2.8707358229302154e-13
+station_0.5,L6-STD,power_irls,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,3.120132180190864,568.6285868956535,22.096829056275215,0.0,1.2926054331984976e-13
+station_0.5,L4-H45,redistributed,C,4 vectored horizontals only (layout class of Delgado-P 2026),4,3,30.00000000000189,3.120132180190861,568.6285868956531,22.09682905627518,0.0,2.8707358229302154e-13
+station_0.5,L4-2H2V,redistributed,D,2 stern horizontals + 2 centreline verticals (benchmark design),4,4,30.00000000000189,2.712120069598925,490.0377403606883,31.249635336823495,0.0,1.1716257593737779e-14
+station_0.5,L8-VEC30,redistributed,D,"8 thrusters, 3D-vectored (horizontals +/-20 deg, verticals tilted 30 deg outward)",8,6,30.00000000000189,3.7958792483001513,682.9364932394275,27.543328986614885,0.0,7.333996520741962e-15
+station_0.5,L8-HV-a30,redistributed,D,Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2),8,6,30.00000000000189,2.270331088753759,406.8233646241983,18.041985373792688,0.0,1.0332475615844508e-15
+station_0.5,L8-HV-a35,redistributed,D,Heavy with horizontal thrusters at 35 deg (45 deg = BlueROV2),8,6,30.00000000000189,2.4751578654683533,441.3486580139094,19.074380363628087,0.0,9.873583432332902e-16
+station_0.5,L8-HV-a40,redistributed,D,Heavy with horizontal thrusters at 40 deg (45 deg = BlueROV2),8,6,30.00000000000189,2.7471967723729116,500.5576351159175,20.396750878832478,0.0,2.747431911605772e-15
+station_0.5,L8-HV-a50,redistributed,D,Heavy with horizontal thrusters at 50 deg (45 deg = BlueROV2),8,6,30.00000000000189,3.6409514859958354,656.2966091213048,24.30790113709772,0.0,8.924341474889664e-15
+station_0.5,L8-HV-a55,redistributed,D,Heavy with horizontal thrusters at 55 deg (45 deg = BlueROV2),8,6,30.00000000000189,4.3672184583732765,785.4424805653757,27.241038296156386,0.0,7.934393882654625e-16
+station_0.5,L8-HV-a60,redistributed,D,Heavy with horizontal thrusters at 60 deg (45 deg = BlueROV2),8,6,30.00000000000189,5.42424013919785,980.0754807213766,31.249635336823495,0.0,0.0
+station_0.8,L8-HV,redistributed,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,6.086687533645262,839.6596269627646,28.529236632421153,0.0,8.881784197000569e-17
+station_0.8,L8-HV,pseudoinverse,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,6.086687533645262,839.6596269627646,28.529236632421153,0.0,8.881784197000569e-17
+station_0.8,L8-HV,power_irls,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,30.00000000000189,6.0866875336452635,839.6596269627648,28.529236632421156,0.0,9.786355266923873e-15
+station_0.8,L6-STD,redistributed,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,6.086687533645259,839.659626962764,28.52923663242183,0.0,4.451675699480759e-13
+station_0.8,L6-STD,pseudoinverse,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,6.086687533645259,839.659626962764,28.52923663242183,0.0,4.451675699480759e-13
+station_0.8,L6-STD,power_irls,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,30.00000000000189,6.086687533645264,839.6596269627655,28.52923663242151,0.0,1.942178131027124e-13
+station_0.8,L4-H45,redistributed,C,4 vectored horizontals only (layout class of Delgado-P 2026),4,3,30.00000000000189,6.086687533645259,839.659626962764,28.52923663242183,0.0,4.451675699480759e-13
+station_0.8,L4-2H2V,redistributed,D,2 stern horizontals + 2 centreline verticals (benchmark design),4,4,30.00000000000189,4.312650453637213,579.6474259774375,34.488516791,0.8163333333333473,9.230914600633174
+station_0.8,L8-VEC30,redistributed,D,"8 thrusters, 3D-vectored (horizontals +/-20 deg, verticals tilted 30 deg outward)",8,6,30.00000000000189,7.266509956000863,998.0635047262059,34.488516791,0.0,0.559296412222775
+station_0.8,L8-HV-a30,redistributed,D,Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2),8,6,30.00000000000189,4.4041654022723735,608.0996519056334,23.294024166849905,0.0,1.243449787580074e-16
+station_0.8,L8-HV-a35,redistributed,D,Heavy with horizontal thrusters at 35 deg (45 deg = BlueROV2),8,6,30.00000000000189,4.800620793615707,662.0358276816785,24.626950302456518,0.0,8.289665250533855e-17
+station_0.8,L8-HV-a40,redistributed,D,Heavy with horizontal thrusters at 40 deg (45 deg = BlueROV2),8,6,30.00000000000189,5.3331254022450745,735.6876055788873,26.33426410969665,0.0,3.376262232753454e-15
+station_0.8,L8-HV-a50,redistributed,D,Heavy with horizontal thrusters at 50 deg (45 deg = BlueROV2),8,6,30.00000000000189,7.113815641565674,981.6164682560832,31.383953861055755,0.0,1.4030724842912243e-14
+station_0.8,L8-HV-a55,redistributed,D,Heavy with horizontal thrusters at 55 deg (45 deg = BlueROV2),8,6,30.00000000000189,8.45079714448499,1159.294851954875,34.488516791,0.7863333333333499,1.0828592377968194
+station_0.8,L8-HV-a60,redistributed,D,Heavy with horizontal thrusters at 60 deg (45 deg = BlueROV2),8,6,30.00000000000189,8.625300907274426,1159.294851954875,34.488516791,0.8163333333333473,9.230914600633161
+mission_0,L8-HV,redistributed,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,0.5143077556056094,60.23514293619422,6.663420609234423,0.0,2.3112352197494326e-16
+mission_0,L8-HV,pseudoinverse,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,0.5143077556056094,60.23514293619422,6.663420609234423,0.0,2.3112352197494326e-16
+mission_0,L8-HV,power_irls,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,0.5139527201576278,60.2351429361942,6.663420609234422,0.0,2.079570684314478e-15
+mission_0,L6-STD,redistributed,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,0.5143086139764111,60.23514293619415,6.663420609234581,0.0,7.983083606712555e-07
+mission_0,L6-STD,pseudoinverse,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,0.5143086139764111,60.23514293619415,6.663420609234581,0.0,7.983083606712555e-07
+mission_0,L6-STD,power_irls,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,0.5139535769788698,60.23514293619424,6.663420609234446,0.0,7.983083442709887e-07
+mission_0,L4-H45,redistributed,C,4 vectored horizontals only (layout class of Delgado-P 2026),4,3,66.99999999999737,0.5143066734702451,60.23514293619415,6.663420609234581,0.0,6.3420369629454095e-06
+mission_0,L4-2H2V,redistributed,D,2 stern horizontals + 2 centreline verticals (benchmark design),4,4,66.99999999999737,0.4394887429428563,51.37861847109865,9.423499797375712,0.06119402985073803,0.07030369758673995
+mission_0,L8-VEC30,redistributed,D,"8 thrusters, 3D-vectored (horizontals +/-20 deg, verticals tilted 30 deg outward)",8,6,66.99999999999737,0.6625032935284434,77.06367226646452,8.30584268670066,0.0,1.5902356440083095e-15
+mission_0,L8-HV-a30,redistributed,D,Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2),8,6,66.99999999999737,0.37816123048599376,44.365235249151404,5.440660144723251,0.0,2.7425919366644483e-16
+mission_0,L8-HV-a35,redistributed,D,Heavy with horizontal thrusters at 35 deg (45 deg = BlueROV2),8,6,66.99999999999737,0.4152572456211759,49.37540188753797,5.751984544917501,0.0,3.584704426088865e-16
+mission_0,L8-HV-a40,redistributed,D,Heavy with horizontal thrusters at 40 deg (45 deg = BlueROV2),8,6,66.99999999999737,0.46044872647511026,53.15179547549195,6.150752663257753,0.0,6.462748814447892e-16
+mission_0,L8-HV-a50,redistributed,D,Heavy with horizontal thrusters at 50 deg (45 deg = BlueROV2),8,6,66.99999999999737,0.59330224353694,68.54559112970566,7.3301815835958335,0.0,1.949024802788756e-15
+mission_0,L8-HV-a55,redistributed,D,Heavy with horizontal thrusters at 55 deg (45 deg = BlueROV2),8,6,66.99999999999737,0.7057914709778307,83.45199219733149,8.214685262635378,0.0,4.989498205952752e-16
+mission_0,L8-HV-a60,redistributed,D,Heavy with horizontal thrusters at 60 deg (45 deg = BlueROV2),8,6,66.99999999999737,0.8748779017617878,102.7572369421973,9.423499797375712,0.0,5.018885207519147e-16
+mission_0.2,L8-HV,redistributed,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,1.4909010237881717,299.4695761602604,18.332890996961716,0.0,1.039690998717865e-15
+mission_0.2,L8-HV,pseudoinverse,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,1.4909010237881717,299.4695761602604,18.332890996961716,0.0,1.039690998717865e-15
+mission_0.2,L8-HV,power_irls,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,1.4908822388534728,299.46957687718674,18.332890996933237,0.0,5.436288025137772e-15
+mission_0.2,L6-STD,redistributed,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,1.4909019297059884,299.46959597665074,18.332890996961257,0.0,7.692116917337206e-07
+mission_0.2,L6-STD,pseudoinverse,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,1.4909019297059884,299.46959597665074,18.332890996961257,0.0,7.692116917337206e-07
+mission_0.2,L6-STD,power_irls,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,1.4908831427623623,299.46959597665074,18.33289099695569,0.0,7.69211686346362e-07
+mission_0.2,L4-H45,redistributed,C,4 vectored horizontals only (layout class of Delgado-P 2026),4,3,66.99999999999737,1.4908999208739053,299.46955442282797,18.332890996961257,0.0,1.1820872438771816e-05
+mission_0.2,L4-2H2V,redistributed,D,2 stern horizontals + 2 centreline verticals (benchmark design),4,4,66.99999999999737,1.2528862805848897,255.6547131612514,25.921644025759328,0.12238805970147877,0.6998951734957853
+mission_0.2,L8-VEC30,redistributed,D,"8 thrusters, 3D-vectored (horizontals +/-20 deg, verticals tilted 30 deg outward)",8,6,66.99999999999737,1.8789765923524089,373.5629985996175,22.843504574128776,0.0,3.1163319303187656e-15
+mission_0.2,L8-HV-a30,redistributed,D,Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2),8,6,66.99999999999737,1.1049531508169055,221.09599634142293,14.970847385078875,0.0,7.11140443484832e-16
+mission_0.2,L8-HV-a35,redistributed,D,Heavy with horizontal thrusters at 35 deg (45 deg = BlueROV2),8,6,66.99999999999737,1.1974661985057078,241.81835973076397,15.826582632726204,0.0,9.187075981425628e-16
+mission_0.2,L8-HV-a40,redistributed,D,Heavy with horizontal thrusters at 40 deg (45 deg = BlueROV2),8,6,66.99999999999737,1.3250094580591962,268.47022735329716,16.9230246046239,0.0,1.6554375904921772e-15
+mission_0.2,L8-HV-a50,redistributed,D,Heavy with horizontal thrusters at 50 deg (45 deg = BlueROV2),8,6,66.99999999999737,1.721178869113515,348.9554422462622,20.16670941708637,0.0,3.4255000824303197e-15
+mission_0.2,L8-HV-a55,redistributed,D,Heavy with horizontal thrusters at 55 deg (45 deg = BlueROV2),8,6,66.99999999999737,2.0455202882571086,414.44188449390873,22.59954264604619,0.0,1.6184151796003138e-15
+mission_0.2,L8-HV-a60,redistributed,D,Heavy with horizontal thrusters at 60 deg (45 deg = BlueROV2),8,6,66.99999999999737,2.5170295312478568,511.30942251234495,25.924518496869307,0.0,1.5529717702226033e-15
+mission_0.4,L8-HV,redistributed,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,3.836601495410149,511.04233415853247,26.07505043981011,0.0,1.5449446608851196e-15
+mission_0.4,L8-HV,pseudoinverse,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,3.836601495410149,511.04233415853247,26.07505043981011,0.0,1.5449446608851196e-15
+mission_0.4,L8-HV,power_irls,A,"BlueROV2 Heavy, HoloOcean 2.3.0 geometry (exact for the simulator)",8,6,66.99999999999737,3.836485391936251,511.042341106007,26.075050563850002,0.0,1.07731536003448e-14
+mission_0.4,L6-STD,redistributed,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,3.8366022004125595,511.0423333902399,26.075050439810727,0.0,7.927993742958794e-07
+mission_0.4,L6-STD,pseudoinverse,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,3.8366022004125595,511.0423333902399,26.075050439810727,0.0,7.927993742958794e-07
+mission_0.4,L6-STD,power_irls,C,"BlueROV2 Standard: role-exact, vertical y from the 2D drawing, x proxy",6,5,66.99999999999737,3.8364860947393824,511.04233339024256,26.0750505372427,0.0,7.927993623466076e-07
+mission_0.4,L4-H45,redistributed,C,4 vectored horizontals only (layout class of Delgado-P 2026),4,3,66.99999999999737,3.8366001327844446,511.04228889044504,26.075050439810727,0.0,2.79938255661554e-05
+mission_0.4,L4-2H2V,redistributed,D,2 stern horizontals + 2 centreline verticals (benchmark design),4,4,66.99999999999737,3.1376475374132804,430.5106442719357,36.86664736265255,0.13283582089550855,2.523302525785362
+mission_0.4,L8-VEC30,redistributed,D,"8 thrusters, 3D-vectored (horizontals +/-20 deg, verticals tilted 30 deg outward)",8,6,66.99999999999737,4.839064787292793,634.6920839880785,32.48733687075654,0.0,6.46403524067418e-15
+mission_0.4,L8-HV-a30,redistributed,D,Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2),8,6,66.99999999999737,3.004045040290905,373.82318495188866,22.278170648232326,0.0,1.603572931311194e-15
+mission_0.4,L8-HV-a35,redistributed,D,Heavy with horizontal thrusters at 35 deg (45 deg = BlueROV2),8,6,66.99999999999737,3.1817027885078595,409.8225372114676,22.510816026227957,0.0,1.7726358895446236e-15
+mission_0.4,L8-HV-a40,redistributed,D,Heavy with horizontal thrusters at 40 deg (45 deg = BlueROV2),8,6,66.99999999999737,3.4451723567082677,449.8889920660636,24.070029116658702,0.0,2.903431252614793e-15
+mission_0.4,L8-HV-a50,redistributed,D,Heavy with horizontal thrusters at 50 deg (45 deg = BlueROV2),8,6,66.99999999999737,4.416155559775905,595.7354066477043,28.683062883211527,0.0,7.158181357899283e-15
+mission_0.4,L8-HV-a55,redistributed,D,Heavy with horizontal thrusters at 55 deg (45 deg = BlueROV2),8,6,66.99999999999737,5.212694872658574,702.8456806813119,32.14303834374825,0.0,2.5542245465685824e-15
+mission_0.4,L8-HV-a60,redistributed,D,Heavy with horizontal thrusters at 60 deg (45 deg = BlueROV2),8,6,66.99999999999737,6.365056052340261,861.0212448123689,36.87186769629733,0.0,2.8855735304110713e-15

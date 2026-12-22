@@ -1,0 +1,10 @@
+# Blue Robotics Newton gripper: only a 6 A peak current over 9-18 V is published. ACTUATING is the
+# arithmetic bound 6 A x 18 V (peak, intermittent); holding, stall and no-load power are not published.
+name: gripper
+device: bluerobotics_newton_gripper
+category: auxiliaries
+active_is_upper_bound: true
+supply_V: [9, 18]
+states:
+  ACTUATING: {evidence: bluerobotics_newton_gripper.power_peak_bound}
+initial_state: OFF

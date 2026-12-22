@@ -1,0 +1,9 @@
+# Audit fingerprints identify exact captured bytes on every checkout platform.
+experiments/results/holoocean_backend/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Unified diff markers before source tabs are meaningful patch syntax.
+patches/holoocean-2.3-drag-units.patch text eol=lf -whitespace
+# All archived results: exact captured bytes (their SHA-256 are recorded in manifests).
+experiments/results/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Proposed upstream diff for the unreleased develop branch, same rules.
+patches/holoocean-develop-drag-units.patch text eol=lf -whitespace

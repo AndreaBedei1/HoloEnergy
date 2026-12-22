@@ -1,0 +1,919 @@
+{
+ "description": "Wall-clock overhead of HoloEnergy on a native HoloOcean simulation.",
+ "scenario": {
+  "name": "HoloEnergy-overhead-benchmark",
+  "package_name": "Ocean",
+  "world": "SimpleUnderwater",
+  "main_agent": "rov0",
+  "agents": [
+   {
+    "agent_name": "rov0",
+    "agent_type": "BlueROV2",
+    "control_scheme": 0,
+    "location": [
+     0.0,
+     0.0,
+     -5.0
+    ],
+    "rotation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sensors": [
+     {
+      "sensor_type": "PoseSensor"
+     },
+     {
+      "sensor_type": "VelocitySensor"
+     },
+     {
+      "sensor_type": "DynamicsSensor"
+     }
+    ]
+   }
+  ]
+ },
+ "dt_s": 0.01,
+ "ticks_per_run": 3200,
+ "warmup_ticks": 200,
+ "repetitions": 3,
+ "per_run": {
+  "holoocean": [
+   {
+    "ticks": 3000,
+    "mean_ms": 35.262970999795165,
+    "median_ms": 30.73224998661317,
+    "p95_ms": 76.1773000122048,
+    "stdev_ms": 22.68425240935403,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 35.23001640020326,
+     "median_ms": 30.69010001490824,
+     "p95_ms": 76.15430001169443,
+     "stdev_ms": 22.68475021077783
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 0.03295459959190339,
+     "median_ms": 0.020899984519928694,
+     "p95_ms": 0.032400013878941536,
+     "stdev_ms": 0.15409226958032232
+    }
+   },
+   {
+    "ticks": 3000,
+    "mean_ms": 31.184566799958702,
+    "median_ms": 25.487199978670105,
+    "p95_ms": 61.876699968706816,
+    "stdev_ms": 21.709305434460454,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 31.15221163323925,
+     "median_ms": 25.387549976585433,
+     "p95_ms": 61.85970001388341,
+     "stdev_ms": 21.710339230634926
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 0.0323551667194503,
+     "median_ms": 0.020599982235580683,
+     "p95_ms": 0.03130006371065974,
+     "stdev_ms": 0.2430099927589438
+    }
+   },
+   {
+    "ticks": 3000,
+    "mean_ms": 35.31182879956517,
+    "median_ms": 33.316750021185726,
+    "p95_ms": 69.52999997884035,
+    "stdev_ms": 19.905203517089713,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 35.28372223424958,
+     "median_ms": 33.2975999917835,
+     "p95_ms": 69.50720003806055,
+     "stdev_ms": 19.905833261250052
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 0.028106565315586824,
+     "median_ms": 0.020900042727589607,
+     "p95_ms": 0.033999967854470015,
+     "stdev_ms": 0.07968394044015509
+    }
+   }
+  ],
+  "holoocean+holoenergy": [
+   {
+    "ticks": 3000,
+    "mean_ms": 46.346897999212764,
+    "median_ms": 41.83964998810552,
+    "p95_ms": 89.9026999832131,
+    "stdev_ms": 26.612271729776552,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 40.20838543396288,
+     "median_ms": 36.809599987464026,
+     "p95_ms": 78.20699998410419,
+     "stdev_ms": 24.7687161151479
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 6.138512565249887,
+     "median_ms": 4.106349981157109,
+     "p95_ms": 8.142000006046146,
+     "stdev_ms": 11.82569116315979
+    }
+   },
+   {
+    "ticks": 3000,
+    "mean_ms": 46.3810154000336,
+    "median_ms": 42.39514999790117,
+    "p95_ms": 84.6095000160858,
+    "stdev_ms": 23.82742941906836,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 40.55820466717705,
+     "median_ms": 37.64274998684414,
+     "p95_ms": 75.36590000381693,
+     "stdev_ms": 21.969717183735415
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 5.822810732856548,
+     "median_ms": 3.9232500130310655,
+     "p95_ms": 7.69550004042685,
+     "stdev_ms": 12.371604974445795
+    }
+   },
+   {
+    "ticks": 3000,
+    "mean_ms": 32.212277433582734,
+    "median_ms": 29.32305002468638,
+    "p95_ms": 59.63020003400743,
+    "stdev_ms": 23.933169479070987,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 26.321727533708327,
+     "median_ms": 24.79105000384152,
+     "p95_ms": 53.260100015904754,
+     "stdev_ms": 21.09105900929271
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 5.890549899874411,
+     "median_ms": 3.8576500373892486,
+     "p95_ms": 10.16240002354607,
+     "stdev_ms": 13.387270611148177
+    }
+   }
+  ],
+  "holoocean+holoenergy+log": [
+   {
+    "ticks": 3000,
+    "mean_ms": 29.953543665993493,
+    "median_ms": 22.39095000550151,
+    "p95_ms": 61.70990003738552,
+    "stdev_ms": 25.515861622005605,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 23.576194466770783,
+     "median_ms": 17.092399997636676,
+     "p95_ms": 54.480699996929616,
+     "stdev_ms": 18.923851983251996
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 6.377349199222711,
+     "median_ms": 4.408450011396781,
+     "p95_ms": 9.709999954793602,
+     "stdev_ms": 17.74080595616269
+    }
+   },
+   {
+    "ticks": 3000,
+    "mean_ms": 45.11488219977279,
+    "median_ms": 41.901049989974126,
+    "p95_ms": 84.7032000310719,
+    "stdev_ms": 25.140091802139576,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 39.65184066609557,
+     "median_ms": 37.086700031068176,
+     "p95_ms": 76.71169994864613,
+     "stdev_ms": 24.494262522223757
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 5.463041533677218,
+     "median_ms": 4.234749998431653,
+     "p95_ms": 7.769500021822751,
+     "stdev_ms": 7.9088410862128
+    }
+   },
+   {
+    "ticks": 3000,
+    "mean_ms": 46.51328833337175,
+    "median_ms": 42.03715000767261,
+    "p95_ms": 85.66300000529736,
+    "stdev_ms": 24.304121778091286,
+    "simulator_step": {
+     "ticks": 3000,
+     "mean_ms": 40.340575599732496,
+     "median_ms": 37.0835000067018,
+     "p95_ms": 76.27900002989918,
+     "stdev_ms": 22.107818819405
+    },
+    "outside_simulator": {
+     "ticks": 3000,
+     "mean_ms": 6.172712733639249,
+     "median_ms": 4.242100025294349,
+     "p95_ms": 8.222400036174804,
+     "stdev_ms": 12.713162173672897
+    }
+   }
+  ]
+ },
+ "median_of_run_medians_ms": {
+  "holoocean": 30.73224998661317,
+  "holoocean+holoenergy": 41.83964998810552,
+  "holoocean+holoenergy+log": 41.901049989974126
+ },
+ "time_outside_simulator_step_ms": {
+  "holoocean": {
+   "median_ms": 0.020899984519928694,
+   "mean_ms": 0.0323551667194503,
+   "p95_ms": 0.032400013878941536
+  },
+  "holoocean+holoenergy": {
+   "median_ms": 3.9232500130310655,
+   "mean_ms": 5.890549899874411,
+   "p95_ms": 8.142000006046146
+  },
+  "holoocean+holoenergy+log": {
+   "median_ms": 4.242100025294349,
+   "mean_ms": 6.172712733639249,
+   "p95_ms": 8.222400036174804
+  }
+ },
+ "simulator_step_median_ms_all_arms": 33.2975999917835,
+ "holoenergy_share_of_tick": {
+  "holoocean+holoenergy": 0.13244710714736838,
+  "holoocean+holoenergy+log": 0.13270858618719786
+ },
+ "overhead_vs_holoocean": {
+  "holoocean+holoenergy": {
+   "added_ms_per_tick": 11.107400001492351,
+   "relative": 0.36142488774270304
+  },
+  "holoocean+holoenergy+log": {
+   "added_ms_per_tick": 11.168800003360957,
+   "relative": 0.3634227890319139
+  }
+ },
+ "real_time_factor_at_dt": {
+  "holoocean": 0.32539107954529706,
+  "holoocean+holoenergy": 0.23900773555330584,
+  "holoocean+holoenergy+log": 0.23865750386667517
+ },
+ "energy_summary_first_run": {
+  "holoocean+holoenergy": {
+   "run_id": "7880019e-d9a7-4a4c-a2b3-daa52ebbe751",
+   "episode": 0,
+   "duration_s": 32.0000000000022,
+   "terminal_energy_Wh": 1.9955028167086177,
+   "total_ocv_work_Wh": 2.0639664856897855,
+   "category_energy_Wh": {
+    "propulsion": 1.787107754980229,
+    "sensors": 0.05422222222222218,
+    "compute": 0.0,
+    "communications": 0.0,
+    "auxiliaries": 0.13333333333332698,
+    "converters": 0.020839506172839615,
+    "battery_losses": 0.06846366898116782
+   },
+   "category_percent_of_ocv_work": {
+    "propulsion": 86.58608399753017,
+    "sensors": 2.6270883077881426,
+    "compute": 0.0,
+    "communications": 0.0,
+    "auxiliaries": 6.460053215872179,
+    "converters": 1.0096823915178532,
+    "battery_losses": 3.317092087291669
+   },
+   "device_energy_Wh": {
+    "T1": 0.21953502075507747,
+    "T2": 0.22262710563788837,
+    "T3": 0.22521327321224022,
+    "T4": 0.22359606764982265,
+    "T5": 0.2200163167080911,
+    "T6": 0.22155977396199628,
+    "T7": 0.22689749448146623,
+    "T8": 0.22766270257364465,
+    "Camera": 0.009777777777777412,
+    "ImagingSonar": 0.044444444444446465,
+    "hotel_constant": 0.13333333333332698
+   },
+   "device_state_energy_Wh": {
+    "Camera": {
+     "ACTIVE": 0.009777777777777412
+    },
+    "ImagingSonar": {
+     "ACTIVE": 0.044444444444446465
+    },
+    "hotel_constant": {
+     "ACTIVE": 0.13333333333332698
+    },
+    "T1": {
+     "THRUST": 0.21953502075507747
+    },
+    "T2": {
+     "THRUST": 0.22262710563788837
+    },
+    "T3": {
+     "THRUST": 0.22521327321224022
+    },
+    "T4": {
+     "THRUST": 0.22359606764982265
+    },
+    "T5": {
+     "THRUST": 0.2200163167080911
+    },
+    "T6": {
+     "THRUST": 0.22155977396199628
+    },
+    "T7": {
+     "THRUST": 0.22689749448146623
+    },
+    "T8": {
+     "THRUST": 0.22766270257364465
+    }
+   },
+   "phases": {
+    "unmarked": {
+     "duration_s": 32.0000000000022,
+     "terminal_energy_Wh": 1.995502816708627,
+     "battery_losses_Wh": 0.06846366898116782
+    }
+   },
+   "endurance_estimates": {
+    "instantaneous_s": 4050.504967818708,
+    "rolling_average_s": 4244.681103375385,
+    "rolling_window_s": 60.0,
+    "observed_window_s": 32.0000000000022,
+    "basis": "remaining OCV work upper bound / terminal power",
+    "interpretation": "instantaneous / rolling-average estimate; not a mission prediction"
+   },
+   "evidence": {
+    "energy_Wh": {
+     "A": 0.0,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 2.063966485689785
+    },
+    "share_percent": {
+     "A": 0.0,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 100.0
+    },
+    "total_Wh": 2.063966485689785,
+    "definition": "Share of predicted energy whose electrical power model parameters carry each evidence grade; vehicle hydrodynamics are simulator-owned and excluded.",
+    "upper_bound_energy_Wh": 0.0,
+    "upper_bound_share_percent": 0.0,
+    "proxy_energy_Wh": 0.0,
+    "voltage_dependence": {
+     "bus_voltage": "L1 OCV(SOC) - I R",
+     "ocv_record": null,
+     "ocv_grade": "D",
+     "voltage_dependent_energy_Wh": 1.8555714239613947,
+     "note": "propulsion and battery-loss energy depend on the bus voltage; the OCV curve is a placeholder (grade D)"
+    },
+    "proxy_share_percent": 0.0,
+    "stale_evidence_links": [],
+    "upper_bound_meaning": "energy computed from published maxima/upper bounds: the true value is expected to be lower, so these shares bias the prediction upward",
+    "propulsion_record": null,
+    "actuator_records": {
+     "T1": null,
+     "T2": null,
+     "T3": null,
+     "T4": null,
+     "T5": null,
+     "T6": null,
+     "T7": null,
+     "T8": null
+    },
+    "actuator_grades": {
+     "T1": "D",
+     "T2": "D",
+     "T3": "D",
+     "T4": "D",
+     "T5": "D",
+     "T6": "D",
+     "T7": "D",
+     "T8": "D"
+    },
+    "battery_loss_record": null,
+    "vehicle_relation": null,
+    "unconfigured_components": [],
+    "legacy_components_without_evidence": [
+     "Camera",
+     "ImagingSonar"
+    ],
+    "double_counting_warnings": [],
+    "excluded_from_coverage": "vehicle hydrodynamics (simulator-owned, not validated) and unconfigured loads",
+    "dynamics_evidence": {
+     "source": "unsupported",
+     "records": [],
+     "external_consistency": "not_assessed",
+     "validation": "absent",
+     "notes": null,
+     "dependent_energy_Wh": 1.787107754980227,
+     "dependent_share_percent": 86.5860839975301,
+     "meaning": "energy whose value follows the dynamics model (the thrust demand); the grade shares above describe the electrical models only"
+    },
+    "scientific_warnings": [
+     {
+      "kind": "grade_D",
+      "subject": "Camera",
+      "states": [
+       "ACTIVE"
+      ],
+      "energy_Wh": 0.009777777777777412,
+      "share_percent": 0.4737372358306314,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "ImagingSonar",
+      "states": [
+       "ACTIVE"
+      ],
+      "energy_Wh": 0.044444444444446465,
+      "share_percent": 2.153351071957594,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T1",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.21953502075507747,
+      "share_percent": 10.636559376191038,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T2",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22262710563788837,
+      "share_percent": 10.786372122873185,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T3",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22521327321224022,
+      "share_percent": 10.911672974039263,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T4",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22359606764982265,
+      "share_percent": 10.833318719082593,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T5",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.2200163167080911,
+      "share_percent": 10.659878357208928,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T6",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22155977396199628,
+      "share_percent": 10.734659477183817,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T7",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22689749448146623,
+      "share_percent": 10.993274166738045,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T8",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22766270257364465,
+      "share_percent": 11.030348804213212,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "hotel_constant",
+      "states": [
+       "ACTIVE"
+      ],
+      "energy_Wh": 0.13333333333332698,
+      "share_percent": 6.46005321587218,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "battery_losses",
+      "states": [],
+      "energy_Wh": 0.06846366898116782,
+      "share_percent": 3.31709208729167,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "converters",
+      "states": [],
+      "energy_Wh": 0.020839506172839615,
+      "share_percent": 1.0096823915178534,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "battery OCV curve",
+      "states": [],
+      "energy_Wh": null,
+      "share_percent": null,
+      "effect": "bus voltage, and through it propulsion power and battery loss, follow a placeholder OCV curve"
+     },
+     {
+      "kind": "conversion_unverified",
+      "subject": "payload rail",
+      "states": [],
+      "energy_Wh": 0.05422222222222388,
+      "share_percent": 2.627088307788225,
+      "effect": "payload rail efficiency 0.9 has no evidence: conversion loss is not modelled from evidence and the energy of its loads is a lower bound"
+     },
+     {
+      "kind": "conversion_unverified",
+      "subject": "hotel rail",
+      "states": [],
+      "energy_Wh": 0.13333333333332698,
+      "share_percent": 6.46005321587218,
+      "effect": "hotel rail efficiency 0.9 has no evidence: conversion loss is not modelled from evidence and the energy of its loads is a lower bound"
+     }
+    ]
+   },
+   "evidence_kind": "configured simulation; physical validation not implied"
+  },
+  "holoocean+holoenergy+log": {
+   "run_id": "8cd554b5-6545-4d16-bba9-ba9beab884d8",
+   "episode": 0,
+   "duration_s": 32.0000000000022,
+   "terminal_energy_Wh": 1.9955028167086177,
+   "total_ocv_work_Wh": 2.0639664856897855,
+   "category_energy_Wh": {
+    "propulsion": 1.787107754980229,
+    "sensors": 0.05422222222222218,
+    "compute": 0.0,
+    "communications": 0.0,
+    "auxiliaries": 0.13333333333332698,
+    "converters": 0.020839506172839615,
+    "battery_losses": 0.06846366898116782
+   },
+   "category_percent_of_ocv_work": {
+    "propulsion": 86.58608399753017,
+    "sensors": 2.6270883077881426,
+    "compute": 0.0,
+    "communications": 0.0,
+    "auxiliaries": 6.460053215872179,
+    "converters": 1.0096823915178532,
+    "battery_losses": 3.317092087291669
+   },
+   "device_energy_Wh": {
+    "T1": 0.21953502075507747,
+    "T2": 0.22262710563788837,
+    "T3": 0.22521327321224022,
+    "T4": 0.22359606764982265,
+    "T5": 0.2200163167080911,
+    "T6": 0.22155977396199628,
+    "T7": 0.22689749448146623,
+    "T8": 0.22766270257364465,
+    "Camera": 0.009777777777777412,
+    "ImagingSonar": 0.044444444444446465,
+    "hotel_constant": 0.13333333333332698
+   },
+   "device_state_energy_Wh": {
+    "Camera": {
+     "ACTIVE": 0.009777777777777412
+    },
+    "ImagingSonar": {
+     "ACTIVE": 0.044444444444446465
+    },
+    "hotel_constant": {
+     "ACTIVE": 0.13333333333332698
+    },
+    "T1": {
+     "THRUST": 0.21953502075507747
+    },
+    "T2": {
+     "THRUST": 0.22262710563788837
+    },
+    "T3": {
+     "THRUST": 0.22521327321224022
+    },
+    "T4": {
+     "THRUST": 0.22359606764982265
+    },
+    "T5": {
+     "THRUST": 0.2200163167080911
+    },
+    "T6": {
+     "THRUST": 0.22155977396199628
+    },
+    "T7": {
+     "THRUST": 0.22689749448146623
+    },
+    "T8": {
+     "THRUST": 0.22766270257364465
+    }
+   },
+   "phases": {
+    "unmarked": {
+     "duration_s": 32.0000000000022,
+     "terminal_energy_Wh": 1.995502816708627,
+     "battery_losses_Wh": 0.06846366898116782
+    }
+   },
+   "endurance_estimates": {
+    "instantaneous_s": 4050.504967818708,
+    "rolling_average_s": 4244.681103375385,
+    "rolling_window_s": 60.0,
+    "observed_window_s": 32.0000000000022,
+    "basis": "remaining OCV work upper bound / terminal power",
+    "interpretation": "instantaneous / rolling-average estimate; not a mission prediction"
+   },
+   "evidence": {
+    "energy_Wh": {
+     "A": 0.0,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 2.063966485689785
+    },
+    "share_percent": {
+     "A": 0.0,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 100.0
+    },
+    "total_Wh": 2.063966485689785,
+    "definition": "Share of predicted energy whose electrical power model parameters carry each evidence grade; vehicle hydrodynamics are simulator-owned and excluded.",
+    "upper_bound_energy_Wh": 0.0,
+    "upper_bound_share_percent": 0.0,
+    "proxy_energy_Wh": 0.0,
+    "voltage_dependence": {
+     "bus_voltage": "L1 OCV(SOC) - I R",
+     "ocv_record": null,
+     "ocv_grade": "D",
+     "voltage_dependent_energy_Wh": 1.8555714239613947,
+     "note": "propulsion and battery-loss energy depend on the bus voltage; the OCV curve is a placeholder (grade D)"
+    },
+    "proxy_share_percent": 0.0,
+    "stale_evidence_links": [],
+    "upper_bound_meaning": "energy computed from published maxima/upper bounds: the true value is expected to be lower, so these shares bias the prediction upward",
+    "propulsion_record": null,
+    "actuator_records": {
+     "T1": null,
+     "T2": null,
+     "T3": null,
+     "T4": null,
+     "T5": null,
+     "T6": null,
+     "T7": null,
+     "T8": null
+    },
+    "actuator_grades": {
+     "T1": "D",
+     "T2": "D",
+     "T3": "D",
+     "T4": "D",
+     "T5": "D",
+     "T6": "D",
+     "T7": "D",
+     "T8": "D"
+    },
+    "battery_loss_record": null,
+    "vehicle_relation": null,
+    "unconfigured_components": [],
+    "legacy_components_without_evidence": [
+     "Camera",
+     "ImagingSonar"
+    ],
+    "double_counting_warnings": [],
+    "excluded_from_coverage": "vehicle hydrodynamics (simulator-owned, not validated) and unconfigured loads",
+    "dynamics_evidence": {
+     "source": "unsupported",
+     "records": [],
+     "external_consistency": "not_assessed",
+     "validation": "absent",
+     "notes": null,
+     "dependent_energy_Wh": 1.787107754980227,
+     "dependent_share_percent": 86.5860839975301,
+     "meaning": "energy whose value follows the dynamics model (the thrust demand); the grade shares above describe the electrical models only"
+    },
+    "scientific_warnings": [
+     {
+      "kind": "grade_D",
+      "subject": "Camera",
+      "states": [
+       "ACTIVE"
+      ],
+      "energy_Wh": 0.009777777777777412,
+      "share_percent": 0.4737372358306314,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "ImagingSonar",
+      "states": [
+       "ACTIVE"
+      ],
+      "energy_Wh": 0.044444444444446465,
+      "share_percent": 2.153351071957594,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T1",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.21953502075507747,
+      "share_percent": 10.636559376191038,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T2",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22262710563788837,
+      "share_percent": 10.786372122873185,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T3",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22521327321224022,
+      "share_percent": 10.911672974039263,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T4",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22359606764982265,
+      "share_percent": 10.833318719082593,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T5",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.2200163167080911,
+      "share_percent": 10.659878357208928,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T6",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22155977396199628,
+      "share_percent": 10.734659477183817,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T7",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22689749448146623,
+      "share_percent": 10.993274166738045,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "T8",
+      "states": [
+       "THRUST"
+      ],
+      "energy_Wh": 0.22766270257364465,
+      "share_percent": 11.030348804213212,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "hotel_constant",
+      "states": [
+       "ACTIVE"
+      ],
+      "energy_Wh": 0.13333333333332698,
+      "share_percent": 6.46005321587218,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "battery_losses",
+      "states": [],
+      "energy_Wh": 0.06846366898116782,
+      "share_percent": 3.31709208729167,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "converters",
+      "states": [],
+      "energy_Wh": 0.020839506172839615,
+      "share_percent": 1.0096823915178534,
+      "effect": "user value or placeholder without published evidence"
+     },
+     {
+      "kind": "grade_D",
+      "subject": "battery OCV curve",
+      "states": [],
+      "energy_Wh": null,
+      "share_percent": null,
+      "effect": "bus voltage, and through it propulsion power and battery loss, follow a placeholder OCV curve"
+     },
+     {
+      "kind": "conversion_unverified",
+      "subject": "payload rail",
+      "states": [],
+      "energy_Wh": 0.05422222222222388,
+      "share_percent": 2.627088307788225,
+      "effect": "payload rail efficiency 0.9 has no evidence: conversion loss is not modelled from evidence and the energy of its loads is a lower bound"
+     },
+     {
+      "kind": "conversion_unverified",
+      "subject": "hotel rail",
+      "states": [],
+      "energy_Wh": 0.13333333333332698,
+      "share_percent": 6.46005321587218,
+      "effect": "hotel rail efficiency 0.9 has no evidence: conversion loss is not modelled from evidence and the energy of its loads is a lower bound"
+     }
+    ]
+   },
+   "evidence_kind": "configured simulation; physical validation not implied"
+  }
+ },
+ "simulator": {
+  "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+  "binary_size_bytes": 255722496,
+  "pdb_sha256": null,
+  "package_config_sha256": "f9830d1a259645a8671e26a614c5e8be8750afe7c0ccba4612ed84e01d660bcd",
+  "build_manifest_sha256": "219b74d4925a5fa1a4e9ad58e2a2031d60d47e6a2730d6b2715976b815dc234a",
+  "build_variant": "patched-after",
+  "build_source_commit": "49e70552dfd97273b7dfbe755fbe65d7738b24b7",
+  "build_patch_sha256": "00f1b30383f4f40544a44c8660b84c4ade31c25bf6409b0d662a21728ab488fa"
+ },
+ "commit": "bcbc4017ce0fde186a346a72abf40162d5f8dc1d",
+ "dirty": true,
+ "machine": {
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 8 Stepping 2, AuthenticAMD",
+  "python": "3.10.20"
+ }
+}

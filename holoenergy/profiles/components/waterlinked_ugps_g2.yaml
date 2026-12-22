@@ -1,0 +1,10 @@
+# Water Linked Underwater GPS G2 topside unit (power cable): 0.25 A at 12 V (derived 3.0 W).
+# Locator-U1 is battery powered and has no published power figure; not modelled here.
+name: acoustic_positioning
+device: waterlinked_ugps_g2
+category: auxiliaries
+supply_V: [10, 30]
+states:
+  ACTIVE: {evidence: waterlinked_ugps_g2.power_typical}
+initial_state: ACTIVE
+# Power-on surge (2.30 A at 12 V) has no published duration: STARTING is not configured.

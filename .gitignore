@@ -1,0 +1,38 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+logs/
+*.pyc
+wheel-check/
+runtime-requirements.txt
+# machine-specific paths (see holoenergy.local.example.json)
+holoenergy.local.json
+# application and launcher outputs (runs are collected into experiments/results)
+runs/
+!experiments/article/app_figures/runs/
+
+# Downloaded external datasets (see experiments/battery_validation/fetch_data.py)
+data/external/
+experiments/battery_validation/results/timeseries/
+
+# design-tool state
+.impeccable/
+DESIGN.md
+
+# figure generators also write PDF and SVG; only PNG and CSV are kept
+docs/figures/**/*.pdf
+docs/figures/**/*.svg
+
+# editors, operating systems and local assistant tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/
+.serena/
+.env
+.env.*

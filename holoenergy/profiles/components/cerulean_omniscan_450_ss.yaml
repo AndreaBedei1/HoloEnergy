@@ -1,0 +1,10 @@
+# Cerulean Omniscan 450 SS side-scan sonar: idle and operating power are published only as maxima (upper bounds).
+name: side_scan_sonar
+device: cerulean_omniscan_450_ss
+category: sensors
+active_is_upper_bound: true
+supply_V: [10, 30]
+states:
+  IDLE: {evidence: cerulean_omniscan_450_ss.power_idle_max}
+  ACTIVE: {evidence: cerulean_omniscan_450_ss.power_max}
+initial_state: ACTIVE

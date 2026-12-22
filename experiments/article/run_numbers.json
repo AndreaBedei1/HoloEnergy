@@ -1,0 +1,359 @@
+{
+ "note": "Values cited in the article; read from the saved run reports.",
+ "example": {
+  "run_id": "20261209-194818-v030",
+  "report_sha256": "e512af9fdac8b07c6c8c2299e0798c97dc1ccd1aac7d179a8134e264a899b5fb",
+  "commit": "c81a437b153d184f7199572699a701acab2d75d3",
+  "dirty": false,
+  "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+  "resolved_config_sha256": "7bf90691c53a75b88663e43516aba63804a11632e42f07c34471d545511fbfe7",
+  "simulated_time_s": 155.94000000000315,
+  "terminal_energy_Wh": 7.190257031967279,
+  "ocv_work_Wh": 7.277820330930784,
+  "category_energy_Wh": {
+   "propulsion": 6.944997865300592,
+   "sensors": 0.0,
+   "compute": 0.20142250000001913,
+   "communications": 0.04383666666666867,
+   "auxiliaries": 0.0,
+   "converters": -1.5274941805248712e-16,
+   "battery_losses": 0.08756329896350513
+  },
+  "peak_current_A": 18.57013278936138,
+  "soc_loss": 0.02417118576913191,
+  "evidence_share_percent": {
+   "A": 0.446390519726427,
+   "B": 98.3504566820194,
+   "C": 1.2031527982541943,
+   "D": -2.0988346937242086e-15
+  },
+  "upper_bound_share_percent": 0.4256769003808894,
+  "interval_open_low": [
+   "comms.acoustic.LISTEN",
+   "companion_computer.VIDEO",
+   "modem.LISTEN",
+   "navigator.ACTIVE"
+  ],
+  "interval_open_high": [
+   "conversion:payload",
+   "esc_standby.unconfigured",
+   "tether_interface.unconfigured"
+  ],
+  "unconfigured": [
+   "tether_interface",
+   "esc_standby"
+  ],
+  "comms_charged_to_battery_Wh": {
+   "comms.acoustic.TX": 0.012856666666666645,
+   "comms.acoustic.RX": 0.0,
+   "comms.acoustic.LISTEN": 0.02536222222222162
+  },
+  "modem_scheduled_state_Wh": 0.0056177777777774865,
+  "comms_state_energy_whole_run_Wh": {
+   "TX": 0.012856666666666645,
+   "RX": 0.0,
+   "LISTEN": 0.03098000000000071
+  },
+  "messages": {
+   "generated": 44,
+   "delivered": 44,
+   "delivery_ratio": 1.0,
+   "mean_latency_s": 0.7423212687160915
+  },
+  "desert_steps": 15594,
+  "max_clock_drift_s": 2.857802883227123e-11,
+  "modem_recount": {
+   "recount_Wh": 0.03821888888888733,
+   "charged_Wh": 0.03821888888888826,
+   "relative_error": 2.4328592749694028e-14,
+   "transmissions": 44,
+   "mean_tx_duration_s": 0.37568181818181756
+  },
+  "settings": {
+   "mac": "csma_aloha",
+   "message_bytes": 32,
+   "interval_s": 3.0,
+   "destination_m": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "active_phases": [
+    "out",
+    "back"
+   ]
+  }
+ },
+ "scenarios": {
+  "out-and-back": {
+   "world": "SimpleUnderwater",
+   "identical_repeats": true,
+   "runs": [
+    {
+     "run_id": "20261209-211046-v030r-1",
+     "report_sha256": "8b3ab9f14cc48f75ccb0f0d6acbfc13276cc0cdf2768c70a4bf4a8e97b276682",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 155.94000000000315,
+     "terminal_energy_Wh": 7.146827486730564,
+     "soc_loss": 0.0240238679221898,
+     "peak_current_A": 18.439309294849078,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeDown45": 22.911,
+      "RangeDown": 21.179,
+      "RangeUp": 4.693,
+      "RangeRing": 27.762
+     }
+    },
+    {
+     "run_id": "20261209-211500-v030r-2",
+     "report_sha256": "f71df300dcc53155aa8c1503538cc22e3329f90cfebdf6af98ab800be18d193e",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 155.94000000000315,
+     "terminal_energy_Wh": 7.146827486730564,
+     "soc_loss": 0.0240238679221898,
+     "peak_current_A": 18.439309294849078,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeDown45": 22.911,
+      "RangeDown": 21.179,
+      "RangeUp": 4.693,
+      "RangeRing": 27.762
+     }
+    },
+    {
+     "run_id": "20261209-211904-v030r-3",
+     "report_sha256": "2e88ab95d5d98f5eb4eaaf4d28903f25f04a90efb7c1f4551a06357266dc6d0c",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 155.94000000000315,
+     "terminal_energy_Wh": 7.146827486730564,
+     "soc_loss": 0.0240238679221898,
+     "peak_current_A": 18.439309294849078,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeDown45": 22.911,
+      "RangeDown": 21.179,
+      "RangeUp": 4.693,
+      "RangeRing": 27.762
+     }
+    }
+   ]
+  },
+  "dam-inspection": {
+   "world": "Dam",
+   "identical_repeats": true,
+   "runs": [
+    {
+     "run_id": "20261209-194818-v030-1",
+     "report_sha256": "f582a0790d7806cdf7b8a02563f764ee9a89561f175403dd8243158704419bce",
+     "commit": "c81a437b153d184f7199572699a701acab2d75d3",
+     "dirty": false,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 214.11999999995024,
+     "terminal_energy_Wh": 6.62947437577546,
+     "soc_loss": 0.02219672524115912,
+     "peak_current_A": 16.80087859974844,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 6.259,
+      "RangeDown45": 8.78,
+      "RangeDown": 10.687,
+      "RangeUp": 36.639
+     }
+    },
+    {
+     "run_id": "20261209-200028-v030b-1",
+     "report_sha256": "cfa15bd6f468a27a77415b1a7e425fdf3d86c77be3ef24988305aa87d5e2a0b6",
+     "commit": "c81a437b153d184f7199572699a701acab2d75d3",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 214.11999999995024,
+     "terminal_energy_Wh": 6.62947437577546,
+     "soc_loss": 0.02219672524115912,
+     "peak_current_A": 16.80087859974844,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 6.259,
+      "RangeDown45": 8.78,
+      "RangeDown": 10.687,
+      "RangeUp": 36.639
+     }
+    },
+    {
+     "run_id": "20261209-210429-v030c-1",
+     "report_sha256": "9e797828e36b17f7d0829a8ec1f6b270ac4a94bf79907691e96cdb70ff2d262d",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 214.11999999995024,
+     "terminal_energy_Wh": 6.62947437577546,
+     "soc_loss": 0.02219672524115912,
+     "peak_current_A": 16.80087859974844,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 6.259,
+      "RangeDown45": 8.78,
+      "RangeDown": 10.687,
+      "RangeUp": 36.639
+     }
+    }
+   ]
+  },
+  "pier-inspection": {
+   "world": "PierHarbor",
+   "identical_repeats": true,
+   "runs": [
+    {
+     "run_id": "20261209-200028-v030-1",
+     "report_sha256": "ea98c9d206eb52a4cfd449a66a82cfc043c39319b6d805440784f1923b5a8173",
+     "commit": "c81a437b153d184f7199572699a701acab2d75d3",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 320.88999999985316,
+     "terminal_energy_Wh": 14.744180683941606,
+     "soc_loss": 0.04980648174309554,
+     "peak_current_A": 18.860778966237415,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 7.187,
+      "RangeDown45": 10.136,
+      "RangeDown": 7.104
+     }
+    },
+    {
+     "run_id": "20261209-201510-v030-2",
+     "report_sha256": "bd71dec0614452cc432029a2954d6c7c5e19b6f13e3f0d46fb89b6ba492154b3",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 320.88999999985316,
+     "terminal_energy_Wh": 14.744180683941606,
+     "soc_loss": 0.04980648174309554,
+     "peak_current_A": 18.860778966237415,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 7.187,
+      "RangeDown45": 10.136,
+      "RangeDown": 7.104
+     }
+    },
+    {
+     "run_id": "20261209-202708-v030-3",
+     "report_sha256": "f7bba758fea5670b19ab44fecd58b3cfe3356df84465e76ad0d453eebec716d4",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 320.88999999985316,
+     "terminal_energy_Wh": 14.744180683941606,
+     "soc_loss": 0.04980648174309554,
+     "peak_current_A": 18.860778966237415,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 7.187,
+      "RangeDown45": 10.136,
+      "RangeDown": 7.104
+     }
+    }
+   ]
+  },
+  "seabed-survey": {
+   "world": "OpenWater",
+   "identical_repeats": true,
+   "runs": [
+    {
+     "run_id": "20261209-203846-v030-1",
+     "report_sha256": "8ae1971cf747c57bea576b69a17f3188b504958c5ef5f58be9e58734c1e3f34f",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 281.1399999998893,
+     "terminal_energy_Wh": 7.7975997194771125,
+     "soc_loss": 0.02615220136008678,
+     "peak_current_A": 18.348202594752685,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 6.582,
+      "RangeDown45": 4.063,
+      "RangeDown": 4.089
+     }
+    },
+    {
+     "run_id": "20261209-204717-v030-2",
+     "report_sha256": "eb50062bad69129cbe447591214bbbd85cff50f9a9ef9ecc5dc824dca07039ae",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 281.1399999998893,
+     "terminal_energy_Wh": 7.7975997194771125,
+     "soc_loss": 0.02615220136008678,
+     "peak_current_A": 18.348202594752685,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 6.582,
+      "RangeDown45": 4.063,
+      "RangeDown": 4.089
+     }
+    },
+    {
+     "run_id": "20261209-205550-v030-3",
+     "report_sha256": "0b89a9e65a222ae355a2e0750a867afdde7a2b4482db6cc0a789ce1bb26eab0b",
+     "commit": "066c3176e35d317b1955ee9ea7db45c0f82daff2",
+     "dirty": true,
+     "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+     "resolved_config_sha256": "7a309a8c41cf51a9a08fb0dd6045e86fc05a19ae9d93f25b795c0349776fcc27",
+     "simulated_time_s": 281.1399999998893,
+     "terminal_energy_Wh": 7.7975997194771125,
+     "soc_loss": 0.02615220136008678,
+     "peak_current_A": 18.348202594752685,
+     "min_derating_factor": 1.0,
+     "ticks_in_contact": 0,
+     "phases_timed_out": [],
+     "clearance_m": {
+      "RangeRing": 6.582,
+      "RangeDown45": 4.063,
+      "RangeDown": 4.089
+     }
+    }
+   ]
+  }
+ }
+}

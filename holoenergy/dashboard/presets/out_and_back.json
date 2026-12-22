@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "out-and-back",
+  "order": 4,
+  "title": "Out-and-back transect",
+  "summary": "Go down 2 m, travel 25 m straight ahead, turn around and come back to the start. The lightest world: quick to load.",
+  "world": "SimpleUnderwater",
+  "start": {"location": [0.0, 0.0, -5.0], "rotation": [0.0, 0.0, 0.0]},
+  "world_bounds": {"env_min": [-70.0, -70.0, -50.0], "env_max": [70.0, 70.0, 10.0]},
+  "sources": {
+    "start": "Agent auv0 location and rotation of HoloOcean's own SimpleUnderwater-Hovering.json scenario (file SimpleUnderwater-Hovering.json of the Ocean package, identical in the HoloEnergy patched package and the installed package). The same start was used by the native verification runs (docs/app/native_missions.md section 8).",
+    "world_bounds": "SimpleUnderwater env_min / env_max of the Ocean package config.json.",
+    "waypoints": "HoloOcean documentation map of the SimpleUnderwater world (client/docs/packages/Ocean/SimpleUnderwater/simple_coordinates.png): along y = 0 the water spans about x = -55 to 57. The transect ends at x = 25, about 30 m from the east shore, at z = -7."
+  },
+  "verified": true,
+  "verification": "Instrumented native runs (tools/verify_scenarios.py, window hidden: HoloOcean CollisionSensor read every tick; clearance = RangeFinder distance minus the vehicle half-extent 0.262 m). Three native runs with the package code of release v0.3.0 (commit 066c317) and the same simulator binary and configuration, 20261209-211046, -211500 and -211904, gave identical results: all phases ended on arrival, no contact, at least 21 m above the seabed and 4.7 m below the surface, 155.9 s simulated, 7.15 Wh at the battery terminals.",
+  "mission": {
+    "name": "out-and-back",
+    "phases": [
+      {"name": "descend", "objective": {"type": "depth", "depth_change_m": 2.0, "speed_m_s": 0.2}, "transition": {"type": "arrival", "timeout_s": 60, "tolerance_m": 0.5}},
+      {"name": "out", "objective": {"type": "transit", "heading_deg": 0, "distance_m": 25.0, "speed_m_s": 0.5}, "transition": {"type": "arrival", "timeout_s": 120, "tolerance_m": 0.5}},
+      {"name": "turn", "objective": {"type": "hold", "heading_deg": 180}, "transition": {"type": "time", "duration_s": 12}},
+      {"name": "back", "objective": {"type": "return", "speed_m_s": 0.5, "heading_deg": 180}, "transition": {"type": "arrival", "timeout_s": 120, "tolerance_m": 0.5}}
+    ]
+  }
+}

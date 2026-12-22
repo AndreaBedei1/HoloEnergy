@@ -1,0 +1,12 @@
+# Nortek Nucleus1000 DVL/AHRS sensor hub. Average power is published only as "< 4 W": an upper bound.
+name: dvl
+device: nortek_nucleus1000
+category: sensors
+simulation_sensor: DVLSensor
+includes: [dvl, imu]
+active_is_upper_bound: true
+supply_V: [10, 28]
+states:
+  ACTIVE: {evidence: nortek_nucleus1000.power_average}
+initial_state: ACTIVE
+# Maximum peak power (35 W) has no published duration: STARTING is not configured.

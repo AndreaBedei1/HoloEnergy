@@ -1,0 +1,10 @@
+# Raspberry Pi 5 companion computer. IDLE = official typical bare-board active current (800 mA x 5 V),
+# not a measured idle; AI_INFERENCE = measured YOLOv8s NCNN FP32 (Rey et al. 2025). No other workload is configured.
+name: companion_computer
+device: raspberry_pi_5
+category: compute
+relation: representative
+states:
+  IDLE: {evidence: rpi5.bare_board}
+  AI_INFERENCE: {evidence: rpi5.yolov8s_ncnn}
+initial_state: IDLE

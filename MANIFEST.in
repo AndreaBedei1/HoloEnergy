@@ -1,0 +1,15 @@
+include README.md uv.lock .gitattributes
+include LICENSE NOTICE CITATION.cff
+recursive-include docs *.md
+recursive-include docs/figures *.png *.csv
+recursive-include patches *.patch *.md *.txt
+recursive-include configs *.yaml *.json
+recursive-include examples *.py
+recursive-include tools *.py
+recursive-include data *.xlsx *.csv *.md
+recursive-include holoenergy/profiles *.yaml *.json
+recursive-include holoenergy/dashboard *.html
+# The test suite and CI configuration read repository data (experiments/, docs/literature/data)
+# and are not shipped in the source distribution; run them from a clone.
+prune tests
+prune .github

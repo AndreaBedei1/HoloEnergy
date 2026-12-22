@@ -1,0 +1,103 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "log": "attempt1_ubt_before.log",
+      "outcome": "failed before compiling",
+      "cause": "PowerShell split '-CompilerVersion=14.44.35207' into two batch arguments; UBT: 'Unable to find valid 14 C++ toolchain'",
+      "fix": "quote the arguments (documented)"
+    },
+    {
+      "attempt": 2,
+      "log": "attempt2_ubt_before.log",
+      "outcome": "engine compile errors (C4668/C4067)",
+      "cause": "UE 5.3.2 ConcurrentLinearAllocator.h evaluates __has_feature with MSVC >= 14.38",
+      "fix": "syntax-only compatibility fix 1 (build script COMPAT_FIXES)"
+    },
+    {
+      "attempt": 3,
+      "log": "attempt3_ubt_before.log",
+      "outcome": "560/562 units compiled; D3D12RHI errors (C3878/C2760)",
+      "cause": "member template ResourceCast of an incomplete class needs the 'template' disambiguator with MSVC >= 14.40",
+      "fix": "syntax-only compatibility fix 2"
+    },
+    {
+      "attempt": 4,
+      "log": "attempt4_ubt_before.log",
+      "outcome": "build succeeded; packaged game exited at startup",
+      "cause": "cooked plugin manifest mounts EOSShared, not compiled into the source-engine build",
+      "fix": "-EnablePlugin=EOSShared (UBT target option)"
+    },
+    {
+      "attempt": 5,
+      "log": "final_ubt_before.log / final_ubt_after.log",
+      "outcome": "both variants built; smoke tests: rebuilt-before drag scale 0.0100, patched-after 1.000000; physics step PASS at 100 Hz",
+      "cause": null,
+      "fix": null
+    }
+  ],
+  "logs": {
+    "attempt1_ubt_before.log": {
+      "raw_sha256": "fc4982d11daf1f611f63279cb8b144c4cf0a126019333851e8696d02294d52be",
+      "raw_bytes": 8751,
+      "gzip_sha256": "0b3a15efde3fd57726a3e420ca642ccf6bc8a7a7594f7846cad5f8a7a46aaed7"
+    },
+    "attempt2_ubt_before.log": {
+      "raw_sha256": "2d0a0616abdfdbfcd677eb8cfe7f0da49b186362ad8cf88d64ba2f8d4cee812a",
+      "raw_bytes": 619621,
+      "gzip_sha256": "b56a678ba4796548a6f6e970b3be84fc54e08668ad636c386aed57ffdd785f5d"
+    },
+    "attempt3_ubt_before.log": {
+      "raw_sha256": "2189dc2fbe168ceb62fa5254b2db25814b2d791a9b9abad2acdd2100caf792ad",
+      "raw_bytes": 264990,
+      "gzip_sha256": "99dfbc21e674c7c049444fd7491497f1fe90a4a0e51fa6695258c671e29e8f31"
+    },
+    "attempt3_build_before.out": {
+      "raw_sha256": "35f4a061ca11b984f362d95bb30fdd34a00283a3b2e845a8650d0fca733f7918",
+      "raw_bytes": 63747,
+      "gzip_sha256": "d33dfafd7236a37e42b67da6ba15f7d545107086d0c142c480b223892663c8c2"
+    },
+    "attempt4_ubt_before.log": {
+      "raw_sha256": "480ae5bc95074e6672b426a011d162d148c08cc8a4db66251d7649265dbc9fab",
+      "raw_bytes": 6372,
+      "gzip_sha256": "6248235ca2642cb704550a761364f5d4302b8a1778c7f0e7ea2638881edbcb20"
+    },
+    "attempt4_ubt_after.log": {
+      "raw_sha256": "2daff69bda96e790494b59fcdac9c773f513d0a39483722c2e38e1bb4a1c8ef8",
+      "raw_bytes": 8053,
+      "gzip_sha256": "c077205bb239a35aecc9b2320c50009d5059ea70128df6409c2f7d335f3cbd00"
+    },
+    "final_ubt_before.log": {
+      "raw_sha256": "ae03424f12c64d34b92950b7228af8a500db3283ea3cf3c0f2aa011e2934b069",
+      "raw_bytes": 325223,
+      "gzip_sha256": "a5d57fff5dbfd2b227dcfd1b420376c5a93ea3ebc3545613e049a1b5202cde7c"
+    },
+    "final_ubt_after.log": {
+      "raw_sha256": "37e02ae0438317552318ed5a7ff30cb1cf3ff93274aa0592206a38b24f2e29b2",
+      "raw_bytes": 8077,
+      "gzip_sha256": "03e672e96a5ad62038995ac3de7bb07eee6f0a6c96e5d94f54539dc216d44f10"
+    },
+    "final_build_before.out": {
+      "raw_sha256": "ed8cd6512839fdc471e856156bd8318eb7169d8c8412eadf75a5fe3e0390657d",
+      "raw_bytes": 5389,
+      "gzip_sha256": "7b6eef7174e6e46028e0c680ba7a5969f4a50c3d055dce893800815690f9cf06"
+    },
+    "final_build_after.out": {
+      "raw_sha256": "d327d2f4269494581665180d3a598657739a7ee140f33eac235c2dd855a3acb6",
+      "raw_bytes": 5199,
+      "gzip_sha256": "f28f216579e36a55ea201675171c78eaac4a8ba8e9faed0e410a883d47ecf9a9"
+    },
+    "buildscript_build.out": {
+      "raw_sha256": "ae983f4a25f2227fa7c3f0fa6fbfa706625a20c3c13388eca335b368eb3f4af7",
+      "raw_bytes": 1582,
+      "gzip_sha256": "4d7edb03dc5284302d10c9dd0f64a1888e8aced9a8a690eab019aee17820abb6"
+    },
+    "ue_gitdependencies.log": {
+      "raw_sha256": "461681e8004a252e1b93c99a734af37976339858e9cec8c6112ce82d0e0bfdcb",
+      "raw_bytes": 228209,
+      "gzip_sha256": "02c16e8c8a728975f00a669b59041d46fe654a86700b5a5d261b177cee78b523"
+    }
+  },
+  "note": "UBT logs record compile/link actions, toolchain selection and warnings; local paths retained",
+  "log_directory": "ubt_logs (gzip, mtime 0)"
+}

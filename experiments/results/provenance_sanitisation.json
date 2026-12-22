@@ -1,0 +1,159 @@
+{
+  "files": {
+    "experiments/results/final/crosslayer.json": {
+      "original_sha256": "9581ea5e652292d1f89b90549f0e674b1df733adcf8502acd8b1cf5e7370dc21",
+      "sanitised_sha256": "f9c2fd58669d6e4af07220dfa20d102cd5a222535aec77278ce059319e1d7be3"
+    },
+    "experiments/results/final/native/EXP3/EXP3-L4-2H2V-sway0.5.summary.json": {
+      "original_sha256": "b2a257515a1d64166895c47c0b9fd5a68e4e0de6f3ac0fec37a5207aca8ff94c",
+      "sanitised_sha256": "1c5d3c8fde1aa51b6efea399a747001cf81b1f0be2a22de26b1bff621a2025e6"
+    },
+    "experiments/results/final/native/EXP3/EXP3-L4-H45-sway0.5.summary.json": {
+      "original_sha256": "88ab90033d31b387e9a12fdfc6de30d8715bb0c850ec8af0e6cf8c73398fe18f",
+      "sanitised_sha256": "7fc1b79fe71552fbb8e84edbe8ac15185eac6caf88e59da81eca27d86d044785"
+    },
+    "experiments/results/final/native/EXP3/EXP3-L6-STD-sway0.5.summary.json": {
+      "original_sha256": "0da0fca3421ae0d5507f8f49b91162740eab80bc6ff855e687b43ea5f7eacd62",
+      "sanitised_sha256": "8ddc5f449408cdac6402977b6babccc038f1b948550e54643179d57494ab6d5e"
+    },
+    "experiments/results/final/native/EXP3/EXP3-L8-HV-headon0.8.summary.json": {
+      "original_sha256": "5145892b3087b7c5c911768c4d79b7a616796a0e3370bf31a2feba398a4b65ad",
+      "sanitised_sha256": "83741a96e0d07ed44c1411b1cbd032eedfebf4a6a652da10ad7c6841cf493ca0"
+    },
+    "experiments/results/final/native/EXP3/EXP3-L8-HV-sway0.5.summary.json": {
+      "original_sha256": "58bca8002b806bcec9e18a7ac2acfb88c06bfdd82430b6455d8e45aac8efe202",
+      "sanitised_sha256": "4adc886ca42574c96fc23350766308de89fa4ccd2c4c94a66381b9272b5c7179"
+    },
+    "experiments/results/final/native/EXP3/EXP3-L8-VEC30-oblique0.5.summary.json": {
+      "original_sha256": "3a99b4f74f59f0d095a8187fdfc8e42e27e96810c03201d93258a352f89bd368",
+      "sanitised_sha256": "5da423f0b9cea7f490548a47e5621d3da546044c1fb358c9746570bf6ccf0624"
+    },
+    "experiments/results/final/native/EXP3/EXP3-L8-VEC30-sway0.5.summary.json": {
+      "original_sha256": "3deda22b542a167b87bcb3d272d825a7a45c8776e2d8af0f4776a394adf26003",
+      "sanitised_sha256": "26cf414ec33f0d8b64567a39fb271c025446083de3d27d338f1c0704e628b4d0"
+    },
+    "experiments/results/final/native/EXP4/EXP4-a30-oblique0.5.summary.json": {
+      "original_sha256": "44f45b9f50c713440631a8b59dcb4d42f76f194b18af7f1c5ec6b8b50d3b581c",
+      "sanitised_sha256": "bd68ac6b6003bcb063fc2380a7ec1cda8793739bd94c9ea56c8b91c77ba0dbde"
+    },
+    "experiments/results/final/native/EXP4/EXP4-a60-oblique0.5.summary.json": {
+      "original_sha256": "e02dbe81e635bc1eb74c6d0bfc0df8b8c89b485758ae6b7c58041955c5b7603b",
+      "sanitised_sha256": "dfdb5bbd5ccc136f2aa6ec1dc0249134c449ff6c157a7500b49f17bee8164532"
+    },
+    "experiments/results/final/native/EXP8/EXP8-lowsoc-headon0.5.summary.json": {
+      "original_sha256": "c4ec3346f4a7c47a303e8b53bf71fa4778ed302dc35778c0b8be6c83e4455234",
+      "sanitised_sha256": "32462be52ec2d8bd771a3c7f99734ce3fe4d1b172d09d967f2a3888a1f716c77"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/patched-after_manifest.json": {
+      "original_sha256": "ded085ea4013e94c955bdf516bcb2e83733619d4472ce29170fe349156be718c",
+      "sanitised_sha256": "cb4ad6bcc064752bb869e3223ff01129b69d77e9ce2d1ea29a61f8ff73b5850f"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/rebuilt-before_manifest.json": {
+      "original_sha256": "5158b8f36db05962cb90de9ff7299d4d87e222983573452b087875c753d741c0",
+      "sanitised_sha256": "bc1529c95676044d7aa19d55dd89096fd9a1b707602e3dcb20a604a52da9232e"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/attempt1_ubt_before.log.gz": {
+      "original_sha256": "fc4982d11daf1f611f63279cb8b144c4cf0a126019333851e8696d02294d52be",
+      "sanitised_sha256": "6516620e897da0775e6a369d8b46f9c2c44b0d629c5f0366625f4fd2f809d780",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/attempt2_ubt_before.log.gz": {
+      "original_sha256": "2d0a0616abdfdbfcd677eb8cfe7f0da49b186362ad8cf88d64ba2f8d4cee812a",
+      "sanitised_sha256": "cb84d3701553c2f78b45899c431ba04157e41929c7632c7566268bf6c1ee1b62",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/attempt3_build_before.out.gz": {
+      "original_sha256": "35f4a061ca11b984f362d95bb30fdd34a00283a3b2e845a8650d0fca733f7918",
+      "sanitised_sha256": "0c3e3fd79596003d2d40c6ed81d9730ba89a32376bd27fb51b9b33bc5d465f0d",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/attempt3_ubt_before.log.gz": {
+      "original_sha256": "2189dc2fbe168ceb62fa5254b2db25814b2d791a9b9abad2acdd2100caf792ad",
+      "sanitised_sha256": "b5d9ee1a357a78ba524e8d237760c984c75e432ac2f713fc58da8c5a41bad6ca",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/attempt4_ubt_after.log.gz": {
+      "original_sha256": "2daff69bda96e790494b59fcdac9c773f513d0a39483722c2e38e1bb4a1c8ef8",
+      "sanitised_sha256": "4d7fd696d3a2b0e2b802ed3746737fd556b30e312bdf80c2c3417080bbb7dbe8",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/attempt4_ubt_before.log.gz": {
+      "original_sha256": "480ae5bc95074e6672b426a011d162d148c08cc8a4db66251d7649265dbc9fab",
+      "sanitised_sha256": "89e6bd5c97856663febc5f4141b7d338337db8575db67d1ab7e349ed3e47c06b",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/final_build_after.out.gz": {
+      "original_sha256": "d327d2f4269494581665180d3a598657739a7ee140f33eac235c2dd855a3acb6",
+      "sanitised_sha256": "056080c75fb09c7d8b0eff5cecd8e7e88ec67d0cf57daf96427562abd5f8bc3f",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/final_build_before.out.gz": {
+      "original_sha256": "ed8cd6512839fdc471e856156bd8318eb7169d8c8412eadf75a5fe3e0390657d",
+      "sanitised_sha256": "9bfd2e68edfcedd730ff87f3e3b838abdd3f4469cf438b597fe3d9009c908b47",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/final_ubt_after.log.gz": {
+      "original_sha256": "37e02ae0438317552318ed5a7ff30cb1cf3ff93274aa0592206a38b24f2e29b2",
+      "sanitised_sha256": "6527963277f021ba557844a67467538e02009117c6aedac34fc7e5e536daa324",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/build_provenance/ubt_logs/final_ubt_before.log.gz": {
+      "original_sha256": "ae03424f12c64d34b92950b7228af8a500db3283ea3cf3c0f2aa011e2934b069",
+      "sanitised_sha256": "18bd3336c41493cb0621bec6029f04a9fdf45685b8991100ecc36ee62f8f8243",
+      "moved_to": "release asset holoenergy_backend_logs.zip (v0.4.0)"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/compare/L0/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "99e34a461fb6daa31d4d50c91947c89403483584977030682a89192ace66dc6e",
+      "sanitised_sha256": "0620039c036d1308d575e2a2b7c4d2f6940a6076a891eb97d4b27b7300fdb472"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/compare/L1/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "3ccc6747f6a6124a584b7c280463cfa1e49b23495f2414763a78cc3ccaf11502",
+      "sanitised_sha256": "544e815e4b628e84457bc995ad63d6c19d003f66bc79b2b83ad6d86e1bd64fe6"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/compare/comparison.json.gz": {
+      "original_sha256": "748669a22f592b658ec9ac5e77424583cb3ed9127a5eb25a5e93461b71579eb5",
+      "sanitised_sha256": "83b89554320ba0fca020e1ececa5a93a8cbf2db0dfc295d1c62282cdeb32d0a9"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/energy_demo.jsonl.metadata.json.gz": {
+      "original_sha256": "c70d9057d4f93731050316c29c14dc0cc49428c43f00e64229924ce23e0d64a6",
+      "sanitised_sha256": "691f06c2bde84d1e7374d754733da9be5c4fdfc29824e95f1a47148cb204c3a2"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/scenarios/baseline/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "387ff7a427aa9c00d750ab4c3bf16f1626c296ee78a8e087f48037f97cf8ec80",
+      "sanitised_sha256": "bb3d10d7d32db10913354f4ca539a698cc591ecb8cdd4b20248201337097ee49"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/scenarios/battery_15Ah/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "72db7a408c1d63755e09371a9a5065434ce0e792b9c4f750c5336431154f367f",
+      "sanitised_sha256": "83d78f1b34ff087d4f792bc1dc676e22f07edd479600837a587cb0d3ba1dc27c"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/scenarios/dense_payload_5kg/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "a2332cd0b8edf6a9f82ddb1e9e8bf9833682a1d26361192c3c4b127a6170c713",
+      "sanitised_sha256": "b3a5ac750a72be3e85c3123330e97343fe331ec03366fd51f75dd6bb00873f93"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/scenarios/electrical_payload_18W/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "61c976fc21fe2da8fbbe74244639fcf1c249fea88e8722b61701c00303f50bad",
+      "sanitised_sha256": "7254710e04776bb88ad4cc791bd622a81ea4e168be04bd9f6f6f34ca279ca7d2"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/scenarios/neutral_payload_5kg/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "f167871e58039d02cdfbb50328b2aa1ec519b9124bcc054149019e45490cc160",
+      "sanitised_sha256": "048e6940573a4cf999459ed5b639734b48c43333412d3091314020910fab62c6"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/scenarios/water_25C/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "1985ac68a89d0c381ea764107a3cb00fc6b367a9ae355ed3b254cf69c5705481",
+      "sanitised_sha256": "fc437d48d2fba797d5e284d09d7f72ae2ec0e280ddf946bd24d160aa0179a075"
+    },
+    "experiments/results/holoocean_backend/verified_backend/generic/scenarios/water_4C/energy.jsonl.metadata.json.gz": {
+      "original_sha256": "3f244ef2b02d218e78b295e7733d2c0066e7bdac88faaa171c371968bc792480",
+      "sanitised_sha256": "578a91bf43a902661bc833a0f467b5ca2f4e89b252d254db15eb8f0a1d71df54"
+    },
+    "experiments/results/native/backend/build_manifest_patched-after.json": {
+      "original_sha256": "efbe274eab6f9f6b95efaaed3bfb7de15fb93c59393953c96603c4e5b8c69681",
+      "sanitised_sha256": "da698766d62367ec2c4b3f183bf38945bc32ced51ae4c5285dc6ac846d31231c"
+    },
+    "experiments/results/native/backend/build_manifest_rebuilt-before.json": {
+      "original_sha256": "75c014ec9356c5ceb1230f65a983ca8752c182f38b54a02e3e63b87f78e67aa3",
+      "sanitised_sha256": "5820e5b63ba767a07a6989464da7169bd474cb52a1c7eddabffa6ab7c49c9bae"
+    }
+  },
+  "note": "Original and portable SHA-256 of provenance files rewritten by tools/sanitize_provenance.py (decompressed content for .gz files)."
+}

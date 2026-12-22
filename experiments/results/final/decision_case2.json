@@ -1,0 +1,724 @@
+{
+  "mission": "EXP6-S5-inspection-scheduled x 47 cycles at 0.1 s (3619 s)",
+  "trace": "100 Hz trace (content SHA256 verified)",
+  "rated_pack_Wh": 266.4,
+  "available_Wh": 186.47999999999996,
+  "scenario_choices": {
+    "reserve": 0.3,
+    "cycles": 47,
+    "dt_s": 0.1,
+    "inspection_phases": [
+      "stop",
+      "hold_turn",
+      "yaw"
+    ]
+  },
+  "provenance": {
+    "git": {
+      "commit": "5d17042b495f0cbe7713dd5f6041c68654587358",
+      "dirty": false
+    },
+    "inputs": {
+      "experiments/results/final/sensitivity.json": "848c6a9b9c6455afb90f02aabf26de4ddea1458a8b413666638e83dccbb417d5",
+      "experiments/results/final/native/EXP6/EXP6-S5-inspection-scheduled.summary.json": "9e992fe5da5ecedb1e32bd0b47bfd9ceb11ca8766e0769732f348dfb239b5a19"
+    }
+  },
+  "runs": {
+    "Gemini 720is (multibeam) | placeholder OCV (D)": {
+      "battery": "placeholder OCV (D)",
+      "suite": "Gemini 720is (multibeam)",
+      "terminal_Wh": 97.36105091577228,
+      "soc_used": 0.3451010167293843,
+      "minimum_voltage_V": 14.899642659145552,
+      "propulsion_Wh": 74.90484258243794,
+      "payload_rail_Wh": 22.456208333333663,
+      "requirement": {
+        "nominal": {
+          "verdict": "PASS",
+          "energy_Wh": 97.36105091577228
+        },
+        "evidence-aware": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 78.45595369354984,
+          "supported_high_Wh": null,
+          "open_high": [
+            "conversion:payload",
+            "dvl.ACTIVE",
+            "imaging_sonar.supply_conversion",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ],
+          "unknown": [
+            "imaging_sonar.supply_conversion",
+            "conversion:payload",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ]
+        },
+        "strict (grade B, strict dynamics, propulsion bracket)": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 3.551111111111865,
+          "supported_high_Wh": null,
+          "open_high": [
+            "H1.THRUST",
+            "H2.THRUST",
+            "H3.THRUST",
+            "H4.THRUST",
+            "V1.THRUST",
+            "V2.THRUST",
+            "V3.THRUST",
+            "V4.THRUST",
+            "conversion:payload",
+            "dvl.ACTIVE",
+            "imaging_sonar.supply_conversion",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ],
+          "unknown": [
+            "imaging_sonar.supply_conversion",
+            "conversion:payload",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ]
+        }
+      },
+      "warnings": [
+        [
+          "unknown",
+          "imaging_sonar_step_up_converter"
+        ],
+        [
+          "upper_bound_only",
+          "bluerobotics-lumen_2"
+        ],
+        [
+          "upper_bound_only",
+          "camera_4k"
+        ],
+        [
+          "upper_bound_only",
+          "imaging_sonar"
+        ],
+        [
+          "upper_bound_only",
+          "light_1"
+        ],
+        [
+          "proxy",
+          "battery_losses"
+        ],
+        [
+          "grade_D",
+          "battery OCV curve"
+        ],
+        [
+          "supply_domain_mismatch",
+          "imaging_sonar"
+        ],
+        [
+          "conversion_unverified",
+          "payload rail"
+        ]
+      ],
+      "unknown": [
+        "imaging_sonar.supply_conversion",
+        "conversion:payload",
+        "imaging_sonar_step_up_converter.unconfigured"
+      ]
+    },
+    "Oculus M750d (multibeam) | placeholder OCV (D)": {
+      "battery": "placeholder OCV (D)",
+      "suite": "Oculus M750d (multibeam)",
+      "terminal_Wh": 99.11829319405264,
+      "soc_used": 0.3516328378514052,
+      "minimum_voltage_V": 14.875016378793,
+      "propulsion_Wh": 74.88652930516281,
+      "payload_rail_Wh": 24.23176388888815,
+      "requirement": {
+        "nominal": {
+          "verdict": "PASS",
+          "energy_Wh": 99.11829319405264
+        },
+        "evidence-aware": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 77.1059737496087,
+          "supported_high_Wh": null,
+          "open_high": [
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        },
+        "strict (grade B, strict dynamics, propulsion bracket)": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 2.219444444445088,
+          "supported_high_Wh": null,
+          "open_high": [
+            "H1.THRUST",
+            "H2.THRUST",
+            "H3.THRUST",
+            "H4.THRUST",
+            "V1.THRUST",
+            "V2.THRUST",
+            "V3.THRUST",
+            "V4.THRUST",
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        }
+      },
+      "warnings": [
+        [
+          "upper_bound_only",
+          "bluerobotics-lumen_2"
+        ],
+        [
+          "upper_bound_only",
+          "camera_4k"
+        ],
+        [
+          "upper_bound_only",
+          "imaging_sonar"
+        ],
+        [
+          "upper_bound_only",
+          "light_1"
+        ],
+        [
+          "proxy",
+          "battery_losses"
+        ],
+        [
+          "grade_D",
+          "battery OCV curve"
+        ],
+        [
+          "conversion_unverified",
+          "payload rail"
+        ]
+      ],
+      "unknown": [
+        "conversion:payload"
+      ]
+    },
+    "Ping360 (scanning, lower capability) | placeholder OCV (D)": {
+      "battery": "placeholder OCV (D)",
+      "suite": "Ping360 (scanning, lower capability)",
+      "terminal_Wh": 92.53018997683444,
+      "soc_used": 0.32721348240917336,
+      "minimum_voltage_V": 14.967037279399866,
+      "propulsion_Wh": 74.9567594212844,
+      "payload_rail_Wh": 17.573430555555813,
+      "requirement": {
+        "nominal": {
+          "verdict": "PASS",
+          "energy_Wh": 92.53018997683444
+        },
+        "evidence-aware": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 74.95675942127862,
+          "supported_high_Wh": null,
+          "open_high": [
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        },
+        "strict (grade B, strict dynamics, propulsion bracket)": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 0.0,
+          "supported_high_Wh": null,
+          "open_high": [
+            "H1.THRUST",
+            "H2.THRUST",
+            "H3.THRUST",
+            "H4.THRUST",
+            "V1.THRUST",
+            "V2.THRUST",
+            "V3.THRUST",
+            "V4.THRUST",
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        }
+      },
+      "warnings": [
+        [
+          "upper_bound_only",
+          "bluerobotics-lumen_2"
+        ],
+        [
+          "upper_bound_only",
+          "camera_4k"
+        ],
+        [
+          "upper_bound_only",
+          "light_1"
+        ],
+        [
+          "upper_bound_only",
+          "scanning_sonar"
+        ],
+        [
+          "proxy",
+          "battery_losses"
+        ],
+        [
+          "grade_D",
+          "battery OCV curve"
+        ],
+        [
+          "conversion_unverified",
+          "payload rail"
+        ]
+      ],
+      "unknown": [
+        "conversion:payload"
+      ]
+    },
+    "Gemini 720is (multibeam) | 30Q cell-level OCV proxy (C)": {
+      "battery": "30Q cell-level OCV proxy (C)",
+      "suite": "Gemini 720is (multibeam)",
+      "terminal_Wh": 97.61840204541605,
+      "soc_used": 0.34068884350545325,
+      "minimum_voltage_V": 15.205953125393833,
+      "propulsion_Wh": 75.1621937120817,
+      "payload_rail_Wh": 22.456208333333663,
+      "requirement": {
+        "nominal": {
+          "verdict": "PASS",
+          "energy_Wh": 97.61840204541605
+        },
+        "evidence-aware": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 78.71330482319362,
+          "supported_high_Wh": null,
+          "open_high": [
+            "conversion:payload",
+            "dvl.ACTIVE",
+            "imaging_sonar.supply_conversion",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ],
+          "unknown": [
+            "imaging_sonar.supply_conversion",
+            "conversion:payload",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ]
+        },
+        "strict (grade B, strict dynamics, propulsion bracket)": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 3.551111111111922,
+          "supported_high_Wh": null,
+          "open_high": [
+            "H1.THRUST",
+            "H2.THRUST",
+            "H3.THRUST",
+            "H4.THRUST",
+            "V1.THRUST",
+            "V2.THRUST",
+            "V3.THRUST",
+            "V4.THRUST",
+            "conversion:payload",
+            "dvl.ACTIVE",
+            "imaging_sonar.supply_conversion",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ],
+          "unknown": [
+            "imaging_sonar.supply_conversion",
+            "conversion:payload",
+            "imaging_sonar_step_up_converter.unconfigured"
+          ]
+        }
+      },
+      "warnings": [
+        [
+          "unknown",
+          "imaging_sonar_step_up_converter"
+        ],
+        [
+          "upper_bound_only",
+          "bluerobotics-lumen_2"
+        ],
+        [
+          "upper_bound_only",
+          "camera_4k"
+        ],
+        [
+          "upper_bound_only",
+          "imaging_sonar"
+        ],
+        [
+          "upper_bound_only",
+          "light_1"
+        ],
+        [
+          "proxy",
+          "battery_losses"
+        ],
+        [
+          "supply_domain_mismatch",
+          "imaging_sonar"
+        ],
+        [
+          "conversion_unverified",
+          "payload rail"
+        ]
+      ],
+      "unknown": [
+        "imaging_sonar.supply_conversion",
+        "conversion:payload",
+        "imaging_sonar_step_up_converter.unconfigured"
+      ]
+    },
+    "Oculus M750d (multibeam) | 30Q cell-level OCV proxy (C)": {
+      "battery": "30Q cell-level OCV proxy (C)",
+      "suite": "Oculus M750d (multibeam)",
+      "terminal_Wh": 99.3759215908223,
+      "soc_used": 0.34709410593245515,
+      "minimum_voltage_V": 15.174247527500343,
+      "propulsion_Wh": 75.14415770193247,
+      "payload_rail_Wh": 24.23176388888815,
+      "requirement": {
+        "nominal": {
+          "verdict": "PASS",
+          "energy_Wh": 99.3759215908223
+        },
+        "evidence-aware": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 77.36360214637835,
+          "supported_high_Wh": null,
+          "open_high": [
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        },
+        "strict (grade B, strict dynamics, propulsion bracket)": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 2.219444444445628,
+          "supported_high_Wh": null,
+          "open_high": [
+            "H1.THRUST",
+            "H2.THRUST",
+            "H3.THRUST",
+            "H4.THRUST",
+            "V1.THRUST",
+            "V2.THRUST",
+            "V3.THRUST",
+            "V4.THRUST",
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        }
+      },
+      "warnings": [
+        [
+          "upper_bound_only",
+          "bluerobotics-lumen_2"
+        ],
+        [
+          "upper_bound_only",
+          "camera_4k"
+        ],
+        [
+          "upper_bound_only",
+          "imaging_sonar"
+        ],
+        [
+          "upper_bound_only",
+          "light_1"
+        ],
+        [
+          "proxy",
+          "battery_losses"
+        ],
+        [
+          "conversion_unverified",
+          "payload rail"
+        ]
+      ],
+      "unknown": [
+        "conversion:payload"
+      ]
+    },
+    "Ping360 (scanning, lower capability) | 30Q cell-level OCV proxy (C)": {
+      "battery": "30Q cell-level OCV proxy (C)",
+      "suite": "Ping360 (scanning, lower capability)",
+      "terminal_Wh": 92.78612254867555,
+      "soc_used": 0.32315942095769057,
+      "minimum_voltage_V": 15.292658148486744,
+      "propulsion_Wh": 75.21269199312552,
+      "payload_rail_Wh": 17.573430555555813,
+      "requirement": {
+        "nominal": {
+          "verdict": "PASS",
+          "energy_Wh": 92.78612254867555
+        },
+        "evidence-aware": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 75.21269199311973,
+          "supported_high_Wh": null,
+          "open_high": [
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        },
+        "strict (grade B, strict dynamics, propulsion bracket)": {
+          "verdict": "INDETERMINATE",
+          "supported_low_Wh": 0.0,
+          "supported_high_Wh": null,
+          "open_high": [
+            "H1.THRUST",
+            "H2.THRUST",
+            "H3.THRUST",
+            "H4.THRUST",
+            "V1.THRUST",
+            "V2.THRUST",
+            "V3.THRUST",
+            "V4.THRUST",
+            "conversion:payload",
+            "dvl.ACTIVE"
+          ],
+          "unknown": [
+            "conversion:payload"
+          ]
+        }
+      },
+      "warnings": [
+        [
+          "upper_bound_only",
+          "bluerobotics-lumen_2"
+        ],
+        [
+          "upper_bound_only",
+          "camera_4k"
+        ],
+        [
+          "upper_bound_only",
+          "light_1"
+        ],
+        [
+          "upper_bound_only",
+          "scanning_sonar"
+        ],
+        [
+          "proxy",
+          "battery_losses"
+        ],
+        [
+          "conversion_unverified",
+          "payload rail"
+        ]
+      ],
+      "unknown": [
+        "conversion:payload"
+      ]
+    }
+  },
+  "decimation_check": {
+    "native_100Hz_terminal_Wh": 2.1163592251651275,
+    "ten_Hz_averaged_wrench_Wh": 2.116363421524367,
+    "relative_difference": 1.9828199246951783e-06,
+    "note": "10 Hz run on the wrench averaged over 10 native ticks; the relative difference to the 100 Hz native run of the same cycle is reported above and applies to every configuration alike"
+  },
+  "ranking": [
+    {
+      "battery": "placeholder OCV (D)",
+      "a": "Gemini 720is (multibeam)",
+      "b": "Oculus M750d (multibeam)",
+      "nominal_a_lower": true,
+      "evidence-aware": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      },
+      "strict grade B": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      }
+    },
+    {
+      "battery": "placeholder OCV (D)",
+      "a": "Gemini 720is (multibeam)",
+      "b": "Ping360 (scanning, lower capability)",
+      "nominal_a_lower": false,
+      "evidence-aware": {
+        "verdict": "B_LOWER_SUPPORTED",
+        "difference_low_Wh": 2.389472049685963,
+        "difference_high_Wh": null
+      },
+      "strict grade B": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      }
+    },
+    {
+      "battery": "placeholder OCV (D)",
+      "a": "Oculus M750d (multibeam)",
+      "b": "Ping360 (scanning, lower capability)",
+      "nominal_a_lower": false,
+      "evidence-aware": {
+        "verdict": "B_LOWER_SUPPORTED",
+        "difference_low_Wh": 1.0394921059871067,
+        "difference_high_Wh": null
+      },
+      "strict grade B": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      }
+    },
+    {
+      "battery": "30Q cell-level OCV proxy (C)",
+      "a": "Gemini 720is (multibeam)",
+      "b": "Oculus M750d (multibeam)",
+      "nominal_a_lower": true,
+      "evidence-aware": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      },
+      "strict grade B": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      }
+    },
+    {
+      "battery": "30Q cell-level OCV proxy (C)",
+      "a": "Gemini 720is (multibeam)",
+      "b": "Ping360 (scanning, lower capability)",
+      "nominal_a_lower": false,
+      "evidence-aware": {
+        "verdict": "B_LOWER_SUPPORTED",
+        "difference_low_Wh": 2.390890607845321,
+        "difference_high_Wh": null
+      },
+      "strict grade B": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      }
+    },
+    {
+      "battery": "30Q cell-level OCV proxy (C)",
+      "a": "Oculus M750d (multibeam)",
+      "b": "Ping360 (scanning, lower capability)",
+      "nominal_a_lower": false,
+      "evidence-aware": {
+        "verdict": "B_LOWER_SUPPORTED",
+        "difference_low_Wh": 1.0411879310293117,
+        "difference_high_Wh": null
+      },
+      "strict grade B": {
+        "verdict": "RANKING_NOT_SUPPORTED",
+        "difference_low_Wh": null,
+        "difference_high_Wh": null
+      }
+    }
+  ],
+  "battery_model": [
+    {
+      "suite": "Gemini 720is (multibeam)",
+      "terminal_Wh": [
+        97.36105091577228,
+        97.61840204541605
+      ],
+      "difference_percent": 0.2643265733300204,
+      "verdict_placeholder_vs_proxy": "RANKING_NOT_SUPPORTED"
+    },
+    {
+      "suite": "Oculus M750d (multibeam)",
+      "terminal_Wh": [
+        99.11829319405264,
+        99.3759215908223
+      ],
+      "difference_percent": 0.25992013024809246,
+      "verdict_placeholder_vs_proxy": "RANKING_NOT_SUPPORTED"
+    },
+    {
+      "suite": "Ping360 (scanning, lower capability)",
+      "terminal_Wh": [
+        92.53018997683444,
+        92.78612254867555
+      ],
+      "difference_percent": 0.27659358735261375,
+      "verdict_placeholder_vs_proxy": "RANKING_NOT_SUPPORTED"
+    }
+  ],
+  "dynamics_bracket": {
+    "range": [
+      0.11,
+      1.5
+    ],
+    "source": "EXP10 parts 1 and 5 (published resistance x T200 inflow bias)",
+    "rows": [
+      {
+        "run": "Gemini 720is (multibeam) | 30Q cell-level OCV proxy (C)",
+        "propulsion_Wh": 75.1621937120817,
+        "other_Wh": 22.456208333334345,
+        "terminal_Wh_at_low": 30.724049641663335,
+        "terminal_Wh_at_high": 135.19949890145688,
+        "fits_at_low": true,
+        "fits_at_nominal": true,
+        "fits_at_high": true
+      },
+      {
+        "run": "Oculus M750d (multibeam) | 30Q cell-level OCV proxy (C)",
+        "propulsion_Wh": 75.14415770193247,
+        "other_Wh": 24.23176388888983,
+        "terminal_Wh_at_low": 32.497621236102404,
+        "terminal_Wh_at_high": 136.94800044178854,
+        "fits_at_low": true,
+        "fits_at_nominal": true,
+        "fits_at_high": true
+      },
+      {
+        "run": "Ping360 (scanning, lower capability) | 30Q cell-level OCV proxy (C)",
+        "propulsion_Wh": 75.21269199312552,
+        "other_Wh": 17.573430555550033,
+        "terminal_Wh_at_low": 25.84682667479384,
+        "terminal_Wh_at_high": 130.3924685452383,
+        "fits_at_low": true,
+        "fits_at_nominal": true,
+        "fits_at_high": true
+      }
+    ]
+  },
+  "what_if_eta": {
+    "Gemini 720is (multibeam) | 30Q cell-level OCV proxy (C)": {
+      "0.8": 103.23245412874947,
+      "0.85": 101.58126233953375,
+      "0.9": 100.11353630467535,
+      "0.95": 98.80030774717045
+    },
+    "Oculus M750d (multibeam) | 30Q cell-level OCV proxy (C)": {
+      "0.8": 105.43386256304434,
+      "0.85": 103.65211521827315,
+      "0.9": 102.06833980069877,
+      "0.95": 100.65127758497431
+    },
+    "Ping360 (scanning, lower capability) | 30Q cell-level OCV proxy (C)": {
+      "0.8": 97.17948018756451,
+      "0.85": 95.88731617612657,
+      "0.9": 94.73872594373731,
+      "0.95": 93.71103994633638
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Blue Robotics Celsius temperature sensor: 10 uA at 1 sample/s; ACTIVE is the upper bound 10 uA x 5.5 V.
+name: temperature_sensor
+device: bluerobotics_celsius
+category: sensors
+active_is_upper_bound: true
+supply_V: [1.8, 5.5]
+states:
+  ACTIVE: {evidence: bluerobotics_celsius.power_1sps_bound}
+initial_state: ACTIVE

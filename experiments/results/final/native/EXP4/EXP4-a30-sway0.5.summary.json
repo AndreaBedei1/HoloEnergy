@@ -1,0 +1,629 @@
+{
+  "spec": {
+    "label": "EXP4-a30-sway0.5",
+    "group": "EXP4",
+    "layout": "L8-HV-a30",
+    "mapping": "wrench_equivalent",
+    "current_m_s": [
+      0.0,
+      -0.5,
+      0.0
+    ],
+    "plan": "station"
+  },
+  "layout": {
+    "layout": "L8-HV-a30",
+    "description": "Heavy with horizontal thrusters at 30 deg (45 deg = BlueROV2)",
+    "geometry_grade": "D",
+    "action_mode": "wrench",
+    "mapping": "wrench_equivalent",
+    "configured_actuators": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "V1",
+      "V2",
+      "V3",
+      "V4"
+    ],
+    "backend_actuator_count": 8,
+    "allocation_method": "redistributed",
+    "layout_rank": 6,
+    "native_clamp_N": 28.75,
+    "agent_type": "BlueROV2"
+  },
+  "config_sha256": "05bfccbd2001bb00c3983b2ef4c433606f8271bda5fa97e7b117158bdc7c4a6e",
+  "battery": {
+    "model": "rint",
+    "internal_resistance_ohm": 0.01329
+  },
+  "metrics": {
+    "duration_s": 90.0,
+    "mean_tracking_error_m": 0.17674298992726672,
+    "max_tracking_error_m": 0.9700917601585388,
+    "final_tracking_error_m": 0.0009035236435011029,
+    "mean_tail_tracking_error_m": 0.007562974565778859,
+    "max_abs_roll_pitch_deg": 0.0,
+    "mean_allocation_residual_norm": 7.759273323888265e-15,
+    "max_allocation_residual_norm": 2.0030103422192867e-14,
+    "allocation_saturated_fraction": 0.0,
+    "native_saturated_fraction": 0.0,
+    "max_backend_residual_norm": 1.016039862373747e-14,
+    "peak_actuator_force_N": 31.2578140462509,
+    "mean_tail_actuator_force_N": [
+      22.31491921739781,
+      22.314919217397804,
+      22.31491921739781,
+      22.31491921739781,
+      9.02814311309071e-16,
+      9.03461485954211e-16,
+      9.033940922894934e-16,
+      9.02881704973789e-16
+    ],
+    "peak_total_power_W": 845.5690651196084,
+    "mean_total_power_W": 527.3969400092966,
+    "mean_tail_propulsion_W": 501.6474820924869,
+    "propulsion_Wh": 13.041173500232457,
+    "sensors_Wh": 0.027499999999995,
+    "compute_Wh": 0.1162500000000102,
+    "auxiliaries_Wh": 0.0,
+    "communications_Wh": 0.0,
+    "battery_losses_Wh": 0.37518344808646537,
+    "category_energy_Wh": {
+      "propulsion": 13.041173500232457,
+      "sensors": 0.027499999999995,
+      "compute": 0.1162500000000102,
+      "communications": 0.0,
+      "auxiliaries": 0.0,
+      "converters": 3.123427442612106e-18,
+      "battery_losses": 0.37518344808646537
+    },
+    "terminal_Wh": 13.184923500232461,
+    "phase_energy_Wh": {
+      "station_keeping": {
+        "duration_s": 90.00000000000914,
+        "terminal_energy_Wh": 13.184923500232417,
+        "battery_losses_Wh": 0.37518344808646537
+      }
+    },
+    "initial_soc": 0.9999999471674964,
+    "final_soc": 0.9547934859795906,
+    "soc_loss": 0.04520646118790583,
+    "peak_current_A": 52.623791524202076,
+    "min_voltage_V": 16.06818970333456,
+    "min_derating_factor": 1.0,
+    "derated_tick_fraction": 0.0,
+    "battery_states": [
+      "NORMAL"
+    ],
+    "peak_battery_temperature_C": 20.343918488189125,
+    "steady_window_s": 30.0,
+    "steady_mean_propulsion_W": 507.6996351466005,
+    "steady_propulsion_Wh": 4.230830292888337,
+    "steady_mean_tracking_error_m": 0.007562974565778859,
+    "steady_derated_fraction": 0.0
+  },
+  "chain": {
+    "force_steps": 8999,
+    "max_abs_force_residual_N": [
+      1.0658141036401503e-14,
+      2.8571430122248387e-05,
+      2.3139220506818816e-23
+    ],
+    "rms_force_residual_N": [
+      6.6619986939991596e-15,
+      2.3307340797652083e-06,
+      4.8636795303118446e-24
+    ],
+    "max_abs_thruster_power_residual_W": 4.007461029686965e-12,
+    "wrench_equivalence": {
+      "mapping": "wrench_equivalent",
+      "max_residual_norm": 1.016039862373747e-14,
+      "mean_residual_norm": 3.9459007761696515e-15,
+      "ticks_above_1e-6": 0,
+      "fraction_above_1e-6": 0.0
+    },
+    "status": "PASS"
+  },
+  "evidence": {
+    "energy_Wh": {
+      "A": 0.046249999999993546,
+      "B": 13.138673500232471,
+      "C": 0.37518344808646537,
+      "D": 3.123427442612106e-18
+    },
+    "share_percent": {
+      "A": 0.34107400609939315,
+      "B": 96.89210822825623,
+      "C": 2.766817765644374,
+      "D": 2.3033944013246314e-17
+    },
+    "total_Wh": 13.56010694831893,
+    "definition": "Share of predicted energy whose electrical power model parameters carry each evidence grade; vehicle hydrodynamics are simulator-owned and excluded.",
+    "upper_bound_energy_Wh": 0.027499999999995,
+    "upper_bound_share_percent": 0.20280076038341438,
+    "proxy_energy_Wh": 0.0,
+    "voltage_dependence": {
+      "bus_voltage": "L1 OCV(SOC) - I R",
+      "ocv_record": "bluerobotics_4s_18ah.ocv_curve",
+      "ocv_grade": "D",
+      "voltage_dependent_energy_Wh": 13.416356948318926,
+      "note": "propulsion and battery-loss energy depend on the bus voltage; the OCV curve is a placeholder (grade D)"
+    },
+    "proxy_share_percent": 0.0,
+    "stale_evidence_links": [],
+    "upper_bound_meaning": "energy computed from published maxima/upper bounds: the true value is expected to be lower, so these shares bias the prediction upward",
+    "propulsion_record": "bluerobotics_t200.static_force_power_curve",
+    "battery_loss_record": "bluerobotics_4s_18ah.dc_resistance_cell_derived",
+    "vehicle_relation": "user",
+    "unconfigured_components": [
+      {
+        "component": "tether_interface",
+        "device": "bluerobotics_fathom_x_tether_interface"
+      },
+      {
+        "component": "esc_standby",
+        "device": "bluerobotics_basic_esc"
+      }
+    ],
+    "legacy_components_without_evidence": [],
+    "double_counting_warnings": [],
+    "excluded_from_coverage": "vehicle hydrodynamics (simulator-owned, not validated) and unconfigured loads"
+  },
+  "summary": {
+    "category_energy_Wh": {
+      "propulsion": 13.041173500232457,
+      "sensors": 0.027499999999995,
+      "compute": 0.1162500000000102,
+      "communications": 0.0,
+      "auxiliaries": 0.0,
+      "converters": 3.123427442612106e-18,
+      "battery_losses": 0.37518344808646537
+    },
+    "terminal_energy_Wh": 13.184923500232461,
+    "total_ocv_work_Wh": 13.560106948318927,
+    "phases": {
+      "station_keeping": {
+        "duration_s": 90.00000000000914,
+        "terminal_energy_Wh": 13.184923500232417,
+        "battery_losses_Wh": 0.37518344808646537
+      }
+    },
+    "device_energy_Wh": {
+      "H1": 2.6794320938406035,
+      "H2": 3.8411546562756262,
+      "H3": 2.679432093840604,
+      "H4": 3.841154656275628,
+      "V1": 5.0923592785543073e-17,
+      "V2": 4.5836055946506096e-17,
+      "V3": 4.583254531289747e-17,
+      "V4": 5.092749440366295e-17,
+      "navigator": 0.018749999999998546,
+      "companion_computer": 0.09750000000001177,
+      "camera": 0.027499999999995,
+      "light_1": 0.0,
+      "light_2": 0.0,
+      "tether_interface": 0.0,
+      "esc_standby": 0.0
+    },
+    "device_state_energy_Wh": {
+      "navigator": {
+        "ACTIVE": 0.018749999999998546
+      },
+      "companion_computer": {
+        "VIDEO": 0.09750000000001177
+      },
+      "camera": {
+        "ACTIVE": 0.027499999999995
+      },
+      "light_1": {
+        "OFF": 0.0
+      },
+      "light_2": {
+        "OFF": 0.0
+      },
+      "tether_interface": {
+        "OFF": 0.0
+      },
+      "esc_standby": {
+        "OFF": 0.0
+      },
+      "H1": {
+        "THRUST": 2.6794320938406035
+      },
+      "H2": {
+        "THRUST": 3.8411546562756262
+      },
+      "H3": {
+        "THRUST": 2.679432093840604
+      },
+      "H4": {
+        "THRUST": 3.841154656275628
+      },
+      "V1": {
+        "THRUST": 5.0923592785543073e-17
+      },
+      "V2": {
+        "THRUST": 4.5836055946506096e-17
+      },
+      "V3": {
+        "THRUST": 4.583254531289747e-17
+      },
+      "V4": {
+        "THRUST": 5.092749440366295e-17
+      }
+    }
+  },
+  "energy_report": {
+    "run_id": "9956b068-9819-43b8-94ef-8224423298c5",
+    "profile": {
+      "profile_id": "bluerov2-heavy",
+      "profile_version": "0.2.0",
+      "vehicle": "BlueROV2 Heavy (HoloOcean 2.3.0)"
+    },
+    "duration_s": 90.00000000000914,
+    "terminal_energy_Wh": 13.184923500232461,
+    "total_ocv_work_Wh": 13.560106948318927,
+    "soc_initial": 1.0,
+    "soc_final": 0.9547934859795906,
+    "peak_current_A": 52.623791524202076,
+    "minimum_voltage_V": 16.06818970333456,
+    "category_energy_Wh": {
+      "propulsion": 13.041173500232457,
+      "sensors": 0.027499999999995,
+      "compute": 0.1162500000000102,
+      "communications": 0.0,
+      "auxiliaries": 0.0,
+      "converters": 3.123427442612106e-18,
+      "battery_losses": 0.37518344808646537
+    },
+    "device_energy_Wh": {
+      "H1": 2.6794320938406035,
+      "H2": 3.8411546562756262,
+      "H3": 2.679432093840604,
+      "H4": 3.841154656275628,
+      "V1": 5.0923592785543073e-17,
+      "V2": 4.5836055946506096e-17,
+      "V3": 4.583254531289747e-17,
+      "V4": 5.092749440366295e-17,
+      "navigator": 0.018749999999998546,
+      "companion_computer": 0.09750000000001177,
+      "camera": 0.027499999999995,
+      "light_1": 0.0,
+      "light_2": 0.0,
+      "tether_interface": 0.0,
+      "esc_standby": 0.0
+    },
+    "device_state_energy_Wh": {
+      "navigator": {
+        "ACTIVE": 0.018749999999998546
+      },
+      "companion_computer": {
+        "VIDEO": 0.09750000000001177
+      },
+      "camera": {
+        "ACTIVE": 0.027499999999995
+      },
+      "light_1": {
+        "OFF": 0.0
+      },
+      "light_2": {
+        "OFF": 0.0
+      },
+      "tether_interface": {
+        "OFF": 0.0
+      },
+      "esc_standby": {
+        "OFF": 0.0
+      },
+      "H1": {
+        "THRUST": 2.6794320938406035
+      },
+      "H2": {
+        "THRUST": 3.8411546562756262
+      },
+      "H3": {
+        "THRUST": 2.679432093840604
+      },
+      "H4": {
+        "THRUST": 3.841154656275628
+      },
+      "V1": {
+        "THRUST": 5.0923592785543073e-17
+      },
+      "V2": {
+        "THRUST": 4.5836055946506096e-17
+      },
+      "V3": {
+        "THRUST": 4.583254531289747e-17
+      },
+      "V4": {
+        "THRUST": 5.092749440366295e-17
+      }
+    },
+    "phases": {
+      "station_keeping": {
+        "duration_s": 90.00000000000914,
+        "terminal_energy_Wh": 13.184923500232417,
+        "battery_losses_Wh": 0.37518344808646537
+      }
+    },
+    "evidence": {
+      "energy_Wh": {
+        "A": 0.046249999999993546,
+        "B": 13.138673500232471,
+        "C": 0.37518344808646537,
+        "D": 3.123427442612106e-18
+      },
+      "share_percent": {
+        "A": 0.34107400609939315,
+        "B": 96.89210822825623,
+        "C": 2.766817765644374,
+        "D": 2.3033944013246314e-17
+      },
+      "total_Wh": 13.56010694831893,
+      "definition": "Share of predicted energy whose electrical power model parameters carry each evidence grade; vehicle hydrodynamics are simulator-owned and excluded.",
+      "upper_bound_energy_Wh": 0.027499999999995,
+      "upper_bound_share_percent": 0.20280076038341438,
+      "proxy_energy_Wh": 0.0,
+      "voltage_dependence": {
+        "bus_voltage": "L1 OCV(SOC) - I R",
+        "ocv_record": "bluerobotics_4s_18ah.ocv_curve",
+        "ocv_grade": "D",
+        "voltage_dependent_energy_Wh": 13.416356948318926,
+        "note": "propulsion and battery-loss energy depend on the bus voltage; the OCV curve is a placeholder (grade D)"
+      },
+      "proxy_share_percent": 0.0,
+      "stale_evidence_links": [],
+      "upper_bound_meaning": "energy computed from published maxima/upper bounds: the true value is expected to be lower, so these shares bias the prediction upward",
+      "propulsion_record": "bluerobotics_t200.static_force_power_curve",
+      "battery_loss_record": "bluerobotics_4s_18ah.dc_resistance_cell_derived",
+      "vehicle_relation": "user",
+      "unconfigured_components": [
+        {
+          "component": "tether_interface",
+          "device": "bluerobotics_fathom_x_tether_interface"
+        },
+        {
+          "component": "esc_standby",
+          "device": "bluerobotics_basic_esc"
+        }
+      ],
+      "legacy_components_without_evidence": [],
+      "double_counting_warnings": [],
+      "excluded_from_coverage": "vehicle hydrodynamics (simulator-owned, not validated) and unconfigured loads"
+    },
+    "intervals": {
+      "method": "Propagate published parameter ranges to mission energy (deterministic interval analysis).",
+      "terminal_energy_Wh": {
+        "nominal": 13.184923500232461,
+        "low": 13.184923500232461,
+        "high": 13.194986000232461,
+        "open_low": [
+          "camera.ACTIVE",
+          "companion_computer.VIDEO",
+          "navigator.ACTIVE"
+        ],
+        "open_high": []
+      },
+      "total_ocv_work_Wh_nominal": 13.560106948318927,
+      "battery_losses": {
+        "record": "bluerobotics_4s_18ah.dc_resistance_cell_derived",
+        "interval_Wh": [
+          0.33763687277006216,
+          null
+        ],
+        "open_upper": true,
+        "note": "first-order: resistive loss scaled with resistance at fixed current"
+      },
+      "contributions": [
+        {
+          "device": "navigator",
+          "state": "ACTIVE",
+          "energy_Wh": 0.018749999999998546,
+          "record": "bluerobotics_navigator.power_typical",
+          "ratio": [
+            null,
+            1.07
+          ]
+        },
+        {
+          "device": "companion_computer",
+          "state": "VIDEO",
+          "energy_Wh": 0.09750000000001177,
+          "record": "rpi4b.video",
+          "ratio": [
+            null,
+            1.0897435897435899
+          ]
+        },
+        {
+          "device": "camera",
+          "state": "ACTIVE",
+          "energy_Wh": 0.027499999999995,
+          "record": "bluerobotics_lowlight_usb_camera.power_max",
+          "ratio": [
+            null,
+            1.0
+          ]
+        }
+      ],
+      "excluded": "propulsion (manufacturer curve without published measurement uncertainty) and dynamics (simulator-owned); unconfigured loads are absent, not bounded"
+    },
+    "incomplete": [
+      {
+        "component": "tether_interface",
+        "device": "bluerobotics_fathom_x_tether_interface"
+      },
+      {
+        "component": "esc_standby",
+        "device": "bluerobotics_basic_esc"
+      }
+    ],
+    "warnings": [
+      "placeholder: battery.capacity_temperature_curve",
+      "placeholder: battery.max_current_temperature_curve",
+      "placeholder: battery.ocv_curve",
+      "placeholder: battery.resistance_temperature_curve",
+      "placeholder: thermal.cooling_coeff_W_per_C",
+      "placeholder: thermal.derating_temperature_C",
+      "placeholder: thermal.thermal_capacity_J_per_C",
+      "Battery temperature tables are not characterized for this pack",
+      "incomplete configuration: tether_interface (bluerobotics_fathom_x_tether_interface) has no defensible power and is excluded from the electrical bus",
+      "incomplete configuration: esc_standby (bluerobotics_basic_esc) has no defensible power and is excluded from the electrical bus",
+      "camera.ACTIVE uses a datasheet maximum, not a mean"
+    ],
+    "provenance": {
+      "holoenergy_version": "0.2.0",
+      "git": {
+        "commit": "81b91ea68eb4d139f1582fa2230e696497daba03",
+        "dirty": false,
+        "working_tree_status": ""
+      },
+      "holoocean_version": "2.3.0",
+      "resolved_config_sha256": "05bfccbd2001bb00c3983b2ef4c433606f8271bda5fa97e7b117158bdc7c4a6e",
+      "random_seed": null,
+      "scenario": null,
+      "python_version": "3.10.20",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "evidence_registry_version": "0.2.0",
+      "actuation": {
+        "action_mode": "wrench",
+        "mapping": "wrench_equivalent",
+        "configured_actuators": [
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "V1",
+          "V2",
+          "V3",
+          "V4"
+        ],
+        "backend_actuator_count": 8,
+        "allocation_method": "redistributed",
+        "layout_rank": 6,
+        "native_clamp_N": 28.75,
+        "agent_type": "BlueROV2"
+      },
+      "fidelity_level": "L1",
+      "dt_s": 0.01
+    },
+    "notes": [
+      "Simulation output; physical validation is not implied.",
+      "Terminal energy = propulsion + sensors + compute + communications + auxiliaries + converter losses; total OCV work adds battery losses."
+    ],
+    "soc_loss": 0.04520651402040943
+  },
+  "warnings": [
+    "placeholder: battery.capacity_temperature_curve",
+    "placeholder: battery.max_current_temperature_curve",
+    "placeholder: battery.ocv_curve",
+    "placeholder: battery.resistance_temperature_curve",
+    "placeholder: thermal.cooling_coeff_W_per_C",
+    "placeholder: thermal.derating_temperature_C",
+    "placeholder: thermal.thermal_capacity_J_per_C",
+    "Battery temperature tables are not characterized for this pack",
+    "incomplete configuration: tether_interface (bluerobotics_fathom_x_tether_interface) has no defensible power and is excluded from the electrical bus",
+    "incomplete configuration: esc_standby (bluerobotics_basic_esc) has no defensible power and is excluded from the electrical bus",
+    "camera.ACTIVE uses a datasheet maximum, not a mean"
+  ],
+  "timing": {
+    "wall_s": 150.08891419973224,
+    "env_step_wall_s": 142.83226629905403,
+    "ticks": 9000
+  },
+  "provenance": {
+    "holoenergy_version": "0.2.0",
+    "git": {
+      "commit": "81b91ea68eb4d139f1582fa2230e696497daba03",
+      "dirty": false,
+      "working_tree_status": ""
+    },
+    "backend": {
+      "binary_path": "<build-root>\\packages\\patched-after\\Ocean\\Windows\\Holodeck\\Binaries\\Win64\\Holodeck.exe",
+      "binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+      "binary_size_bytes": 255722496,
+      "pdb_sha256": "5b550ef34763ed0a1ac19701a48ec11e371c243731a1fe83ecdd70a5c156bf7e",
+      "package_root": "<build-root>\\packages\\patched-after\\Ocean",
+      "package_config_path": "<build-root>\\packages\\patched-after\\Ocean\\config.json",
+      "package_config_sha256": "f9830d1a259645a8671e26a614c5e8be8750afe7c0ccba4612ed84e01d660bcd",
+      "build_manifest_path": "<build-root>\\packages\\patched-after\\Ocean\\holoenergy_build_manifest.json",
+      "build_manifest_sha256": "219b74d4925a5fa1a4e9ad58e2a2031d60d47e6a2730d6b2715976b815dc234a",
+      "build_variant": "patched-after",
+      "build_source_commit": "49e70552dfd97273b7dfbe755fbe65d7738b24b7",
+      "build_patch_sha256": "00f1b30383f4f40544a44c8660b84c4ade31c25bf6409b0d662a21728ab488fa"
+    },
+    "source_parameters": {
+      "mass_kg": 11.5,
+      "drag_coefficient": 0.8,
+      "area_m2": 0.45,
+      "density_kg_m3": 997.0,
+      "ue_units_per_m": 100.0,
+      "linear_damping_per_s": 1.0,
+      "source_drag_scale_to_SI": 1.0,
+      "explicit_drag_unit_conversion": true,
+      "fully_submerged_ratio": 1.0,
+      "neutral_volume_m3": 0.011534603811434303,
+      "parameter_origin": "official/local C++ literals; no runtime fit"
+    },
+    "physics_rate_hz": 100,
+    "controller": {
+      "position_P_N_per_m": 20.0,
+      "velocity_D_Ns_per_m": 15.0,
+      "position_I_N_per_m_s": 5.0,
+      "integral_clip_m_s": 10.0,
+      "attitude_P_Nm_per_rad": 5.0,
+      "angular_D_Nms_per_rad": 2.0,
+      "origin": "user-selected demonstration gains, not calibrated; unchanged from examples/native_station_keeping.py"
+    },
+    "station_s": 90.0,
+    "end_hold_s": 10.0,
+    "current_sign_convention": "head-on: station-keeping and transit currents along -x (vehicle faces +x)",
+    "steady_window_s": 30.0,
+    "schedules": {
+      "inspection-at-site": {
+        "bluerobotics_4k_camera": [
+          "stop",
+          "hold_turn",
+          "yaw"
+        ],
+        "tritech_gemini_720is": [
+          "stop",
+          "hold_turn",
+          "yaw"
+        ],
+        "bluerobotics_lumen": [
+          "stop",
+          "hold_turn",
+          "yaw"
+        ]
+      },
+      "ai-at-site": {
+        "jetson_orin_nx_16gb": [
+          "stop",
+          "hold_turn",
+          "yaw"
+        ]
+      }
+    },
+    "evidence_registry": {
+      "version": "0.2.0",
+      "records": 183,
+      "sources": 146
+    },
+    "random_seed": "none (deterministic plan, controller and fixed-step physics)",
+    "started_utc": "2026-11-12T23:42:17.547561+00:00"
+  },
+  "traces": {
+    "full_per_tick": {
+      "path": "<repo>\\logs\\final\\full\\EXP4-a30-sway0.5.trace.jsonl.gz",
+      "content_sha256": "792c8dbc0836a78d1883473149f577df5738365f135f084e45165f8a6548af61"
+    },
+    "downsampled_0.1s": {
+      "path": "EXP4-a30-sway0.5.trace10.jsonl.gz",
+      "content_sha256": "df2d7d693dcb6fab4e1baa12d9a7b2be1eab7544a55b4cfaf44c6101bbf481c3"
+    }
+  }
+}

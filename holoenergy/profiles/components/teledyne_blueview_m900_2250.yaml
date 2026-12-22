@@ -1,0 +1,10 @@
+# Teledyne BlueView M900-2250-130: only maximum power per operating frequency is published (24 VDC, non-VDSL unit).
+name: imaging_sonar_blueview
+device: teledyne_blueview_m900_2250
+category: sensors
+active_is_upper_bound: true
+supply_V: [12, 48]
+states:
+  ACTIVE_900KHZ: {evidence: teledyne_blueview_m900_2250.power_max_900khz}
+  ACTIVE_2250KHZ: {evidence: teledyne_blueview_m900_2250.power_max_2250khz}
+initial_state: ACTIVE_900KHZ

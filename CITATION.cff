@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this software with its exact version and commit."
+type: software
+title: "HoloEnergy: an evidence-aware framework for mission-energy simulation of underwater robots"
+authors:
+  - family-names: Bedei
+    given-names: Andrea
+version: 0.4.0
+date-released: "2026-12-22"
+repository-code: "https://github.com/AndreaBedei1/HoloEnergy"
+url: "https://github.com/AndreaBedei1/HoloEnergy"
+license: MIT
+abstract: >-
+  Python framework that simulates the electrical energy of an underwater robot during a
+  mission run in the HoloOcean simulator: configurable actuator layouts with wrench
+  allocation, thruster tables, components with power states, supply rails, energy-bucket and
+  equivalent-circuit battery models whose voltage and current limits act on the simulated
+  thrust, and modem energy from DESERT Underwater network events. Parameters are linked to
+  graded evidence records, published ranges are propagated to energy intervals, and decision
+  functions report which conclusions the evidence supports. No vehicle-level validation is
+  claimed.
+keywords:
+  - underwater robotics
+  - mission energy
+  - battery model
+  - co-simulation
+  - HoloOcean
+  - DESERT Underwater

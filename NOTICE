@@ -1,0 +1,20 @@
+The MIT license covers project-authored software and documentation.
+It does not relicense third-party manufacturer datasets, scientific articles,
+or quoted/extracted research records. Those retain their original rights.
+
+Blue Robotics T200 performance data (September 2019):
+https://cad.bluerobotics.com/T200-Public-Performance-Data-10-20V-September-2019.xlsx
+The original workbook and a traceable processed profile are included for model
+reproducibility. No independent license grant for these data is asserted here.
+Consult Blue Robotics for conditions of reuse. See docs/scientific_sources.md
+and each profile's metadata for attribution, transformations and limitations.
+
+HoloOcean is an independently installed optional dependency. Its code, engine,
+world packages and trademarks are not covered by this project's license.
+
+Panasonic 18650PF Li-ion battery data (P. Kollmeyer, Mendeley Data V1, 2018,
+doi:10.17632/wykht8y7tg.1, CC BY 4.0) are used by experiments/battery_validation.
+They are not stored in this repository; fetch_data.py downloads them and checks their
+SHA-256. Results derived from them are format conversions and model comparisons.
+The values reported by gz_ecm_battery_plugin (doi:10.5281/zenodo.22905761, MIT) and
+quoted in that folder's summary table are attributed to their authors.

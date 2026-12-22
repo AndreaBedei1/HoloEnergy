@@ -1,0 +1,9 @@
+# Xsens MTi-630 AHRS (600-series module table): 340 mW typical (310-530 mW), depends on interface and supply voltage.
+name: imu
+device: xsens_mti_630
+category: sensors
+includes: [imu, magnetometer]
+supply_V: [4.5, 24]
+states:
+  ACTIVE: {evidence: xsens_mti_630.power_consumption}
+initial_state: ACTIVE

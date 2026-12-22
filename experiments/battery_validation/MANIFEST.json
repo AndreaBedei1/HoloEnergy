@@ -1,0 +1,266 @@
+{
+  "retrieved": "2026-12-09",
+  "sources": {
+    "panasonic_18650pf": {
+      "dataset": "Kollmeyer, P. (2018). Panasonic 18650PF Li-ion Battery Data. Mendeley Data, V1",
+      "doi": "10.17632/wykht8y7tg.1",
+      "landing_page": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)",
+      "redistribution": "Allowed with attribution, link to the licence and indication of changes"
+    },
+    "gz_ecm_battery_plugin": {
+      "dataset": "Ponguillo-Intriago, R. (2026). gz_ecm_battery_plugin v1.3.0 (software). Zenodo",
+      "doi": "10.5281/zenodo.22905761",
+      "licence": "MIT (Zenodo record metadata)",
+      "url": "https://zenodo.org/api/records/22905761/files/rponguil/gz_ecm_battery_plugin-v1.3.0.zip/content",
+      "md5_published": "1641bdb3d867784749617590befbf8a5",
+      "use": "Read as text only (dataset identification, reported metrics). No code executed."
+    }
+  },
+  "not_downloaded": "Other temperatures (-20 and -10 degC, Trise series), EIS, charges/pauses, Cycle_3/4, HWFTb and NN, the combined 10 degC drive-cycle file, end-of-test 1C files and the dis5_10p files at 0 and 10 degC of the Panasonic record; LG HG2 and Molicel P42A datasets used by gz_ecm_battery_plugin (not needed).",
+  "files": [
+    {
+      "file": "panasonic_18650pf/25degC/03-09-17_17.59 3349_Dis1C_1.mat",
+      "size_bytes": 15312,
+      "sha256": "5a8f33036ec16bc5c9668933bab91a1713e320f852af4b139658f9984d7614d3",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/C20%20OCV%20and%201C%20discharge%20tests_start_of_tests/03-09-17_17.59%203349_Dis1C_1.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-10-17_23.36 3349_Dis1C_2.mat",
+      "size_bytes": 14944,
+      "sha256": "1307ca28e4ad5a5009a0ac65a3b17adf618df2c04aab037e48c090a783f7b734",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/C20%20OCV%20and%201C%20discharge%20tests_start_of_tests/03-10-17_23.36%203349_Dis1C_2.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-11-17_08.47 25degC_5Pulse_HPPC_Pan18650PF.mat",
+      "size_bytes": 1028421,
+      "sha256": "21f5d94812f5059bc484ce44cccf1485c3b0dc02e36f36d80f9d24173ac1a8e6",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/5%20pulse%20disch/03-11-17_08.47%2025degC_5Pulse_HPPC_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-11-17_10.10 3390_dis5_10p.mat",
+      "size_bytes": 16297,
+      "sha256": "357628c2d008afcfaf705699d8436567531a2877e0f253b1f54cb5206554bd94",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/5%20pulse%20disch/03-11-17_10.10%203390_dis5_10p.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-18-17_02.17 25degC_Cycle_1_Pan18650PF.mat",
+      "size_bytes": 2857090,
+      "sha256": "2926d32c3790062a5b29eeb5fdde7a580ae4d09b7a50b4ee9951ae5a42f24e28",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/Drive%20cycles/03-18-17_02.17%2025degC_Cycle_1_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-19-17_03.25 25degC_Cycle_2_Pan18650PF.mat",
+      "size_bytes": 2921369,
+      "sha256": "9e716ba5040ead435bec2c3d382c87db1b8f7580ea262e2d8613bc109e3e67ea",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/Drive%20cycles/03-19-17_03.25%2025degC_Cycle_2_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-20-17_01.43 25degC_US06_Pan18650PF.mat",
+      "size_bytes": 1414084,
+      "sha256": "c12a57f8fa2bfcb7fcd30f243781390e1567acb369da647e6bdc08885deb0ac4",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/Drive%20cycles/03-20-17_01.43%2025degC_US06_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-20-17_05.56 25degC_HWFTa_Pan18650PF.mat",
+      "size_bytes": 2007189,
+      "sha256": "333d23b6eb7615d673190ee77d74e54f76ddbdc2b607eae6d1dd57ef6ed0e77b",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/Drive%20cycles/03-20-17_05.56%2025degC_HWFTa_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-21-17_00.29 25degC_UDDS_Pan18650PF.mat",
+      "size_bytes": 5526237,
+      "sha256": "cb9d830727474c17a8eb624bfd16bbf1f4c306c8d32f831ed58ccdb820f0376a",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/Drive%20cycles/03-21-17_00.29%2025degC_UDDS_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/03-21-17_09.38 25degC_LA92_Pan18650PF.mat",
+      "size_bytes": 3635022,
+      "sha256": "808e837526a8c319b9ea5c63466205de900eab6d708445318e9db0a082fe6f31",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/Drive%20cycles/03-21-17_09.38%2025degC_LA92_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/05-08-17_13.26 C20 OCV Test_C20_25dC.mat",
+      "size_bytes": 88295,
+      "sha256": "c52c1941bc6ef8897578efea5316521297a05d5f6c042d07e66003bd5427f7fa",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Panasonic%2018650PF%20Data/25degC/C20%20OCV%20and%201C%20discharge%20tests_start_of_tests/05-08-17_13.26%20C20%20OCV%20Test_C20_25dC.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/25degC/Readme file - desc of tests performed.txt",
+      "size_bytes": 6426,
+      "sha256": "ed236fbbc93b3ac6fba2d0a98c55d5572fbe31b1053dc1ce46c8e268a1c23aab",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/Readme%20file%20-%20desc%20of%20tests%20performed.txt",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "zenodo_gz_ecm/gz_ecm_battery_plugin-v1.3.0.zip",
+      "size_bytes": 1341615,
+      "sha256": "0f3674d087bb19b15d2e4acdb36882a16bc33bc23e262cb1e38c69551e43da4b",
+      "md5": "1641bdb3d867784749617590befbf8a5",
+      "downloaded_from": "https://zenodo.org/api/records/22905761/files/rponguil/gz_ecm_battery_plugin-v1.3.0.zip/content",
+      "licence": "MIT (Zenodo record metadata)"
+    },
+    {
+      "file": "panasonic_18650pf/0degC/05-20-17_10.44 0degC_5pulse_HPPC_Pan18650PF.mat",
+      "size_bytes": 867237,
+      "sha256": "c887b5837935a101802c4f99ff7a6a594d630dcc92ffcdcf0a15319793c9fe39",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/0degC/5%20pulse/05-20-17_10.44%200degC_5pulse_HPPC_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/0degC/05-30-17_12.56 0degC_Cycle_1_Pan18650PF.mat",
+      "size_bytes": 2182675,
+      "sha256": "b40c5d6cb7ee52b22e140f7b9fa22fd1ca03fe6c998edaa4ad54cad1786efaa1",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/0degC/Drive%20cycles/05-30-17_12.56%200degC_Cycle_1_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/0degC/05-30-17_20.16 0degC_Cycle_2_Pan18650PF.mat",
+      "size_bytes": 2103994,
+      "sha256": "c3329eae2d18622cfc2a0aeb3b4c64bd6e426ad782166b4e6e452d7fd0d4c3e5",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/0degC/Drive%20cycles/05-30-17_20.16%200degC_Cycle_2_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/0degC/06-01-17_10.36 0degC_LA92_Pan18650PF.mat",
+      "size_bytes": 1997264,
+      "sha256": "3225340cb1a3b8ef2527c703b71953ff7e47b853bf2442b9eb0185e37c5d7e4a",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/0degC/Drive%20cycles/06-01-17_10.36%200degC_LA92_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/0degC/06-02-17_04.58 0degC_US06_Pan18650PF.mat",
+      "size_bytes": 986553,
+      "sha256": "03707d28515c2d83ebcf9f29d52246c76706384b6846fd6a1adade88b624038e",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/0degC/Drive%20cycles/06-02-17_04.58%200degC_US06_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/0degC/06-02-17_10.43 0degC_HWFET_Pan18650PF.mat",
+      "size_bytes": 1593804,
+      "sha256": "63e95c5d0c1c071f77137ad4518c1550845f20f9acded0440b8a34a8ce77927c",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/0degC/Drive%20cycles/06-02-17_10.43%200degC_HWFET_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/0degC/06-02-17_17.14 0degC_UDDS_Pan18650PF.mat",
+      "size_bytes": 2939920,
+      "sha256": "f43128fcacbd3f2c65955e02a0431be32addd1c0c847677cbe30e9d9054c6aa5",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/0degC/Drive%20cycles/06-02-17_17.14%200degC_UDDS_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/10degC/03-27-17_09.06 10degC_5Pulse_HPPC_Pan18650PF.mat",
+      "size_bytes": 932854,
+      "sha256": "9916ab97e0ea0bac54bed89695e8f638e24302b22633deceee2f77beb5f1e07b",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/10degC/5%20pulse%20test/03-27-17_09.06%2010degC_5Pulse_HPPC_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/10degC/03-27-17_09.06 10degC_HWFET_Pan18650PF.mat",
+      "size_bytes": 1922029,
+      "sha256": "f37d7b28acbdf8d68d63a50cd5359eb5a37ba755a939007ccd21fa276207d4cd",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/10degC/Drive%20Cycles/03-27-17_09.06%2010degC_HWFET_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/10degC/03-27-17_09.06 10degC_LA92_Pan18650PF.mat",
+      "size_bytes": 3365878,
+      "sha256": "fa07e78f300ec15d58e110675268c1ca9c20a606526330b3b2d0ec40b1e15c9c",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/10degC/Drive%20Cycles/03-27-17_09.06%2010degC_LA92_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/10degC/03-27-17_09.06 10degC_UDDS_Pan18650PF.mat",
+      "size_bytes": 5328359,
+      "sha256": "971ac1c69feeb81e1f469b6385044660df13cc200f78d204d26ef0f70a7f35bb",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/10degC/Drive%20Cycles/03-27-17_09.06%2010degC_UDDS_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/10degC/03-27-17_09.06 10degC_US06_Pan18650PF.mat",
+      "size_bytes": 1264871,
+      "sha256": "7020ba0944112eb635430ceaddbe287576d06f55ee56840ac3c30feec65af7cd",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/10degC/Drive%20Cycles/03-27-17_09.06%2010degC_US06_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/10degC/03-28-17_12.51 10degC_Cycle_1_Pan18650PF.mat",
+      "size_bytes": 2496164,
+      "sha256": "a90db19e0336657d808e8238e705030dd0b68aeaa4f3b5b523c13e95b074bc24",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/10degC/Drive%20Cycles/03-28-17_12.51%2010degC_Cycle_1_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    },
+    {
+      "file": "panasonic_18650pf/10degC/03-28-17_18.18 10degC_Cycle_2_Pan18650PF.mat",
+      "size_bytes": 2175419,
+      "sha256": "0d256045162ad5be8ee23b11a331d1646bce92562e266b3270aca42397894d33",
+      "sha256_matches_mendeley_record": true,
+      "downloaded_from": "https://raw.githubusercontent.com/fededc88/Panasonic-18650PF-Data/master/10degC/Drive%20Cycles/03-28-17_18.18%2010degC_Cycle_2_Pan18650PF.mat",
+      "canonical_record": "https://data.mendeley.com/datasets/wykht8y7tg/1",
+      "licence": "CC BY 4.0 (Mendeley Data record data_licence)"
+    }
+  ],
+  "retrieved_cold": "2026-12-10 (0 and 10 degC files; SHA-256 from the Mendeley public API, folder listing of version 1)"
+}

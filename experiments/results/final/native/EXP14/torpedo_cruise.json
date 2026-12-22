@@ -1,0 +1,59 @@
+{
+  "agent": "TorpedoAUV (HoloOcean 2.3.0, patched build; drag not verified for this agent)",
+  "profile": "torpedo-remus-like (literature proxy, grade C)",
+  "thrust_N": 15.0,
+  "duration_s": 60.0,
+  "distance_m": 26.19853973388672,
+  "final_speed_m_s": 0.4438241124153137,
+  "mean_speed_m_s": 0.43664233332616276,
+  "terminal_energy_Wh": 1.2791760447888607,
+  "category_energy_Wh": {
+    "propulsion": 0.9558427114555124,
+    "sensors": 0.0,
+    "compute": 0.0,
+    "communications": 0.0,
+    "auxiliaries": 0.3233333333333486,
+    "converters": -1.1842378929336896e-16,
+    "battery_losses": 0.0
+  },
+  "evidence_share_percent": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 100.00000000000001,
+    "D": -9.25781793489698e-15
+  },
+  "warnings": [
+    [
+      "proxy",
+      "P1"
+    ],
+    [
+      "proxy",
+      "vehicle_hotel"
+    ],
+    [
+      "conversion_unverified",
+      "payload rail"
+    ]
+  ],
+  "dynamics": {
+    "source": "unsupported",
+    "records": [],
+    "external_consistency": "not_assessed",
+    "validation": "absent",
+    "notes": null,
+    "dependent_energy_Wh": 0.9558427114555124,
+    "dependent_share_percent": 74.72331235012165,
+    "meaning": "energy whose value follows the dynamics model (the thrust demand); the grade shares above describe the electrical models only"
+  },
+  "provenance": {
+    "git": {
+      "commit": "dcbc38b5a93826efa1ce1ac6a35f7a9900cb7420",
+      "dirty": false
+    },
+    "scenario_sha256": "b8f794792f5b24a2bfa602105d03df1a082252c2c59e8e86db999de293eb8d2d",
+    "holoocean_binary": "<build-root>\\packages\\patched-after\\Ocean\\Windows\\Holodeck\\Binaries\\Win64\\Holodeck.exe",
+    "holoocean_binary_sha256": "9575fb022403130844a5758bb72168402cb872e61ddf8146995510a97b064120",
+    "purpose": "coupling demonstration on a second dynamic class; no physical claim"
+  }
+}

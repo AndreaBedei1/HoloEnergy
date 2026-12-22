@@ -1,0 +1,646 @@
+# Catalogue expansion 2026-11-26 (batch 11c). Every record below was read online on 2026-11-26
+# from the manufacturer page/datasheet named in its source entry; nothing is estimated.
+# Derived values state their arithmetic (current x stated supply voltage) in `derivation`.
+# Grade A = manufacturer's own document for the named model. 'max' figures are recorded as
+# bound: upper_bound; 'typical'/'average' figures as bound: typical.
+parameters:
+# ---------------- Water Linked DVL A125 ----------------
+- id: waterlinked_dvl_a125.supply_voltage
+  component: waterlinked_dvl_a125
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 10
+  value_max: 30
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-WL-DVLA125-ELEC]
+  location: {section: Specification table (DVL A50 and A125 columns)}
+  conditions: {}
+  snippet: Input voltage 10-30 Vdc
+- id: waterlinked_dvl_a125.power_average
+  component: waterlinked_dvl_a125
+  quantity: electrical_power
+  unit: W
+  value: 4
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-WL-DVLA125-ELEC]
+  location: {section: Specification table (DVL A50 and A125 columns)}
+  conditions: {state: ACTIVE, note: average; ping rate/altitude not stated}
+  snippet: Power consumption, average 4 W
+  notes: A reseller/catalogue copy quotes 3 W for the A125; the manufacturer documentation page (4 W) is used.
+- id: waterlinked_dvl_a125.power_on_surge
+  component: waterlinked_dvl_a125
+  quantity: peak_electrical_power
+  unit: W
+  value: 35
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-WL-DVLA125-ELEC]
+  location: {section: Specification table (DVL A50 and A125 columns)}
+  conditions: {state: STARTING}
+  snippet: Power-on current surge 35 W
+  notes: Surge duration not published, so STARTING is not configured.
+# ---------------- Nortek DVL1000 (300 m) ----------------
+- id: nortek_dvl1000_300m.supply_voltage
+  component: nortek_dvl1000_300m
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 12
+  value_max: 48
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-NK-DVL1000-300M]
+  location: {section: Power}
+  conditions: {}
+  snippet: DC input 12-48 V
+- id: nortek_dvl1000_300m.power_average
+  component: nortek_dvl1000_300m
+  quantity: electrical_power
+  unit: W
+  value: 1.3
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-NK-DVL1000-300M]
+  location: {section: Power}
+  conditions: {state: ACTIVE, sampling_Hz: 1, note: altitude mode with greatest transmit pulse}
+  snippet: Average power 1.3 W* (* based on 1 Hz sampling and altitude with greatest transmit pulse)
+- id: nortek_dvl1000_300m.max_continuous_current
+  component: nortek_dvl1000_300m
+  quantity: peak_electrical_current
+  unit: A
+  value: 1.5
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-NK-DVL1000-300M]
+  location: {section: Power}
+  conditions: {state: ACTIVE}
+  snippet: Maximum continuous current 1.5 A
+  notes: Supply voltage for this current is not stated; recorded for dimensioning only, not used as a power state.
+# ---------------- Nortek Nucleus1000 ----------------
+- id: nortek_nucleus1000.supply_voltage
+  component: nortek_nucleus1000
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 10
+  value_max: 28
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-NK-NUCLEUS1000]
+  location: {section: Power}
+  conditions: {}
+  snippet: Voltage range 10-28 Volts
+- id: nortek_nucleus1000.power_average
+  component: nortek_nucleus1000
+  quantity: electrical_power
+  unit: W
+  value: 4
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-NK-NUCLEUS1000]
+  location: {section: Power}
+  conditions: {state: ACTIVE}
+  snippet: Average power < 4 W
+  notes: Published as a limit ("< 4 W"), so recorded as an upper bound.
+- id: nortek_nucleus1000.power_peak
+  component: nortek_nucleus1000
+  quantity: peak_electrical_power
+  unit: W
+  value: 35
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-NK-NUCLEUS1000]
+  location: {section: Power}
+  conditions: {state: STARTING}
+  snippet: Maximum peak power 35 W
+# ---------------- Teledyne RDI Pathfinder (600 kHz) ----------------
+- id: teledyne_pathfinder_600khz.supply_voltage
+  component: teledyne_pathfinder_600khz
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 10.7
+  value_max: 36
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-TD-PATHFINDER]
+  location: {section: Power (600 kHz column)}
+  conditions: {}
+  snippet: Input Voltage (VDC) 10.7 - 36 VDC
+- id: teledyne_pathfinder_600khz.power_average
+  component: teledyne_pathfinder_600khz
+  quantity: electrical_power
+  unit: W
+  value: 2.6
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-TD-PATHFINDER]
+  location: {section: Power (600 kHz column)}
+  conditions: {state: ACTIVE, supply_V: 24, ethernet: disabled}
+  snippet: Average Power (@ 24 VDC) 2.6 W (3.4 W with Ethernet enabled)
+  notes: With Ethernet enabled the datasheet gives 3.4 W; the Ethernet-disabled figure is configured.
+- id: teledyne_pathfinder_600khz.power_average_ethernet
+  component: teledyne_pathfinder_600khz
+  quantity: electrical_power
+  unit: W
+  value: 3.4
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-TD-PATHFINDER]
+  location: {section: Power (600 kHz column)}
+  conditions: {state: ACTIVE, supply_V: 24, ethernet: enabled}
+  snippet: Average Power (@ 24 VDC) 2.6 W (3.4 W with Ethernet enabled)
+- id: teledyne_pathfinder_600khz.power_quiescent
+  component: teledyne_pathfinder_600khz
+  quantity: electrical_power
+  unit: W
+  value: 1.3
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-TD-PATHFINDER]
+  location: {section: Power (600 kHz column)}
+  conditions: {state: STANDBY, supply_V: 24, ethernet: disabled}
+  snippet: Quiescent Power 1.3 W (2.2 W with Ethernet enabled)
+- id: teledyne_pathfinder_600khz.surge_current
+  component: teledyne_pathfinder_600khz
+  quantity: peak_electrical_current
+  unit: A
+  value: 4
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-TD-PATHFINDER]
+  location: {section: Power (600 kHz column)}
+  conditions: {state: STARTING}
+  snippet: Surge Current <4 A
+  notes: Duration and supply voltage of the surge are not stated; not used as a power state.
+# ---------------- Cerulean Tracker 650 ----------------
+- id: cerulean_tracker_650.supply_voltage
+  component: cerulean_tracker_650
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 10
+  value_max: 30
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-CS-TRACKER650]
+  location: {section: Specifications table}
+  conditions: {}
+  snippet: Supply Voltage 10V to 30V DC
+- id: cerulean_tracker_650.power_typical
+  component: cerulean_tracker_650
+  quantity: electrical_power
+  unit: W
+  value: 2.75
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-CS-TRACKER650]
+  location: {section: Specifications table}
+  conditions: {state: ACTIVE, note: typical power averaged over 1 second; supply voltage not stated}
+  snippet: Typical Power (averaged over 1 second) 2.75 watts
+# ---------------- Cerulean Omniscan 450 SS ----------------
+- id: cerulean_omniscan_450_ss.supply_voltage
+  component: cerulean_omniscan_450_ss
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 10
+  value_max: 30
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-BR-OMNISCAN450SS]
+  location: {section: Electrical}
+  conditions: {}
+  snippet: Supply Voltage 10-30 V
+- id: cerulean_omniscan_450_ss.power_idle_max
+  component: cerulean_omniscan_450_ss
+  quantity: electrical_power
+  unit: W
+  value: 5
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-BR-OMNISCAN450SS]
+  location: {section: Electrical}
+  conditions: {state: IDLE}
+  snippet: Max Idle Power Consumption 5 W
+- id: cerulean_omniscan_450_ss.power_max
+  component: cerulean_omniscan_450_ss
+  quantity: electrical_power
+  unit: W
+  value: 10
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-BR-OMNISCAN450SS]
+  location: {section: Electrical}
+  conditions: {state: ACTIVE}
+  snippet: Max Power Consumption 10 W
+# ---------------- Blueprint Subsea Oculus M1200d ----------------
+- id: blueprint_oculus_m1200d.supply_voltage
+  component: blueprint_oculus_m1200d
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 18
+  value_max: 32
+  bound: range
+  relation: representative
+  grade: B
+  sources: [DS-BP-OCULUS-04]
+  location: {section: Electrical (M-Series column)}
+  conditions: {note: isolated DC; a 12 V non-isolated option exists}
+  snippet: Supply Voltage 18V to 32V isolated DC (12V non-isolated option)
+  notes: Family-level line of the M-Series datasheet; M1200d is listed under Performance.
+- id: blueprint_oculus_m1200d.power_range
+  component: blueprint_oculus_m1200d
+  quantity: electrical_power
+  unit: W
+  value: null
+  value_min: 10
+  value_max: 35
+  bound: range
+  relation: representative
+  grade: B
+  sources: [DS-BP-OCULUS-04]
+  location: {section: Electrical (M-Series column; M1200d listed under Performance)}
+  conditions: {state: ACTIVE, note: model and range dependent}
+  snippet: Power Consumption 10W to 35W (model and range dependent)
+  notes: No M1200d-specific figure; family range only (Rev 04 copy; same wording as the Rev 10 range used for the M750d).
+# ---------------- Teledyne BlueView M900-2250-130 ----------------
+- id: teledyne_blueview_m900_2250.supply_voltage
+  component: teledyne_blueview_m900_2250
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 12
+  value_max: 48
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-TD-BLUEVIEW-M900-2250]
+  location: {section: Technical specifications - Interface}
+  conditions: {}
+  snippet: Supply Voltage 12-48 VDC
+- id: teledyne_blueview_m900_2250.power_max_900khz
+  component: teledyne_blueview_m900_2250
+  quantity: electrical_power
+  unit: W
+  value: 20
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-TD-BLUEVIEW-M900-2250]
+  location: {section: Technical specifications - Interface}
+  conditions: {state: ACTIVE_900KHZ, supply_V: 24, note: non-VDSL unit}
+  snippet: Max Power Consumption 900 kHz - 20 W (** non-VDSL unit at 24 VDC)
+- id: teledyne_blueview_m900_2250.power_max_2250khz
+  component: teledyne_blueview_m900_2250
+  quantity: electrical_power
+  unit: W
+  value: 25.8
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-TD-BLUEVIEW-M900-2250]
+  location: {section: Technical specifications - Interface}
+  conditions: {state: ACTIVE_2250KHZ, supply_V: 24, note: non-VDSL unit}
+  snippet: Max Power Consumption 2250 kHz - 25.8 W (** non-VDSL unit at 24 VDC)
+# ---------------- Imagenex 852 ----------------
+- id: imagenex_852.supply_voltage
+  component: imagenex_852
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 9
+  value_max: 50
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-IMX-852]
+  location: {section: Underwater Hardware Specifications - Power Supply}
+  conditions: {}
+  snippet: Power Supply 9 - 50 VDC at less than 3.6 Watts
+- id: imagenex_852.power_max
+  component: imagenex_852
+  quantity: electrical_power
+  unit: W
+  value: 3.6
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-IMX-852]
+  location: {section: Underwater Hardware Specifications - Power Supply}
+  conditions: {state: ACTIVE}
+  snippet: Power Supply 9 - 50 VDC at less than 3.6 Watts
+  notes: The page introduction says "approximately 2.5 Watts"; the specification line (less than 3.6 W) is used as a conservative limit.
+# ---------------- Xsens MTi-630 ----------------
+- id: xsens_mti_630.supply_voltage
+  component: xsens_mti_630
+  quantity: supply_voltage
+  unit: V
+  value: 5
+  value_min: 4.5
+  value_max: 24
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-XS-MTI600]
+  location: {section: 6.3 Electrical specifications, table: Table 26}
+  conditions: {}
+  snippet: VIN 4.5 5 24 V Power input voltage
+- id: xsens_mti_630.power_consumption
+  component: xsens_mti_630
+  quantity: electrical_power
+  unit: W
+  value: 0.34
+  value_min: 0.31
+  value_max: 0.53
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-XS-MTI600]
+  location: {section: 6.2 System specifications, table: Table 24 (MTi 600-series modules)}
+  conditions: {state: ACTIVE, note: depends on interface and supplied voltage; 5 V over UART is most power efficient}
+  snippet: Power consumption 310 340 530 mW (min typ max)
+  notes: Series-module table; the MTi-630 is one of the listed 600-series modules.
+# ---------------- Advanced Navigation Certus OEM ----------------
+- id: advancednavigation_certus_oem.supply_voltage
+  component: advancednavigation_certus_oem
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 9
+  value_max: 30
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-AN-CERTUS-OEM]
+  location: {section: Hardware Specifications - Power}
+  conditions: {note: or a clean regulated 5 V supply}
+  snippet: Operating Voltage 9 to 30 V (or 5 V)
+- id: advancednavigation_certus_oem.power_consumption
+  component: advancednavigation_certus_oem
+  quantity: electrical_power
+  unit: W
+  value: 2.64
+  value_max: 4.5
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-AN-CERTUS-OEM]
+  location: {section: Hardware Specifications - Power}
+  conditions: {state: ACTIVE}
+  snippet: Power Consumption (typical) 2.64 W; (maximum) 4.5 W
+  notes: Certus OEM board. The enclosed Certus page prints the same figures in an ambiguous table (minimum/typical columns), so the explicitly labelled OEM page is used.
+# ---------------- u-blox NEO-M8N ----------------
+- id: ublox_neo_m8n.supply_voltage
+  component: ublox_neo_m8n
+  quantity: supply_voltage
+  unit: V
+  value: 3.0
+  value_min: 2.7
+  value_max: 3.6
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-UB-NEOM8-R14]
+  location: {page: 18, section: 4.2 Operating conditions, table: Table 10}
+  conditions: {}
+  snippet: Power supply voltage NEO-M8N/Q/J VCC 2.7 3.0 3.6 V
+- id: ublox_neo_m8n.power_acquisition
+  component: ublox_neo_m8n
+  quantity: electrical_power
+  unit: W
+  value: 0.096
+  value_min: 0.075
+  value_max: 0.096
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-UB-NEOM8-R14]
+  location: {page: 19, section: 4.3 Indicative current requirements, table: Table 11}
+  conditions: {state: STARTING, supply_V: 3.0, note: average from start-up to first fix}
+  derivation: 25 mA (GPS) to 32 mA (GPS and GLONASS) x 3.0 V
+  snippet: ICC Acquisition NEO-M8N 32 25 mA
+- id: ublox_neo_m8n.power_tracking
+  component: ublox_neo_m8n
+  quantity: electrical_power
+  unit: W
+  value: 0.09
+  value_min: 0.069
+  value_max: 0.09
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-UB-NEOM8-R14]
+  location: {page: 19, section: 4.3 Indicative current requirements, table: Table 11}
+  conditions: {state: ACTIVE, supply_V: 3.0, mode: continuous tracking}
+  derivation: 23 mA (GPS) to 30 mA (GPS and GLONASS) x 3.0 V
+  snippet: ICC Tracking (continuous mode) NEO-M8N 30 23 mA
+- id: ublox_neo_m8n.power_save_1hz
+  component: ublox_neo_m8n
+  quantity: electrical_power
+  unit: W
+  value: 0.039
+  value_min: 0.036
+  value_max: 0.039
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-UB-NEOM8-R14]
+  location: {page: 19, section: 4.3 Indicative current requirements, table: Table 11}
+  conditions: {state: POWER_SAVE, supply_V: 3.0, mode: Power Save 1 Hz}
+  derivation: 12 mA (GPS) to 13 mA (GPS and GLONASS) x 3.0 V
+  snippet: ICC Tracking (Power Save mode / 1 Hz) NEO-M8N 13 12 mA
+- id: ublox_neo_m8n.power_backup
+  component: ublox_neo_m8n
+  quantity: electrical_power
+  unit: W
+  value: 2.7e-05
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-UB-NEOM8-R14]
+  location: {page: 18, section: 4.2 Operating conditions, table: Table 10}
+  conditions: {state: SLEEP, V_BCKP: 1.8, VCC: 0}
+  derivation: 15 uA backup battery current x 1.8 V
+  snippet: Backup battery current I_BCKP 15 uA (V_BCKP = 1.8 V, VCC = 0 V)
+# ---------------- Blue Robotics Bar30 ----------------
+- id: bluerobotics_bar30.supply_voltage
+  component: bluerobotics_bar30
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 2.5
+  value_max: 5.5
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-BR-BAR30]
+  location: {section: Specifications}
+  conditions: {}
+  snippet: Supply Voltage (Vin) 2.5-5.5 V
+- id: bluerobotics_bar30.power_peak_bound
+  component: bluerobotics_bar30
+  quantity: electrical_power
+  unit: W
+  value: 0.006875
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-BR-BAR30]
+  location: {section: Specifications}
+  conditions: {state: ACTIVE, supply_V: 5.5}
+  derivation: 1.25 mA peak current x 5.5 V maximum supply (the page gives no power figure and no voltage for the current)
+  snippet: Peak Current 1.25 mA
+  notes: Upper bound by arithmetic on the stated peak current at the maximum stated supply; real draw is lower.
+# ---------------- Blue Robotics Celsius ----------------
+- id: bluerobotics_celsius.supply_voltage
+  component: bluerobotics_celsius
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 1.8
+  value_max: 5.5
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-BR-CELSIUS]
+  location: {section: Technical Details}
+  conditions: {}
+  snippet: Supply voltage 1.8-5.5 V
+- id: bluerobotics_celsius.power_1sps_bound
+  component: bluerobotics_celsius
+  quantity: electrical_power
+  unit: W
+  value: 5.5e-05
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-BR-CELSIUS]
+  location: {section: Technical Details}
+  conditions: {state: ACTIVE, sample_rate_Hz: 1, supply_V: 5.5}
+  derivation: 10 uA supply current at 1 sample/s x 5.5 V maximum supply (the page gives no voltage for the current)
+  snippet: Supply current @ 1 sample per second 10 uA
+  notes: Upper bound by arithmetic at the maximum stated supply.
+# ---------------- Blue Robotics Newton gripper ----------------
+- id: bluerobotics_newton_gripper.supply_voltage
+  component: bluerobotics_newton_gripper
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 9
+  value_max: 18
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-BR-NEWTON]
+  location: {section: Specifications}
+  conditions: {}
+  snippet: Supply voltage 9-18 V
+- id: bluerobotics_newton_gripper.power_peak_bound
+  component: bluerobotics_newton_gripper
+  quantity: electrical_power
+  unit: W
+  value: 108
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-BR-NEWTON]
+  location: {section: Specifications; product description}
+  conditions: {state: ACTUATING, supply_V: 18}
+  derivation: 6 A peak current x 18 V maximum supply (the page gives no power figure and no voltage for the current)
+  snippet: Peak current 6 amps
+  notes: Peak, motor-driven, intermittent; no stall, no-load or holding figure is published. A bound for rail sizing, not an energy figure.
+# ---------------- Blue Robotics Fathom-X tether interface board ----------------
+- id: bluerobotics_fathom_x.supply_voltage
+  component: bluerobotics_fathom_x
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 7
+  value_max: 28
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-BR-FATHOMX]
+  location: {section: Electrical}
+  conditions: {note: terminal block; 5 V when powered from USB}
+  snippet: Supply Voltage (terminal block) 7 - 28 volts
+- id: bluerobotics_fathom_x.power_max
+  component: bluerobotics_fathom_x
+  quantity: electrical_power
+  unit: W
+  value: 2.5
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-BR-FATHOMX]
+  location: {section: Electrical}
+  conditions: {state: ACTIVE}
+  snippet: Max Power Draw 2.5 Watts
+  notes: The page is the Fathom-X Tether Interface Board (FATHOM-X-VP); the separate FXTI product page was not read.
+# ---------------- Water Linked Underwater GPS G2 ----------------
+- id: waterlinked_ugps_g2.supply_voltage
+  component: waterlinked_ugps_g2
+  quantity: supply_voltage
+  unit: V
+  value: null
+  value_min: 10
+  value_max: 30
+  bound: range
+  relation: exact
+  grade: A
+  sources: [DS-WL-UGPS-POWER]
+  location: {section: Power cable (whole unit)}
+  conditions: {}
+  snippet: Input voltage 10V - 30V
+- id: waterlinked_ugps_g2.power_typical
+  component: waterlinked_ugps_g2
+  quantity: electrical_power
+  unit: W
+  value: 3.0
+  bound: typical
+  relation: exact
+  grade: A
+  sources: [DS-WL-UGPS-POWER]
+  location: {section: Power cable (whole unit)}
+  conditions: {state: ACTIVE, supply_V: 12}
+  derivation: 0.25 A current consumption at 12 V x 12 V
+  snippet: Current consumption 0.25A at 12V
+  notes: Topside G2 unit as supplied through its power cable. Locator-U1 is battery powered and has no published power figure (not included).
+- id: waterlinked_ugps_g2.power_on_surge
+  component: waterlinked_ugps_g2
+  quantity: peak_electrical_power
+  unit: W
+  value: 27.6
+  bound: upper_bound
+  relation: exact
+  grade: A
+  sources: [DS-WL-UGPS-POWER]
+  location: {section: Power cable (whole unit)}
+  conditions: {state: STARTING, supply_V: 12}
+  derivation: 2.30 A power-on current surge at 12 V x 12 V
+  snippet: Power-on current surge 2.30A at 12V
+  notes: Surge duration not published, so STARTING is not configured.

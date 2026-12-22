@@ -1,0 +1,11 @@
+# Water Linked DVL A125 (manufacturer documentation table lists A50 and A125 identically).
+name: dvl
+device: waterlinked_dvl_a125
+category: sensors
+simulation_sensor: DVLSensor
+includes: [dvl]
+supply_V: [10, 30]
+states:
+  ACTIVE: {evidence: waterlinked_dvl_a125.power_average}
+initial_state: ACTIVE
+# Power-on surge (35 W) has no published duration: STARTING is not configured.

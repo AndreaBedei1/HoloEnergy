@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>HoloEnergy</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="brand" href="#/projects" aria-label="HoloEnergy: project list">Holo<span>Energy</span></a>
+    <button type="button" class="project-btn" id="project-btn" aria-haspopup="dialog">
+      <span class="sr-only">Project: </span><span id="project-name">Loading…</span>
+      <svg class="ico tiny" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+    <button type="button" class="btn quiet prev-btn" id="prev-btn" aria-haspopup="dialog" hidden>Previous results <span class="count" id="prev-count"></span></button>
+    <span class="save-state sr-only" id="save-state" role="status" aria-live="polite">Saved</span>
+  </header>
+  <nav class="rail" id="rail" aria-label="Stages"></nav>
+  <main id="main" tabindex="-1"><p class="muted page">Loading…</p></main>
+  <dialog id="dialog" class="dialog"></dialog>
+  <dialog id="drawer" class="dialog drawer"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p>HoloEnergy needs JavaScript to talk to its local Python API.</p></noscript>
+</body>
+</html>

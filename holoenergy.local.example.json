@@ -1,0 +1,4 @@
+{
+  "holoocean_python": "<path to the Python interpreter of the environment where holoocean 2.3 is installed>",
+  "holoocean_binary": "<path to the patched package>/Ocean/Windows/Holodeck/Binaries/Win64/Holodeck.exe"
+}

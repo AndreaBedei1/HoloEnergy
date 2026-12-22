@@ -1,0 +1,547 @@
+# HoloEnergy bibliography of sources NOT already in literature.yaml.
+# literature.yaml (generated from the evidence workbook by tools/build_literature_registry.py)
+# supplies the papers P001-P060 and manufacturer sources D001-D027; they are loaded as
+# sources with the same ids.  Each source is defined in exactly one of the two files.
+registry_version: "0.2.0"
+sources:
+  - id: S1
+    type: journal_article
+    title: A General Energy Balance for Battery Systems
+    authors: [D. Bernardi, E. Pawlikowski, J. Newman]
+    year: 1985
+    doi: 10.1149/1.2113792
+    notes: Heat-balance framework (v0.1 bibliography S1).
+  - id: S2
+    type: journal_article
+    title: New Electro-Thermal Battery Pack Model of an Electric Vehicle
+    authors: [M. Alhanouti, M. Giessler, T. Blank, F. Gauterin]
+    year: 2016
+    doi: 10.3390/en9070563
+    notes: ECM trade-offs and lumped thermal balance, section 4 Eq. 7a-b (v0.1 bibliography S2).
+  - id: S3
+    type: journal_article
+    title: A Study on the Open Circuit Voltage and State of Charge Characterization of High Capacity Lithium-Ion Battery Under Different Temperature
+    authors: [R. Zhang, et al.]
+    year: 2018
+    doi: 10.3390/en11092408
+  - id: S4
+    type: journal_article
+    title: Temperature Dependent Parameter Estimation of Electrical Vehicle Batteries
+    authors: [A. I. Pozna, K. M. Hangos, A. Magyar]
+    year: 2019
+    doi: 10.3390/en12193755
+  - id: S5
+    type: manufacturer_webpage
+    title: Blue Robotics Lithium-ion Battery (14.8V, 18Ah) product page, battery guide and Samsung INR18650-30Q datasheet hosted by Blue Robotics
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/comm-control-power/powersupplies-batteries/battery-li-4s-18ah-r3/
+    accessed: "2026-10-06"
+    notes: Pack ratings; v0.1 bibliography S5. Cell ratings do not replace pack ratings.
+  - id: S6
+    type: manufacturer_dataset
+    title: T200 Public Performance Data 10-20V (September 2019)
+    publisher: Blue Robotics
+    url: https://cad.bluerobotics.com/T200-Public-Performance-Data-10-20V-September-2019.xlsx
+    accessed: "2026-10-06"
+    sha256: 1399b76df7a176cfbb08760c11731199053336e7d92182dece11824c73285085
+    local_file: data/thrusters/T200-Public-Performance-Data-10-20V-September-2019.xlsx
+    redistribution: retained_unchanged_with_attribution
+    notes: Measured electrical input power and thrust vs PWM at 10-20 V (static/bollard).
+  - id: S7
+    type: manufacturer_webpage
+    title: Blue Robotics Low-Light HD USB Camera product page
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sensors-cameras/cameras/cam-usb-low-light-r1/
+    accessed: "2026-10-06"
+  - id: S8
+    type: manufacturer_webpage
+    title: Blue Robotics Ping360 Scanning Imaging Sonar product page
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sonars/imaging-sonars/ping360-sonar-r1-rp/
+    accessed: "2026-10-06"
+  - id: S9
+    type: official_documentation
+    title: Calculating Efficiency (Application Report SLVA390A)
+    authors: [A. Raj]
+    year: 2010
+    publisher: Texas Instruments
+    url: https://www.ti.com/lit/an/slva390/slva390.pdf
+    notes: Converter efficiency eta = Pout/Pin, Eq. 13.
+  - id: S10
+    type: official_documentation
+    title: HoloOcean 2.2/2.3 documentation (BlueROV2 agent, agent API, environment API)
+    publisher: BYU FRoSt Lab
+    url: https://byu-holoocean.github.io/holoocean-docs/v2.3.0/holoocean/environments.html
+  - id: HO-SRC-2.3.0
+    type: simulator_source
+    title: HoloOcean v2.3.0 engine sources (Agents/Public/*.h, Agents/Private/*.cpp, HolodeckCore)
+    publisher: BYU FRoSt Lab
+    url: https://github.com/byu-holoocean/HoloOcean
+    revision: v2.3.0 pristine sources, local mirror commit 403ebb7
+    notes: >-
+      Thruster locations, thrust directions, per-thruster clamps, mass and drag literals of
+      the simulated agents, extracted by tools/extract_holoocean_geometry.py with per-file
+      SHA-256 recorded in holoenergy/profiles/holoocean/agents_2.3.0.json.
+  - id: HO-DRAG-AUDIT
+    type: derived
+    title: HoloEnergy verification of the HoloOcean 2.3.0 drag implementation (patched backend)
+    url: https://github.com/AndreaBedei1/HoloEnergy/blob/main/docs/holoocean_backend.md
+    notes: Backend verification only; it is not validation of any vehicle's hydrodynamics.
+  - id: ALLOC-JF2013
+    type: journal_article
+    title: Control allocation - A survey
+    authors: [T. A. Johansen, T. I. Fossen]
+    year: 2013
+    doi: 10.1016/j.automatica.2013.01.035
+    publisher: Automatica 49(5):1087-1103
+    notes: Effector configuration matrix, pseudo-inverse and redistributed allocation.
+  - id: USER
+    type: user
+    title: User-supplied value (no external evidence)
+    notes: Grade D by construction.
+  # --- manufacturer documents verified on 2026-11-06 (sensors/avionics) ---
+  - id: DS-WL-DVLA50-ELEC
+    type: official_documentation
+    title: Water Linked DVL documentation - Electrical connection
+    publisher: Water Linked AS
+    url: https://docs.waterlinked.com/dvl/electrical/
+    accessed: '2026-11-06'
+    revision: not shown
+  - id: DS-WL-DVLA50-PRODUCT
+    type: manufacturer_webpage
+    title: DVL A50 product page (Water Linked)
+    publisher: Water Linked AS
+    url: https://waterlinked.com/dvl-a50
+    accessed: '2026-11-06'
+    revision: not shown
+  - id: DS-BR-PING360
+    type: manufacturer_webpage
+    title: Ping360 Scanning Imaging Sonar (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sonars/imaging-sonars/ping360-sonar-r1-rp/
+    accessed: '2026-11-06'
+    revision: 'Revision history: latest entry 2 April 2026 (type III anodizing); R2 initial release 15 February
+      2022; SKU BR-100399 since 29 June 2023'
+  - id: DS-BR-PING-SONAR
+    type: manufacturer_webpage
+    title: Ping Sonar Altimeter and Echosounder (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sonars/echosounders/ping-sonar-r2-rp/
+    accessed: '2026-11-06'
+    revision: 'BR-101684 RevB, initial release 4 May 2023 (earlier: R3 4 Oct 2021, R2 29 Jan 2019)'
+  - id: DS-BR-LOWLIGHT-CAM
+    type: manufacturer_webpage
+    title: Low-Light HD USB Camera (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sensors-cameras/cameras/cam-usb-low-light-r1/
+    accessed: '2026-11-06'
+    revision: R1 initial release 28 August 2017; latest entry (SKU changed to BR-100126) carries placeholder
+      date 'D Month YEAR'
+  - id: DS-BR-4K-CAM
+    type: manufacturer_webpage
+    title: 4K Cam Low-Light ROV Camera (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sensors-cameras/cameras/4k-cam/
+    accessed: '2026-11-06'
+    revision: BR-103829 initial release 9 September 2026
+  - id: DS-BR-LUMEN
+    type: manufacturer_webpage
+    title: Lumen Subsea Light for ROV/AUV (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/thrusters/lights/lumen-r2-rp/
+    accessed: '2026-11-06'
+    revision: R4 initial release 6 January 2022; LUMEN-LIGHT-R4-RP SKU changed to BR-100857 on 29 June 2023;
+      latest entry 23 April 2025. R2 initial release was 10 July 2018 (superseded)
+  - id: DS-BP-OCULUS
+    type: manufacturer_datasheet
+    title: Oculus Datasheet (DA-148-P01443-10)
+    publisher: Blueprint Subsea
+    url: https://www.blueprintsubsea.com/downloads/oculus/DA-148-P01443-10.pdf
+    accessed: '2026-11-06'
+    revision: Rev 10, 2026-02-16 (support-page listing; PDF created 16 Feb 2026)
+  - id: DS-TT-GEMINI720IS
+    type: manufacturer_datasheet
+    title: Gemini 720is datasheet
+    publisher: Tritech International (Moog)
+    url: https://www.tritech.co.uk/files/Datasheets/Gemini-720is-Datasheet-0703-SOM-00001-Issue-15-Website.pdf
+    accessed: '2026-11-06'
+    revision: 0703-SOM-00001 Issue 15
+  - id: DS-CS-SURVEYOR240
+    type: manufacturer_webpage
+    title: Surveyor 240-16 (product page)
+    publisher: Cerulean Sonar
+    url: https://ceruleansonar.com/products/surveyor-240-16
+    accessed: '2026-11-06'
+    revision: not shown
+  - id: DS-KM-M3-500
+    type: manufacturer_datasheet
+    title: M3 SONAR - 500 M spec sheet
+    publisher: Kongsberg Discovery (Kongsberg Mesotech)
+    url: https://www.kongsbergdiscovery.online/ca/spec_sheets/92220017901_spec_sheet_m3_sonar_500m_us_en.pdf
+    accessed: '2026-11-06'
+    revision: 922-20017901-1.6 (PDF last modified 2025-10-23)
+  - id: DS-TT-MICRON
+    type: manufacturer_datasheet
+    title: Micron Sonar datasheet
+    publisher: Tritech International (Moog)
+    url: https://www.tritech.co.uk/files/Datasheets/Micron-Sonar-2023-datasheet-rev8.pdf
+    accessed: '2026-11-06'
+    revision: 0650-SOM-00004 Issue 08 (PDF dated March 2023)
+  - id: DS-ET-2205
+    type: manufacturer_datasheet
+    title: EdgeTech 2205 product brochure (2205-1-AUV-based-sonar-5-7-24.pdf)
+    publisher: EdgeTech
+    url: https://www.edgetech.com/wp-content/uploads/2023/04/2205-1-AUV-based-sonar-5-7-24.pdf
+    accessed: '2026-11-06'
+    revision: filename date 5-7-24 (PDF last modified 2024-05-07)
+  - id: DS-VN-VN100
+    type: manufacturer_webpage
+    title: VN-100 IMU/AHRS product page
+    publisher: VectorNav Technologies
+    url: https://www.vectornav.com/products/detail/vn-100
+    accessed: '2026-11-06'
+    revision: not shown
+  - id: DS-UB-ZEDF9P-01B
+    type: manufacturer_datasheet
+    title: ZED-F9P-01B Data sheet
+    publisher: u-blox AG
+    url: https://content.u-blox.com/sites/default/files/documents/ZED-F9P-01B_DataSheet_UBX-17051259.pdf
+    accessed: '2026-11-06'
+    revision: UBX-17051259 R09, 24-Mar-2023 (legacy document for 01B variant)
+  - id: DS-TE-MS5837-30BA
+    type: manufacturer_datasheet
+    title: MS5837-30BA Ultra-small, gel-filled pressure sensor with stainless steel cap - Data sheet
+    publisher: TE Connectivity (Measurement Specialties)
+    url: https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5837-30BA%7FB1%7Fpdf%7FEnglish%7FENG_DS_MS5837-30BA_B1.pdf%7FCAT-BLPS0017
+    accessed: '2026-11-06'
+    revision: REV C6 02/2025
+  - id: DS-BR-NAVIGATOR
+    type: manufacturer_webpage
+    title: Navigator Flight Controller for Raspberry Pi 4 (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/comm-control-power/control/navigator/
+    accessed: '2026-11-06'
+    revision: latest revision entry 9 August 2025 (BMP280 replaced with BMP390)
+  - id: DS-SD-SPRINTNAV-MINI
+    type: manufacturer_datasheet
+    title: SPRINT-Nav Mini datasheet (Sonardyne 8334; file named '_legacy')
+    publisher: Sonardyne International
+    url: https://www.sonardyne.com/wp-content/uploads/2026/05/Sonardyne_8334_SPRINT_Nav_Mini_legacy.pdf
+    accessed: '2026-11-06'
+    revision: '''Specifications subject to change without notice – 12/2025'''
+  - id: DS-SB-SBE49
+    type: manufacturer_datasheet
+    title: SBE 49 FastCAT CTD Sensor datasheet
+    publisher: Sea-Bird Scientific
+    url: https://www.seabird.com/hubfs/Product%20Assets/SBE%2049/Datasheets/SBE_49DS53May25.pdf
+    accessed: '2026-11-06'
+    revision: SBE 49.DS.53.May25
+  - id: DS-TD-CYCLOPS7F
+    type: manufacturer_datasheet
+    title: Cyclops-7F Submersible Sensor User's Manual
+    publisher: Turner Designs
+    url: https://docs.turnerdesigns.com/t2/doc/manuals/998-2100.pdf
+    accessed: '2026-11-06'
+    revision: P/N 998-2100 Revision 4.0, September 05, 2023
+  - id: DS-BR-BLUEROV2
+    type: manufacturer_webpage
+    title: BlueROV2 (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/rov/bluerov2/
+    accessed: '2026-11-06'
+    revision: not recorded
+  - id: DS-BR-BLUEROV2-HEAVY-KIT
+    type: manufacturer_webpage
+    title: BlueROV2 Heavy Configuration Retrofit Kit (product page)
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/rov/bluerov2-upgrade-kits/brov2-heavy-retrofit/
+    accessed: '2026-11-06'
+    revision: not recorded
+  # --- communication modems and onboard computers (verified 2026-11-06) ---
+  - id: DS-SN-WNC-M25MSO4
+    type: manufacturer_webpage
+    title: Subnero WNC-M25MSO4 product page (Specifications)
+    publisher: Subnero
+    url: https://subnero.com/products/wnc-m25mso4.html
+    accessed: '2026-11-06'
+  - id: DS-SN-FAQ
+    type: manufacturer_webpage
+    title: Subnero Frequently Asked Questions (operating modes)
+    publisher: Subnero
+    url: https://subnero.com/faq/
+    accessed: '2026-11-06'
+  - id: DS-EL-GUIDE-2024
+    type: manufacturer_datasheet
+    title: EvoLogics Underwater Acoustic Modems Product Information Guide
+    publisher: EvoLogics GmbH
+    url: https://service.evologics.com/web/content/15634?unique=be7aa65d1c113e56664940ddea7cf65757e6648e
+    revision: April 2024
+    accessed: '2026-11-06'
+  - id: DS-EL-S2CM-2017
+    type: manufacturer_datasheet
+    title: Underwater Acoustic Communication System S2C M Series - Product Information
+    publisher: EvoLogics GmbH
+    url: https://service.evologics.com/web/content/15973?unique=6c74b2fd25e9815cecbb6a744c3453d5c3cc4fd2
+    revision: December 2017
+    accessed: '2026-11-06'
+  - id: DS-WHOI-MM2-TABLE
+    type: official_documentation
+    title: WHOI Micromodem Configurations and Power Consumption (table 403005)
+    publisher: Woods Hole Oceanographic Institution
+    url: https://acomms.whoi.edu/wp-content/uploads/sites/20/2018/02/403005-TBL-Micromodem-Configurations-and-Power-Consumption-1.png
+    revision: 2018-02
+    accessed: '2026-11-06'
+  - id: GALLIMORE2010
+    type: conference_paper
+    title: 'The WHOI Micromodem-2: A Scalable System for Acoustic Communications and Networking'
+    authors:
+    - E. Gallimore
+    - J. Partan
+    - I. Vaughn
+    - S. Singh
+    - J. Shusta
+    - L. Freitag
+    year: 2010
+    doi: 10.1109/OCEANS.2010.5664354
+    url: https://acomms.whoi.edu/wp-content/uploads/sites/20/2014/08/Micromodem2_2010.pdf
+    accessed: '2026-11-06'
+  - id: DS-TB-ATM900
+    type: manufacturer_datasheet
+    title: ATM-900 Series Acoustic Telemetry Modems User's Manual
+    publisher: Teledyne Benthos
+    url: https://rts.as/wp-content/uploads/2018/09/ATM-900-Series-Acoustic-Telemetry-Modem-Users-Manual-Rev-D.pdf
+    revision: P/N M-270-26 Rev. D (hosted by distributor)
+    accessed: '2026-11-06'
+  - id: RENNER2020
+    type: journal_article
+    title: 'ahoi: Inexpensive, Low-power Communication and Localization for Underwater Sensor Networks and
+      muAUVs'
+    authors:
+    - B.-C. Renner
+    - J. Heitmann
+    - F. Steinmetz
+    year: 2020
+    doi: 10.1145/3376921
+    url: https://tore.tuhh.de/bitstreams/24394579-75c4-4a18-9d2b-c464a753ba49/download
+    accessed: '2026-11-06'
+  - id: DS-SD-BLUECOMM200
+    type: manufacturer_datasheet
+    title: Datasheet BlueComm 200 - Optical Communications System (Type 8361)
+    publisher: Sonardyne
+    url: https://www.sonardyne.com/wp-content/uploads/2021/07/Sonardyne_8361_BlueComm_200.pdf
+    revision: 06/2021
+    accessed: '2026-11-06'
+  - id: DS-HM-LUMA250LP
+    type: manufacturer_datasheet
+    title: LUMA 250LP datasheet
+    publisher: Hydromea
+    url: https://files.hydromea.com/luma/Hydromea_LUMA_250LP_datasheet.pdf
+    revision: V1.241007 (preliminary)
+    accessed: '2026-11-06'
+  - id: DS-HM-LUMAX
+    type: manufacturer_datasheet
+    title: LUMA X datasheet
+    publisher: Hydromea
+    url: https://files.hydromea.com/luma/LUMA_X.pdf
+    revision: V2.2602
+    accessed: '2026-11-06'
+  - id: DS-ST-SX1276
+    type: manufacturer_datasheet
+    title: SX1276/77/78/79 - 137 MHz to 1020 MHz Low Power Long Range Transceiver
+    publisher: Semtech
+    url: https://github.com/jgromes/RadioLib/files/8646997/DS_SX1276-7-8-9_W_APP_V7.pdf
+    revision: Rev. 7 - May 2020 (copy attached to RadioLib issue)
+    accessed: '2026-11-06'
+  - id: DS-WFS-SEATOOTH-S100
+    type: manufacturer_datasheet
+    title: Seatooth S100 Wireless Data logger / Multiplexer / Controller
+    publisher: WFS Technologies
+    url: https://docs.rs-online.com/94dc/0900766b8132e86a.pdf
+    revision: 14.1.8 (hosted by distributor)
+    accessed: '2026-11-06'
+  - id: DOC-RPI-POWER
+    type: official_documentation
+    title: Raspberry Pi hardware documentation - Power supply, typical power requirements
+    publisher: Raspberry Pi Ltd
+    url: https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#typical-power-requirements
+    accessed: '2026-11-06'
+  - id: DOC-NV-JETSON-R36
+    type: official_documentation
+    title: Jetson Linux Developer Guide r36.4.4 - Platform Power and Performance (Orin series)
+    publisher: NVIDIA
+    url: https://docs.nvidia.com/jetson/archives/r36.4.4/DeveloperGuide/SD/PlatformPowerAndPerformance/JetsonOrinNanoSeriesJetsonOrinNxSeriesAndJetsonAgxOrinSeries.html
+    accessed: '2026-11-06'
+  - id: REY2025
+    type: journal_article
+    title: A Performance Analysis of You Only Look Once Models for Deployment on Constrained Computational
+      Edge Devices in Drone Applications
+    authors:
+    - L. Rey
+    - et al.
+    year: 2025
+    doi: 10.3390/electronics14030638
+    url: https://arxiv.org/pdf/2502.15737
+    accessed: '2026-11-06'
+    notes: Table 4 column headed W*s; text and J/inference values read as mean W.
+  - id: ULMAMEI2025
+    type: journal_article
+    title: Human Detection in UAV Thermal Imagery (embedded costs on Jetson AGX Orin)
+    authors:
+    - Ulmamei
+    - D'Adamo
+    - Vasile
+    - Hobincu
+    year: 2025
+    doi: 10.3390/jimaging11120436
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12733663/
+    accessed: '2026-11-06'
+  - id: BALLER2021
+    type: conference_paper
+    title: 'DeepEdgeBench: Benchmarking Deep Neural Networks on Edge Devices'
+    authors:
+    - S. P. Baller
+    - A. Jindal
+    - M. Chadha
+    - M. Gerndt
+    year: 2021
+    doi: 10.1109/IC2E52221.2021.00016
+    url: https://arxiv.org/pdf/2108.09457
+    accessed: '2026-11-06'
+  - id: SONG2023
+    type: journal_article
+    title: >-
+      Song and Lee 2023, Electronics 12(12):2587 (Samsung INR18650-30Q equivalent-circuit table,
+      Appendix A, Table A1)
+    year: 2023
+    doi: 10.3390/electronics12122587
+    notes: Song and Lee 2023; see DOI and the parameter record.
+  - id: LV2020
+    type: journal_article
+    title: >-
+      Lv et al. 2020, Electronics 9(9):1425 (Samsung 30Q OCV-SOC table by the static method,
+      Section 2.2.1, Table 2)
+    year: 2020
+    doi: 10.3390/electronics9091425
+    notes: Lv et al. 2020; see DOI and the parameter record.
+
+
+  # --- catalogue expansion verified on 2026-11-26 (parameters/catalogue_2026_11c.yaml) ---
+  - id: DS-WL-DVLA125-ELEC
+    type: official_documentation
+    title: 'Water Linked DVL documentation - Electrical connection (specification table lists DVL A50 and A125)'
+    publisher: Water Linked AS
+    url: https://docs.waterlinked.com/dvl/electrical/
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-WL-UGPS-POWER
+    type: official_documentation
+    title: 'Water Linked Underwater GPS documentation - Power supply'
+    publisher: Water Linked AS
+    url: https://docs.waterlinked.com/underwater-gps/power-supply/
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-NK-DVL1000-300M
+    type: manufacturer_datasheet
+    title: 'Nortek DVL 1000 (300 m, Generation 3) product datasheet PDF'
+    publisher: Nortek AS
+    url: https://www.nortekgroup.com/products/dvl-1000-300m/pdf
+    accessed: '2026-11-26'
+    revision: 'PDF generated on access (dated 11/26/2026); no revision number printed'
+  - id: DS-NK-NUCLEUS1000
+    type: manufacturer_datasheet
+    title: 'Nortek Nucleus 1000 (1000 m) product datasheet PDF'
+    publisher: Nortek AS
+    url: https://www.nortekgroup.com/products/nucleus1000-1000m/pdf
+    accessed: '2026-11-26'
+    revision: 'PDF generated on access (dated 11/26/2026); no revision number printed'
+  - id: DS-TD-PATHFINDER
+    type: manufacturer_datasheet
+    title: 'Teledyne RD Instruments Pathfinder Phased-Array DVL product datasheet (copy hosted by BlueZone Group)'
+    publisher: Teledyne Marine
+    url: https://bluezonegroup.com.au/wp-content/uploads/2022/03/pathfinder_datasheet_lr.pdf
+    accessed: '2026-11-26'
+    revision: 'Rev. Feb 2022'
+  - id: DS-CS-TRACKER650
+    type: manufacturer_webpage
+    title: 'Cerulean Sonar Tracker 650 product page (specifications table)'
+    publisher: Cerulean Sonar
+    url: https://ceruleansonar.com/products/tracker-650
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-BR-OMNISCAN450SS
+    type: manufacturer_webpage
+    title: 'Cerulean Omniscan 450 SS (BR-102105) product page, Blue Robotics (Electrical table)'
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/the-reef/cerulean-sidescan-sonar/
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-BP-OCULUS-04
+    type: manufacturer_datasheet
+    title: 'Oculus M-Series Datasheet DA-148-P01443-04 (M370s, M750d, M1200d; copy hosted by VideoRay)'
+    publisher: Blueprint Subsea
+    url: https://download.videoray.com/documentation/mss/pdf/blueprint_subsea/oculus/Oculus_M-Series_Datasheet_EN.pdf
+    accessed: '2026-11-26'
+    revision: 'DA-148-P01443-04 (older than the Rev 10 cited by DS-BP-OCULUS)'
+  - id: DS-TD-BLUEVIEW-M900-2250
+    type: manufacturer_datasheet
+    title: 'Teledyne BlueView M900-2250-130 Series dual-frequency sonar datasheet (copy hosted by Unique Group)'
+    publisher: Teledyne BlueView
+    url: https://www.uniquegroup.com/wp-content/uploads/2022/10/Teledyne_BlueView_M900_2250_130.pdf
+    accessed: '2026-11-26'
+    revision: '(c) 2015 Teledyne BlueView; subject to change without notice'
+  - id: DS-IMX-852
+    type: manufacturer_webpage
+    title: 'Imagenex 852 Ultra-Miniature Imaging sonar product page (Underwater Hardware Specifications)'
+    publisher: Imagenex Technology Corp.
+    url: https://imagenex.com/products/852-ultra-miniature-imaging
+    accessed: '2026-11-26'
+    revision: 'page links 852 Spec Sheet rev8'
+  - id: DS-XS-MTI600
+    type: manufacturer_datasheet
+    title: 'MTi 600-series Datasheet, document MT1603P'
+    publisher: Xsens Technologies B.V.
+    url: https://www.xsens.com/hubfs/Downloads/Leaflets/MTi%20600-series%20Datasheet.pdf
+    accessed: '2026-11-26'
+    revision: 'MT1603P Revision 2020.B, Jun 2020'
+  - id: DS-AN-CERTUS-OEM
+    type: official_documentation
+    title: 'Certus OEM documentation - Hardware Specifications'
+    publisher: Advanced Navigation
+    url: https://docs.advancednavigation.com/certus-oem/OEM/HardwareSpecs.htm
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-UB-NEOM8-R14
+    type: manufacturer_datasheet
+    title: 'NEO-M8 series data sheet UBX-15031086'
+    publisher: u-blox
+    url: https://content.u-blox.com/sites/default/files/NEO-M8-FW3_DataSheet_UBX-15031086.pdf
+    accessed: '2026-11-26'
+    revision: 'UBX-15031086 R14'
+  - id: DS-BR-BAR30
+    type: manufacturer_webpage
+    title: 'Bar30 High-Resolution 300m Depth/Pressure Sensor product page (Specifications)'
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar30-sensor-r1/
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-BR-CELSIUS
+    type: manufacturer_webpage
+    title: 'Celsius Fast-Response Temperature Sensor product page (Technical Details)'
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/sensors-sonars-cameras/sensors/celsius-sensor-r1/
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-BR-NEWTON
+    type: manufacturer_webpage
+    title: 'Newton Subsea Gripper product page (Specifications)'
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/thrusters/grippers/newton-gripper-asm-r2-rp/
+    accessed: '2026-11-26'
+    revision: 'not shown'
+  - id: DS-BR-FATHOMX
+    type: manufacturer_webpage
+    title: 'Fathom-X Tether Interface Board (FATHOM-X-VP) product page (Electrical)'
+    publisher: Blue Robotics
+    url: https://bluerobotics.com/store/comm-control-power/tether-interface/fathom-x/
+    accessed: '2026-11-26'
+    revision: 'not shown'

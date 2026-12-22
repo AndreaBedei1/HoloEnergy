@@ -1,0 +1,77 @@
+{
+  "retrieved": "2026-12-10",
+  "dataset": {
+    "citation": "Hollinger, G., Vivekanandan, R., Robertson, B., Rusch, C., Okushemiya, D., Lou, J. (2025). Co-Design of Marine Energy Converters for Autonomous Underwater Vehicle Docking and Recharging - Year 3 - Software and Data. Marine and Hydrokinetic Data Repository (MHKDR), Oregon State University.",
+    "landing_page": "https://mhkdr.openei.org/submissions/646",
+    "licence": "CC BY 4.0 (landing page)",
+    "archive": "https://mhkdr.openei.org/files/646/rosbags.zip",
+    "archive_size_bytes": 16493235443,
+    "software": "https://github.com/Robotic-Decision-Making-Lab/underwater_docking",
+    "note": "Only the members below are read; fetch_bags.py extracts them from the remote archive with HTTP range requests, so the 16 GB member waves_20cm_random_optimal.bag is never downloaded."
+  },
+  "used": [
+    "random_waves_10cm_2024-08-22-23-23-10.bag",
+    "random_waves_10cm_2024-08-22-23-27-49.bag",
+    "random_waves_10cm_2024-08-22-23-47-10.bag",
+    "random_waves_10cm_2024-08-22-23-53-14.bag",
+    "waves_30cm_regular_optimal.bag"
+  ],
+  "members": [
+    {
+      "member": "random_waves_10cm_2024-08-22-23-23-10.bag",
+      "size_bytes": 22476798,
+      "compressed_bytes": 22480228,
+      "crc32": "46cdd73d",
+      "sha256": "140b11cef20d142c4fab10922adbf2b79512d6e6c0990b20b1546cd11d508aaf",
+      "used": true
+    },
+    {
+      "member": "waves_30cm_regular_optimal.bag",
+      "size_bytes": 7907551,
+      "compressed_bytes": 7908761,
+      "crc32": "75b29b3f",
+      "sha256": "93537cf697e770031e72b539f7411e26608f6fc1a789ed76f069a2b023a23c2b",
+      "used": true
+    },
+    {
+      "member": "random_waves_10cm_2024-08-22-23-27-49.bag",
+      "size_bytes": 23033782,
+      "compressed_bytes": 23037297,
+      "crc32": "654c5355",
+      "sha256": "7c07027ae598dc65f0f5db2115f19fc2ed8804ebb17f2a3e5ee9519eb18ba9b5",
+      "used": true
+    },
+    {
+      "member": "wrench_trial1.bag",
+      "size_bytes": 1525289,
+      "compressed_bytes": 1525519,
+      "crc32": "b8ca013a",
+      "sha256": "a6378b0a2b276e6bb9891cac6e65d6c00a4c5d7f67b62044e6345cd2ba5c0ef2",
+      "used": false
+    },
+    {
+      "member": "random_waves_10cm_2024-08-22-23-47-10.bag",
+      "size_bytes": 25473581,
+      "compressed_bytes": 25477466,
+      "crc32": "f302a2f8",
+      "sha256": "5a723c49b9e7535f9d8772ffd147db73ac2b2800f0d7c716a8ab921f0d209213",
+      "used": true
+    },
+    {
+      "member": "wrench.bag",
+      "size_bytes": 223637,
+      "compressed_bytes": 223672,
+      "crc32": "caf5c610",
+      "sha256": "68c0cd5d5e6d814ebb3e62d9d6e6fc3bb5e68074b60993aaaed91cb4499dc2c2",
+      "used": false
+    },
+    {
+      "member": "random_waves_10cm_2024-08-22-23-53-14.bag",
+      "size_bytes": 26247267,
+      "compressed_bytes": 26251272,
+      "crc32": "118ad2ff",
+      "sha256": "58514c3cd6bc26704ff06de071881b15e70de54de6204d6cddb5becf735cc4d8",
+      "used": true
+    }
+  ]
+}

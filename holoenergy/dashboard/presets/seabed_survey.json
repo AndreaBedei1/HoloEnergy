@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "seabed-survey",
+  "order": 2,
+  "title": "Seabed survey",
+  "summary": "Rise to a survey depth of 288 m, about 4 m above the seabed where it rises to the east, fly a lawnmower of three 13 m lanes, 6 m apart, then come back.",
+  "world": "OpenWater",
+  "start": {"location": [35.0, -40.5, -292.5], "rotation": [0.0, 0.0, 130.0]},
+  "world_bounds": {"env_min": [-1008.0, -1008.0, -440.0], "env_max": [1008.0, 1008.0, 100.0]},
+  "sources": {
+    "start": "Agent auv0 location and rotation of HoloOcean's own OpenWater-Hovering.json scenario (file OpenWater-Hovering.json of the Ocean package, identical in the HoloEnergy patched package and the installed package).",
+    "world_bounds": "OpenWater env_min / env_max of the Ocean package config.json.",
+    "waypoints": "HoloOcean documentation of the OpenWater world (client/docs/packages/Ocean/OpenWater): open_landmark2.png gives seabed landmarks near the start at z = -297.62 (13.91, -30.72) and -296.7 (-89.10, -278.80); HoloOcean's own example.py places a vehicle at [0, 20, -280]. The survey depth z = -290 is 2.5 m above the start and about 7 m above those landmarks. The lanes (x 35 to 50, y -40.5 to -52.5) go away from landmark 9 (west of the start) and from the elongated feature north-east of the origin in open_coordinates.png. Lanes first ended at x = 55: native run 20261201-180431-be8819 met the seabed or an object at x = 54 to 55 m (z about -289 m) on lanes 1 and 3 (pitch up to 41 degrees, 73 s stalled), while x 35 to 53 m was flown without contact on all three lanes; the lanes were cut to x = 50. Instrumented native run 20261203-132237 (tools/verify_scenarios.py: HoloOcean CollisionSensor and RangeFinder rays) showed why: the seabed rises about 17 m over the lanes (vertical range from the vehicle about 20 m at x = 35 on lane 1, 1.8 to 3.8 m at x = 50), and the controller's 1.4 m overshoot at the lane ends brought the hull to 0.8 m of the sand at x = 51.4 on lane 3. The overshoot was integral wind-up on the drag of the lane (now fixed in the controller); the survey now flies at z = -288 and the lanes end at x = 48, where the same run measured at least 2.5 m below the vehicle at z = -290, so about 4.5 m at the new depth."
+  },
+  "verified": true,
+  "verification": "Instrumented native runs (tools/verify_scenarios.py, window hidden: HoloOcean CollisionSensor read every tick; clearance = RangeFinder distance minus the vehicle half-extent 0.262 m). Three native runs with the package code of release v0.3.0 (commit 066c317) and the same simulator binary and configuration, 20261209-203846, -204717 and -205550, gave identical results: all phases ended on arrival, no contact, minimum clearance 4.06 m to the seabed (on the second lane), 281.1 s simulated, 7.80 Wh at the battery terminals.",
+  "mission": {
+    "name": "seabed-survey",
+    "phases": [
+      {"name": "to_survey_depth", "objective": {"type": "depth", "depth_m": 288.0, "speed_m_s": 0.2}, "transition": {"type": "arrival", "timeout_s": 60, "tolerance_m": 0.5}},
+      {"name": "lane_1", "objective": {"type": "waypoint", "x_m": 48.0, "y_m": -40.5, "z_m": -288.0, "speed_m_s": 0.5, "heading_deg": 0}, "transition": {"type": "arrival", "timeout_s": 100, "tolerance_m": 0.5}},
+      {"name": "shift_1", "objective": {"type": "waypoint", "x_m": 48.0, "y_m": -46.5, "z_m": -288.0, "speed_m_s": 0.3, "heading_deg": -90}, "transition": {"type": "arrival", "timeout_s": 60, "tolerance_m": 0.5}},
+      {"name": "lane_2", "objective": {"type": "waypoint", "x_m": 35.0, "y_m": -46.5, "z_m": -288.0, "speed_m_s": 0.5, "heading_deg": 180}, "transition": {"type": "arrival", "timeout_s": 100, "tolerance_m": 0.5}},
+      {"name": "shift_2", "objective": {"type": "waypoint", "x_m": 35.0, "y_m": -52.5, "z_m": -288.0, "speed_m_s": 0.3, "heading_deg": -90}, "transition": {"type": "arrival", "timeout_s": 60, "tolerance_m": 0.5}},
+      {"name": "lane_3", "objective": {"type": "waypoint", "x_m": 48.0, "y_m": -52.5, "z_m": -288.0, "speed_m_s": 0.5, "heading_deg": 0}, "transition": {"type": "arrival", "timeout_s": 100, "tolerance_m": 0.5}},
+      {"name": "return", "objective": {"type": "return", "speed_m_s": 0.5, "heading_deg": 137.3}, "transition": {"type": "arrival", "timeout_s": 120, "tolerance_m": 0.5}}
+    ]
+  }
+}

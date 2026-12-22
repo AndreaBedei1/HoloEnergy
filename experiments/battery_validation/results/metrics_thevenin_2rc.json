@@ -1,0 +1,438 @@
+{
+  "variant": "thevenin_2rc",
+  "calibration": {
+    "capacity_Ah": 2.7728,
+    "internal_resistance_ohm": 0.030074466155486354,
+    "rc_branches": [
+      {
+        "resistance_ohm": 0.0059262007456971685,
+        "time_constant_s": 2.036369916608263
+      },
+      {
+        "resistance_ohm": 0.024245119881040354,
+        "time_constant_s": 47.56414732143719
+      }
+    ]
+  },
+  "temperature_C": 25.0,
+  "cutoff_V": 2.5,
+  "max_current_A": 25.0,
+  "profiles": {
+    "US06": {
+      "duration_h": 1.3385749999433756,
+      "n_samples": 48060,
+      "dt_median_s": 0.10099522769451141,
+      "peak_discharge_A": 20.8222,
+      "peak_charge_A": 7.57456,
+      "regen_sample_fraction": 0.20690803162713275,
+      "net_discharged_Ah": 2.58650041414652,
+      "battery_temp_C_mean": 29.479333233458178,
+      "soc0": 1.0,
+      "soc0_method": "ocv_inverse_of_V0",
+      "n_model_current_clipped": 0,
+      "model_cutoff_reason": null,
+      "all": {
+        "n": 48060,
+        "rmse_mV": 32.63571350347699,
+        "mae_mV": 22.59019678571682,
+        "max_abs_mV": 487.88325507493903,
+        "mean_mV": 6.900855264582626
+      },
+      "discharge_and_rest_only": {
+        "n": 38116,
+        "rmse_mV": 32.729346275673336,
+        "mae_mV": 21.491294077163897,
+        "max_abs_mV": 487.88325507493903,
+        "mean_mV": 2.362229446612339
+      },
+      "soc_ref_ge_10pct": {
+        "n": 44009,
+        "rmse_mV": 29.740484235989403,
+        "mae_mV": 21.479409136741832,
+        "max_abs_mV": 487.88325507493903,
+        "mean_mV": 4.394125352363752
+      },
+      "transient_top_decile_didt": {
+        "n": 4806,
+        "rmse_mV": 60.98649833506137,
+        "mae_mV": 44.7348208474976,
+        "max_abs_mV": 481.96211092261893,
+        "mean_mV": 1.8480616306702564e-16
+      },
+      "energy_measured_Wh": 8.863592279303319,
+      "energy_model_Wh": 8.82085057818302,
+      "energy_error_pct": -0.48221646228134696,
+      "final_model_soc": 0.06718825225530994,
+      "repeated_timestamps_dropped": 1,
+      "samples_scored_all_window": 48060,
+      "profile": "US06",
+      "label": "US06",
+      "kind": "drive cycle",
+      "file": "25degC_US06_Pan18650PF.csv"
+    },
+    "UDDS": {
+      "duration_h": 6.235518333502114,
+      "n_samples": 224186,
+      "dt_median_s": 0.09899362921714783,
+      "peak_discharge_A": 7.52923,
+      "peak_charge_A": 4.12497,
+      "regen_sample_fraction": 0.19910699151597333,
+      "net_discharged_Ah": 2.6976690566932877,
+      "battery_temp_C_mean": 26.01775510825832,
+      "soc0": 1.0,
+      "soc0_method": "ocv_inverse_of_V0",
+      "n_model_current_clipped": 0,
+      "model_cutoff_reason": null,
+      "all": {
+        "n": 224186,
+        "rmse_mV": 15.883473791333802,
+        "mae_mV": 6.911826731112541,
+        "max_abs_mV": 541.6748925185249,
+        "mean_mV": 2.6270639169432495
+      },
+      "discharge_and_rest_only": {
+        "n": 179549,
+        "rmse_mV": 16.832200187920364,
+        "mae_mV": 6.751049015927797,
+        "max_abs_mV": 541.6748925185249,
+        "mean_mV": 2.779203146168265
+      },
+      "soc_ref_ge_10pct": {
+        "n": 207414,
+        "rmse_mV": 6.717920015954175,
+        "mae_mV": 4.541642819717714,
+        "max_abs_mV": 100.15033853975063,
+        "mean_mV": 1.063788679350391
+      },
+      "transient_top_decile_didt": {
+        "n": 22419,
+        "rmse_mV": 20.816943747407482,
+        "mae_mV": 11.511900702774454,
+        "max_abs_mV": 537.6956548580677,
+        "mean_mV": -3.169377473393551e-16
+      },
+      "energy_measured_Wh": 9.672471410715906,
+      "energy_model_Wh": 9.691584286887796,
+      "energy_error_pct": 0.19760075124870033,
+      "final_model_soc": 0.02709569507606638,
+      "repeated_timestamps_dropped": 1,
+      "samples_scored_all_window": 224186,
+      "profile": "UDDS",
+      "label": "UDDS",
+      "kind": "drive cycle",
+      "file": "25degC_UDDS_Pan18650PF.csv"
+    },
+    "LA92": {
+      "duration_h": 3.9177719447761774,
+      "n_samples": 140874,
+      "dt_median_s": 0.09899362921714783,
+      "peak_discharge_A": 10.4552,
+      "peak_charge_A": 9.733,
+      "regen_sample_fraction": 0.19983105470136434,
+      "net_discharged_Ah": 2.589605720303608,
+      "battery_temp_C_mean": 26.492187204168268,
+      "soc0": 1.0,
+      "soc0_method": "ocv_inverse_of_V0",
+      "n_model_current_clipped": 0,
+      "model_cutoff_reason": null,
+      "all": {
+        "n": 140874,
+        "rmse_mV": 17.136594987067983,
+        "mae_mV": 10.019867741373218,
+        "max_abs_mV": 452.12795555210937,
+        "mean_mV": 6.086017124312086
+      },
+      "discharge_and_rest_only": {
+        "n": 112723,
+        "rmse_mV": 17.036307883946506,
+        "mae_mV": 9.308807391276563,
+        "max_abs_mV": 452.12795555210937,
+        "mean_mV": 5.276637420199521
+      },
+      "soc_ref_ge_10pct": {
+        "n": 133271,
+        "rmse_mV": 13.236151460064347,
+        "mae_mV": 9.017593446533938,
+        "max_abs_mV": 197.6870081246287,
+        "mean_mV": 5.061414220492877
+      },
+      "transient_top_decile_didt": {
+        "n": 14088,
+        "rmse_mV": 29.550747423705225,
+        "mae_mV": 18.967940081244738,
+        "max_abs_mV": 437.54883347027584,
+        "mean_mV": 6.30450326306165e-16
+      },
+      "energy_measured_Wh": 9.107096614837923,
+      "energy_model_Wh": 9.106556687386782,
+      "energy_error_pct": -0.005928645252997765,
+      "final_model_soc": 0.06606833514731704,
+      "repeated_timestamps_dropped": 0,
+      "samples_scored_all_window": 140874,
+      "profile": "LA92",
+      "label": "LA92",
+      "kind": "drive cycle",
+      "file": "25degC_LA92_Pan18650PF.csv"
+    },
+    "HWFET": {
+      "duration_h": 2.114457498304546,
+      "n_samples": 75954,
+      "dt_median_s": 0.10099522769451141,
+      "peak_discharge_A": 5.53832,
+      "peak_charge_A": 5.5427,
+      "regen_sample_fraction": 0.07624351581220212,
+      "net_discharged_Ah": 2.7083459127129896,
+      "battery_temp_C_mean": 26.638517086657714,
+      "soc0": 1.0,
+      "soc0_method": "ocv_inverse_of_V0",
+      "n_model_current_clipped": 0,
+      "model_cutoff_reason": null,
+      "all": {
+        "n": 75954,
+        "rmse_mV": 53.97229745762759,
+        "mae_mV": 21.02570213816805,
+        "max_abs_mV": 627.3369055474793,
+        "mean_mV": 19.433067585398923
+      },
+      "discharge_and_rest_only": {
+        "n": 70163,
+        "rmse_mV": 55.79778010592679,
+        "mae_mV": 21.261542559654604,
+        "max_abs_mV": 627.3369055474793,
+        "mean_mV": 19.782604878087543
+      },
+      "soc_ref_ge_10pct": {
+        "n": 67783,
+        "rmse_mV": 16.189415199989735,
+        "mae_mV": 11.656562813381035,
+        "max_abs_mV": 122.40308312162051,
+        "mean_mV": 10.006901182673316
+      },
+      "transient_top_decile_didt": {
+        "n": 7596,
+        "rmse_mV": 51.65997963513541,
+        "mae_mV": 23.480012050294775,
+        "max_abs_mV": 607.2295810732269,
+        "mean_mV": -8.184898549105946e-16
+      },
+      "energy_measured_Wh": 9.710425804810246,
+      "energy_model_Wh": 9.777827280091115,
+      "energy_error_pct": 0.6941145181036298,
+      "final_model_soc": 0.023245126690347836,
+      "repeated_timestamps_dropped": 1,
+      "samples_scored_all_window": 75954,
+      "profile": "HWFET",
+      "label": "HWFET",
+      "kind": "drive cycle",
+      "file": "25degC_HWFTa_Pan18650PF.csv"
+    },
+    "Mixed1": {
+      "duration_h": 3.0510866660624743,
+      "n_samples": 109637,
+      "dt_median_s": 0.09999945759773254,
+      "peak_discharge_A": 19.4364,
+      "peak_charge_A": 10.7056,
+      "regen_sample_fraction": 0.17579831626184592,
+      "net_discharged_Ah": 2.6967084937012475,
+      "battery_temp_C_mean": 26.3815351003767,
+      "soc0": 1.0,
+      "soc0_method": "protocol_full_charge",
+      "n_model_current_clipped": 0,
+      "model_cutoff_reason": null,
+      "all": {
+        "n": 109637,
+        "rmse_mV": 34.41401308360289,
+        "mae_mV": 15.119057082752217,
+        "max_abs_mV": 608.2683398008558,
+        "mean_mV": 11.195967638372313
+      },
+      "discharge_and_rest_only": {
+        "n": 90363,
+        "rmse_mV": 36.87756745408821,
+        "mae_mV": 15.404413026894996,
+        "max_abs_mV": 608.2683398008558,
+        "mean_mV": 11.029031778978021
+      },
+      "soc_ref_ge_10pct": {
+        "n": 99748,
+        "rmse_mV": 14.589680432505158,
+        "mae_mV": 10.251963484906915,
+        "max_abs_mV": 356.53543575663036,
+        "mean_mV": 6.191696548322931
+      },
+      "transient_top_decile_didt": {
+        "n": 10964,
+        "rmse_mV": 45.10216852065585,
+        "mae_mV": 23.182752841587067,
+        "max_abs_mV": 596.2197496361058,
+        "mean_mV": -1.2556334827938655e-15
+      },
+      "energy_measured_Wh": 9.420615619003648,
+      "energy_model_Wh": 9.442052798734979,
+      "energy_error_pct": 0.22755603878038405,
+      "final_model_soc": 0.027442118544016795,
+      "repeated_timestamps_dropped": 4,
+      "samples_scored_all_window": 109637,
+      "profile": "Mixed1",
+      "label": "Mixed cycle 1",
+      "kind": "drive cycle",
+      "file": "25degC_Cycle_1_Pan18650PF.csv"
+    },
+    "Mixed2": {
+      "duration_h": 3.0964016653597355,
+      "n_samples": 111267,
+      "dt_median_s": 0.10099522769451141,
+      "peak_discharge_A": 18.2082,
+      "peak_charge_A": 9.8702,
+      "regen_sample_fraction": 0.1789119864829644,
+      "net_discharged_Ah": 2.711420379930977,
+      "battery_temp_C_mean": 26.863879489875703,
+      "soc0": 1.0,
+      "soc0_method": "protocol_full_charge",
+      "n_model_current_clipped": 0,
+      "model_cutoff_reason": null,
+      "all": {
+        "n": 111267,
+        "rmse_mV": 36.38981256834101,
+        "mae_mV": 16.143162278977343,
+        "max_abs_mV": 542.8568710674093,
+        "mean_mV": 8.868007309150672
+      },
+      "discharge_and_rest_only": {
+        "n": 91360,
+        "rmse_mV": 38.550599794929255,
+        "mae_mV": 16.17855778871762,
+        "max_abs_mV": 542.8568710674093,
+        "mean_mV": 8.232013458069705
+      },
+      "soc_ref_ge_10pct": {
+        "n": 98485,
+        "rmse_mV": 15.549901747064798,
+        "mae_mV": 10.822341855615878,
+        "max_abs_mV": 489.00487778961786,
+        "mean_mV": 3.853964251158552
+      },
+      "transient_top_decile_didt": {
+        "n": 11127,
+        "rmse_mV": 48.18180982113957,
+        "mae_mV": 25.13699222412123,
+        "max_abs_mV": 532.7212976248868,
+        "mean_mV": 7.98219124382246e-16
+      },
+      "energy_measured_Wh": 9.480491815130991,
+      "energy_model_Wh": 9.488395617150823,
+      "energy_error_pct": 0.08336911390206536,
+      "final_model_soc": 0.02213633153096429,
+      "repeated_timestamps_dropped": 1,
+      "samples_scored_all_window": 111267,
+      "profile": "Mixed2",
+      "label": "Mixed cycle 2",
+      "kind": "drive cycle",
+      "file": "25degC_Cycle_2_Pan18650PF.csv"
+    },
+    "CC1C_a": {
+      "duration_h": 1.0484391655772924,
+      "n_samples": 379,
+      "dt_median_s": 9.999996051192284,
+      "peak_discharge_A": 2.89982,
+      "peak_charge_A": 0.0,
+      "regen_sample_fraction": 0.0,
+      "net_discharged_Ah": 2.8062939102250524,
+      "battery_temp_C_mean": 28.6890253298153,
+      "soc0": 1.0,
+      "soc0_method": "protocol_full_charge",
+      "n_model_current_clipped": 5,
+      "model_cutoff_reason": "available_charge",
+      "all": {
+        "n": 374,
+        "rmse_mV": 55.72162999363956,
+        "mae_mV": 25.112987759085254,
+        "max_abs_mV": 349.3380981013372,
+        "mean_mV": 20.016207417431694
+      },
+      "discharge_and_rest_only": {
+        "n": 374,
+        "rmse_mV": 55.72162999363956,
+        "mae_mV": 25.112987759085254,
+        "max_abs_mV": 349.3380981013372,
+        "mean_mV": 20.016207417431694
+      },
+      "soc_ref_ge_10pct": {
+        "n": 310,
+        "rmse_mV": 15.958070794098639,
+        "mae_mV": 11.388531875390502,
+        "max_abs_mV": 43.86309271064049,
+        "mean_mV": 5.941333010505356
+      },
+      "transient_top_decile_didt": {
+        "n": 0,
+        "rmse_mV": null,
+        "mae_mV": null,
+        "max_abs_mV": null,
+        "mean_mV": null
+      },
+      "energy_measured_Wh": 9.847485647668043,
+      "energy_model_Wh": 9.818979575614781,
+      "energy_error_pct": -0.28947563950003546,
+      "final_model_soc": 0.0,
+      "repeated_timestamps_dropped": 1,
+      "samples_scored_all_window": 374,
+      "profile": "CC1C_a",
+      "label": "1C constant-current discharge (a)",
+      "kind": "constant current",
+      "file": "3349_Dis1C_1.csv"
+    },
+    "CC1C_b": {
+      "duration_h": 1.032379997894168,
+      "n_samples": 373,
+      "dt_median_s": 9.999996051192284,
+      "peak_discharge_A": 2.89982,
+      "peak_charge_A": 0.0,
+      "regen_sample_fraction": 0.0,
+      "net_discharged_Ah": 2.7597064484813068,
+      "battery_temp_C_mean": 28.49795978552279,
+      "soc0": 1.0,
+      "soc0_method": "protocol_full_charge",
+      "n_model_current_clipped": 0,
+      "model_cutoff_reason": null,
+      "all": {
+        "n": 373,
+        "rmse_mV": 86.65739459284211,
+        "mae_mV": 40.54989701739838,
+        "max_abs_mV": 565.6544773276914,
+        "mean_mV": 30.67724058005848
+      },
+      "discharge_and_rest_only": {
+        "n": 373,
+        "rmse_mV": 86.65739459284211,
+        "mae_mV": 40.54989701739838,
+        "max_abs_mV": 565.6544773276914,
+        "mean_mV": 30.67724058005848
+      },
+      "soc_ref_ge_10pct": {
+        "n": 310,
+        "rmse_mV": 23.523283604846423,
+        "mae_mV": 17.256349976271565,
+        "max_abs_mV": 73.47475246042467,
+        "mean_mV": 5.377314972633564
+      },
+      "transient_top_decile_didt": {
+        "n": 0,
+        "rmse_mV": null,
+        "mae_mV": null,
+        "max_abs_mV": null,
+        "mean_mV": null
+      },
+      "energy_measured_Wh": 9.703599255351708,
+      "energy_model_Wh": 9.778891157238641,
+      "energy_error_pct": 0.7759172643636154,
+      "final_model_soc": 0.004722140622725489,
+      "repeated_timestamps_dropped": 1,
+      "samples_scored_all_window": 373,
+      "profile": "CC1C_b",
+      "label": "1C constant-current discharge (b)",
+      "kind": "constant current",
+      "file": "3349_Dis1C_2.csv"
+    }
+  }
+}

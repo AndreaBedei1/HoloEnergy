@@ -1,0 +1,12 @@
+# Teledyne RDI Pathfinder 600 kHz (datasheet Rev. Feb 2022), figures at 24 VDC, Ethernet disabled.
+# With Ethernet enabled the datasheet gives 3.4 W (record teledyne_pathfinder_600khz.power_average_ethernet).
+name: dvl
+device: teledyne_pathfinder_600khz
+category: sensors
+simulation_sensor: DVLSensor
+includes: [dvl]
+supply_V: [10.7, 36]
+states:
+  ACTIVE: {evidence: teledyne_pathfinder_600khz.power_average}
+  STANDBY: {evidence: teledyne_pathfinder_600khz.power_quiescent}
+initial_state: ACTIVE

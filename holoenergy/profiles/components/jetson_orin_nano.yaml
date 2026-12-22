@@ -1,0 +1,9 @@
+# NVIDIA Jetson Orin Nano. AI_INFERENCE = measured YOLOv8s FP16 TensorRT (Rey et al. 2025); idle power is
+# not published here and the 7/10/15/25 W NVIDIA modes are budgets (caps), not consumption.
+name: ai_computer
+device: jetson_orin_nano
+category: compute
+relation: representative
+states:
+  AI_INFERENCE: {evidence: jetson_orin_nano.yolov8s_fp16}
+initial_state: AI_INFERENCE

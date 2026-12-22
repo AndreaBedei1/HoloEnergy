@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "pier-inspection",
+  "order": 3,
+  "title": "Pier inspection",
+  "summary": "Cross to a pier, slide 25 m along it about 8 m from the piles and facing them, look for a moment, then come back.",
+  "world": "PierHarbor",
+  "start": {"location": [486.0, -632.0, -12.0], "rotation": [0.0, 0.0, 135.0]},
+  "world_bounds": {"env_min": [-1008.0, -1008.0, -290.0], "env_max": [1008.0, 1008.0, 100.0]},
+  "sources": {
+    "start": "Agent auv0 location and rotation of HoloOcean's own PierHarbor-Hovering.json scenario (file PierHarbor-Hovering.json of the Ocean package, identical in the HoloEnergy patched package and the installed package).",
+    "world_bounds": "PierHarbor env_min / env_max of the Ocean package config.json.",
+    "waypoints": "HoloOcean documentation maps of the PierHarbor world (client/docs/packages/Ocean/PierHarbor): pier_landmarks_2.png lists the pier heads 9 at (450.8, -630) and 10 at (531.8, -630); pier_coordinates.png shows the piers running from y = -630 towards the shore near y = -800 and a ship moored on the east side of pier 9; pier_depth.png gives a harbour depth of about 15 m. The leg first ran at x = 515: instrumented native run 20261203-125752 (tools/verify_scenarios.py: HoloOcean CollisionSensor and RangeFinder rays) measured the nearest structure 16.5 to 17 m away along the whole leg, too far to inspect the pier. The leg now runs at x = 524, about 8 m west of the pier 10 line, y -632 to -657, z = -8 (about 7 m above the harbour floor measured in that run)."
+  },
+  "verified": true,
+  "verification": "Instrumented native runs (tools/verify_scenarios.py, window hidden: HoloOcean CollisionSensor read every tick; clearance = RangeFinder distance minus the vehicle half-extent 0.262 m). Three native runs with the package code of release v0.3.0 (commits c81a437 and 066c317, which differ only in a docstring) and the same simulator binary and configuration, 20261209-200028, -201510 and -202708, gave identical results: all phases ended on arrival, no contact, minimum clearance 7.19 m to the pier structure along the leg and 7.10 m to the harbour floor, 320.9 s simulated, 14.74 Wh at the battery terminals.",
+  "mission": {
+    "name": "pier-inspection",
+    "phases": [
+      {"name": "to_the_pier", "objective": {"type": "waypoint", "x_m": 524.0, "y_m": -632.0, "z_m": -8.0, "speed_m_s": 0.5, "heading_deg": 0}, "transition": {"type": "arrival", "timeout_s": 150, "tolerance_m": 0.5}},
+      {"name": "along_the_pier", "objective": {"type": "waypoint", "x_m": 524.0, "y_m": -657.0, "z_m": -8.0, "speed_m_s": 0.3, "heading_deg": 0}, "transition": {"type": "arrival", "timeout_s": 150, "tolerance_m": 0.5}},
+      {"name": "look", "objective": {"type": "hold", "heading_deg": 0}, "transition": {"type": "time", "duration_s": 15}},
+      {"name": "return", "objective": {"type": "return", "speed_m_s": 0.5, "heading_deg": 146.7}, "transition": {"type": "arrival", "timeout_s": 150, "tolerance_m": 0.5}}
+    ]
+  }
+}

@@ -1,0 +1,783 @@
+{
+  "protocol": {
+    "guard_s": 1.0,
+    "max_command_age_s": 0.3,
+    "settle_s": 2.0,
+    "settle_long_s": 3.0,
+    "max_lag_s": 2.0,
+    "lag_step_s": 0.1,
+    "high_command_us": 200.0,
+    "voltage_drop_V": 0.1,
+    "bootstrap_samples": 2000,
+    "mpc_tail_us": 1600.0,
+    "joystick_tail_us": 1500.0,
+    "mappings": {
+      "ch7_8": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ch15_16": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        15,
+        16
+      ]
+    }
+  },
+  "runs": {
+    "random_waves_10cm_2024-08-22-23-23-10": {
+      "command_span_s": 275.1951639652252,
+      "under_mpc_s": 152.48057222366333,
+      "stale_mpc_s": 2.6010115146636963,
+      "mpc_command_rate_hz": 78.06796737173465,
+      "mpc_command_range_us": [
+        [
+          1400,
+          1700
+        ],
+        [
+          1400,
+          1700
+        ],
+        [
+          1400,
+          1700
+        ],
+        [
+          1400,
+          1700
+        ],
+        [
+          1408,
+          1583
+        ],
+        [
+          1408,
+          1583
+        ],
+        [
+          1408,
+          1564
+        ],
+        [
+          1430,
+          1583
+        ]
+      ],
+      "mpc_light_us": 1300.0,
+      "battery_interval_median_s": 0.10001277923583984,
+      "battery_value_update_fraction": 0.308390846349437,
+      "voltage_V_range": [
+        14.85200023651123,
+        16.200000762939453
+      ],
+      "peak_power_W": 745.367014701842,
+      "lag_s": 0.7,
+      "pearson_r_lag0": 0.8538660850887266,
+      "pearson_r_best_lag": 0.9497758734205217,
+      "hotel_reference_intervals": 31,
+      "hotel_reference_s": 3.092149496078491,
+      "hotel_reference_spells": 2
+    },
+    "random_waves_10cm_2024-08-22-23-27-49": {
+      "command_span_s": 275.6895773410797,
+      "under_mpc_s": 185.58931946754456,
+      "stale_mpc_s": 2.5999889373779297,
+      "mpc_command_rate_hz": 78.37933722153637,
+      "mpc_command_range_us": [
+        [
+          1400,
+          1700
+        ],
+        [
+          1400,
+          1700
+        ],
+        [
+          1400,
+          1700
+        ],
+        [
+          1400,
+          1700
+        ],
+        [
+          1408,
+          1583
+        ],
+        [
+          1408,
+          1583
+        ],
+        [
+          1408,
+          1577
+        ],
+        [
+          1419,
+          1583
+        ]
+      ],
+      "mpc_light_us": 1300.0,
+      "battery_interval_median_s": 0.09999465942382812,
+      "battery_value_update_fraction": 0.3210278682591386,
+      "voltage_V_range": [
+        14.646000862121582,
+        16.077001571655273
+      ],
+      "peak_power_W": 661.9224320961002,
+      "lag_s": 0.7,
+      "pearson_r_lag0": 0.8278804403442225,
+      "pearson_r_best_lag": 0.9406372176749013,
+      "hotel_reference_intervals": 28,
+      "hotel_reference_s": 2.7979440689086914,
+      "hotel_reference_spells": 3
+    },
+    "random_waves_10cm_2024-08-22-23-47-10": {
+      "command_span_s": 304.6805908679962,
+      "under_mpc_s": 176.48537874221802,
+      "stale_mpc_s": 4.797839403152466,
+      "mpc_command_rate_hz": 77.0014272574422,
+      "mpc_command_range_us": [
+        [
+          1458,
+          1800
+        ],
+        [
+          1465,
+          1800
+        ],
+        [
+          1458,
+          1800
+        ],
+        [
+          1465,
+          1800
+        ],
+        [
+          1406,
+          1564
+        ],
+        [
+          1431,
+          1585
+        ],
+        [
+          1406,
+          1562
+        ],
+        [
+          1431,
+          1584
+        ]
+      ],
+      "mpc_light_us": 1250.0,
+      "battery_interval_median_s": 0.10000061988830566,
+      "battery_value_update_fraction": 0.32236205227492737,
+      "voltage_V_range": [
+        13.840001106262207,
+        15.622000694274902
+      ],
+      "peak_power_W": 665.5680148654174,
+      "lag_s": 0.9,
+      "pearson_r_lag0": 0.9556638963897359,
+      "pearson_r_best_lag": 0.9854369991340417,
+      "hotel_reference_intervals": 9,
+      "hotel_reference_s": 0.8879172801971436,
+      "hotel_reference_spells": 3
+    },
+    "random_waves_10cm_2024-08-22-23-53-14": {
+      "command_span_s": 311.5029604434967,
+      "under_mpc_s": 177.39451575279236,
+      "stale_mpc_s": 3.2088382244110107,
+      "mpc_command_rate_hz": 77.45745227607922,
+      "mpc_command_range_us": [
+        [
+          1500,
+          1800
+        ],
+        [
+          1419,
+          1800
+        ],
+        [
+          1418,
+          1800
+        ],
+        [
+          1500,
+          1800
+        ],
+        [
+          1405,
+          1568
+        ],
+        [
+          1419,
+          1585
+        ],
+        [
+          1406,
+          1563
+        ],
+        [
+          1430,
+          1585
+        ]
+      ],
+      "mpc_light_us": 1250.0,
+      "battery_interval_median_s": 0.10001373291015625,
+      "battery_value_update_fraction": 0.3238778054862843,
+      "voltage_V_range": [
+        13.767000198364258,
+        15.357000350952148
+      ],
+      "peak_power_W": 917.7206981619238,
+      "lag_s": 0.8,
+      "pearson_r_lag0": 0.8246756647725251,
+      "pearson_r_best_lag": 0.9573721707876424,
+      "hotel_reference_intervals": 0,
+      "hotel_reference_s": 0.0,
+      "hotel_reference_spells": 0
+    },
+    "waves_30cm_regular_optimal": {
+      "command_span_s": 118.60605525970459,
+      "under_mpc_s": 72.00248765945435,
+      "stale_mpc_s": 4.107677459716797,
+      "mpc_command_rate_hz": 20.65077445127673,
+      "mpc_command_range_us": [
+        [
+          1400,
+          1600
+        ],
+        [
+          1402,
+          1600
+        ],
+        [
+          1407,
+          1600
+        ],
+        [
+          1500,
+          1600
+        ],
+        [
+          1400,
+          1600
+        ],
+        [
+          1400,
+          1600
+        ],
+        [
+          1412,
+          1600
+        ],
+        [
+          1400,
+          1586
+        ]
+      ],
+      "mpc_light_us": 1300.0,
+      "battery_interval_median_s": 0.1000664234161377,
+      "battery_value_update_fraction": 0.30743243243243246,
+      "voltage_V_range": [
+        14.462000846862793,
+        15.587000846862793
+      ],
+      "peak_power_W": 709.2471420658876,
+      "lag_s": 0.4,
+      "pearson_r_lag0": 0.6115824396467353,
+      "pearson_r_best_lag": 0.7506431212149116,
+      "hotel_reference_intervals": 0,
+      "hotel_reference_s": 0.0,
+      "hotel_reference_spells": 0
+    }
+  },
+  "hotel_by_light_us": {
+    "ch7_8": {
+      "1250": {
+        "median_W": 18.440399596690053,
+        "p25_W": 18.274829465691784,
+        "p75_W": 18.901411006275225,
+        "intervals": 9,
+        "distinct_readings": 4
+      },
+      "1300": {
+        "median_W": 19.247061012924558,
+        "p25_W": 18.83044050435572,
+        "p75_W": 19.976641378628848,
+        "intervals": 59,
+        "distinct_readings": 21
+      }
+    },
+    "ch15_16": {
+      "1250": {
+        "median_W": -5.222102031385948,
+        "p25_W": -5.263600403339755,
+        "p75_W": -4.802588993646424,
+        "intervals": 9,
+        "distinct_readings": 7
+      },
+      "1300": {
+        "median_W": -6.628138987068933,
+        "p25_W": -6.647099801549112,
+        "p75_W": -5.634047059727063,
+        "intervals": 59,
+        "distinct_readings": 24
+      }
+    }
+  },
+  "joystick_idle_by_light_us": {
+    "1300": {
+      "median_W": 20.083041459999066,
+      "p25_W": 19.76156040758155,
+      "p75_W": 20.245070887728733,
+      "intervals": 384,
+      "distinct_readings": 96
+    },
+    "1500": {
+      "median_W": 28.465395727976933,
+      "p25_W": 28.317380724781867,
+      "p75_W": 29.235881044620626,
+      "intervals": 66,
+      "distinct_readings": 22
+    }
+  },
+  "mappings": {
+    "ch7_8": {
+      "summary": {
+        "compared_s": 732.6830198764801,
+        "energy_measured_Wh": 23.928709005751813,
+        "energy_predicted_Wh": 24.736569405474725,
+        "propulsion_energy_ratio_pooled": 1.0402177510079078,
+        "bootstrap": {
+          "segments": 31,
+          "ci95_segments": [
+            0.9921036168834034,
+            1.069485707368108
+          ],
+          "ci95_two_stage": [
+            0.9775622446984487,
+            1.0754740129556604
+          ]
+        },
+        "propulsion_energy_ratio_runs": [
+          0.9907006197193895,
+          1.1033630828659002
+        ],
+        "propulsion_energy_ratio_leave_one_run_out": [
+          1.0221337946357028,
+          1.0646867043639123
+        ],
+        "propulsion_energy_ratio_runs_hotel_shift": [
+          0.9768782960488528,
+          1.169303447273243
+        ],
+        "sensitivity": {
+          "lag_0.0s": 1.086103888819475,
+          "lag_0.4s": 1.0610757347614743,
+          "lag_0.8s": 1.0395924670753982,
+          "lag_1.2s": 1.0158900617070123,
+          "voltage_drop": 1.026473743676016,
+          "guard_0s": 1.0409809592451138,
+          "guard_2s": 1.039643756229055,
+          "hotel_minus_2W": 1.019557443454611,
+          "hotel_plus_2W": 1.061732697728453,
+          "hotel_settled_3s_lights_pooled": 1.046720962608161
+        },
+        "command_level_split": {
+          "high_commands": {
+            "propulsion_measured_Wh": 13.184558353295138,
+            "propulsion_energy_ratio": 1.049595896205741
+          },
+          "other": {
+            "propulsion_measured_Wh": 6.902601656325174,
+            "propulsion_energy_ratio": 1.0223046931838042
+          }
+        },
+        "group_gains": {
+          "all": {
+            "1-4": 0.9559515117719981,
+            "5-6": 0.9525274813336941,
+            "7-8": 0.8618118309739673
+          },
+          "leave_one_run_out": {
+            "1-4": [
+              0.9225584487921251,
+              0.9855750116051968
+            ],
+            "5-6": [
+              0.8983193135886645,
+              0.9902663521749067
+            ],
+            "7-8": [
+              0.819384713670223,
+              0.9205626999699306
+            ]
+          }
+        }
+      },
+      "runs": {
+        "random_waves_10cm_2024-08-22-23-23-10": {
+          "compared_s": 148.49734234809875,
+          "lag_s": 0.7,
+          "hotel_W": 19.247061012924558,
+          "energy_measured_Wh": 3.4131646692222533,
+          "energy_predicted_Wh": 3.5490547327870035,
+          "energy_error_pct": 3.9813509377417478,
+          "propulsion_energy_measured_Wh": 2.6192376113247526,
+          "propulsion_energy_predicted_Wh": 2.755127674889503,
+          "propulsion_energy_ratio": 1.0518815333810132,
+          "propulsion_energy_ratio_hotel_minus_2W": 1.0197619372777733,
+          "propulsion_energy_ratio_hotel_plus_2W": 1.0860902834437893,
+          "predicted_share_by_group": {
+            "1-4": 0.8179945083247655,
+            "5-6": 0.08669545300917615,
+            "7-8": 0.09531003866605925
+          },
+          "power_rmse_W": 25.901978239890063,
+          "power_bias_W": 3.282037277831192,
+          "pearson_r": 0.9496166038805898,
+          "measured_power_max_W": 296.7274244424433,
+          "measured_above_predicted_max_s": 0.0,
+          "segment_ratio_range": [
+            0.9300531076313073,
+            1.1315211130802816
+          ]
+        },
+        "random_waves_10cm_2024-08-22-23-27-49": {
+          "compared_s": 180.586492061615,
+          "lag_s": 0.7,
+          "hotel_W": 19.247061012924558,
+          "energy_measured_Wh": 4.057200969315511,
+          "energy_predicted_Wh": 4.203810038632561,
+          "energy_error_pct": 3.6135520627607463,
+          "propulsion_energy_measured_Wh": 3.0917122940877557,
+          "propulsion_energy_predicted_Wh": 3.2383213634048054,
+          "propulsion_energy_ratio": 1.0474200233952584,
+          "propulsion_energy_ratio_hotel_minus_2W": 1.0144995888552464,
+          "propulsion_energy_ratio_hotel_plus_2W": 1.082548644622078,
+          "predicted_share_by_group": {
+            "1-4": 0.8371180649994107,
+            "5-6": 0.07771273715977112,
+            "7-8": 0.08516919784081838
+          },
+          "power_rmse_W": 28.361417213561054,
+          "power_bias_W": 2.935566969210433,
+          "pearson_r": 0.9409743686526926,
+          "measured_power_max_W": 309.4501605570995,
+          "measured_above_predicted_max_s": 0.0,
+          "segment_ratio_range": [
+            0.9635933088496519,
+            1.0748303893827078
+          ]
+        },
+        "random_waves_10cm_2024-08-22-23-47-10": {
+          "compared_s": 168.51227164268494,
+          "lag_s": 0.9,
+          "hotel_W": 18.440399596690053,
+          "energy_measured_Wh": 7.946986384483816,
+          "energy_predicted_Wh": 8.467033313867633,
+          "energy_error_pct": 6.543951432950588,
+          "propulsion_energy_measured_Wh": 7.08381037725129,
+          "propulsion_energy_predicted_Wh": 7.603857306635107,
+          "propulsion_energy_ratio": 1.073413445827669,
+          "propulsion_energy_ratio_hotel_minus_2W": 1.0594125057773724,
+          "propulsion_energy_ratio_hotel_plus_2W": 1.0877894081729516,
+          "predicted_share_by_group": {
+            "1-4": 0.9320112152968411,
+            "5-6": 0.030391457697902285,
+            "7-8": 0.037597327005262214
+          },
+          "power_rmse_W": 41.65269950525144,
+          "power_bias_W": 11.071842903796973,
+          "pearson_r": 0.9867954051598758,
+          "measured_power_max_W": 655.2872865457823,
+          "measured_above_predicted_max_s": 0.0,
+          "segment_ratio_range": [
+            1.0148206006320684,
+            1.20035702818505
+          ]
+        },
+        "random_waves_10cm_2024-08-22-23-53-14": {
+          "compared_s": 169.19868755340576,
+          "lag_s": 0.8,
+          "hotel_W": 18.440399596690053,
+          "energy_measured_Wh": 7.509992399009449,
+          "energy_predicted_Wh": 7.44821382282247,
+          "energy_error_pct": -0.8226183583771377,
+          "propulsion_energy_measured_Wh": 6.643300340753807,
+          "propulsion_energy_predicted_Wh": 6.581521764566828,
+          "propulsion_energy_ratio": 0.9907006197193895,
+          "propulsion_energy_ratio_hotel_minus_2W": 0.9768782960488528,
+          "propulsion_energy_ratio_hotel_plus_2W": 1.0049197149943454,
+          "predicted_share_by_group": {
+            "1-4": 0.9001436346518267,
+            "5-6": 0.04397525395658992,
+            "7-8": 0.055881111391587954
+          },
+          "power_rmse_W": 62.74804755927884,
+          "power_bias_W": -1.3112098256337303,
+          "pearson_r": 0.9574919009783919,
+          "measured_power_max_W": 917.7206981619462,
+          "measured_above_predicted_max_s": 7.21042013168335,
+          "segment_ratio_range": [
+            0.857265039570992,
+            1.1403724496482741
+          ]
+        },
+        "waves_30cm_regular_optimal": {
+          "compared_s": 65.88822627067566,
+          "lag_s": 0.4,
+          "hotel_W": 19.247061012924558,
+          "energy_measured_Wh": 1.0013645837207816,
+          "energy_predicted_Wh": 1.068457497365057,
+          "energy_error_pct": 6.7001484509245754,
+          "propulsion_energy_measured_Wh": 0.6490993862027057,
+          "propulsion_energy_predicted_Wh": 0.716192299846981,
+          "propulsion_energy_ratio": 1.1033630828659002,
+          "propulsion_energy_ratio_hotel_minus_2W": 1.0444628373679687,
+          "propulsion_energy_ratio_hotel_plus_2W": 1.169303447273243,
+          "predicted_share_by_group": {
+            "1-4": 0.857539527021243,
+            "5-6": 0.09060324448684456,
+            "7-8": 0.05185722849191203
+          },
+          "power_rmse_W": 8.949187818090948,
+          "power_bias_W": 3.673845816806226,
+          "pearson_r": 0.7508871008531152,
+          "measured_power_max_W": 106.46699621963997,
+          "measured_above_predicted_max_s": 0.0,
+          "segment_ratio_range": [
+            0.978631242986726,
+            1.225685311347173
+          ]
+        }
+      }
+    },
+    "ch15_16": {
+      "summary": {
+        "compared_s": 732.6830198764801,
+        "energy_measured_Wh": 23.928709005751813,
+        "energy_predicted_Wh": 23.34814734029654,
+        "propulsion_energy_ratio_pooled": 0.9769121721587757,
+        "bootstrap": {
+          "segments": 31,
+          "ci95_segments": [
+            0.9292868292598312,
+            1.0119230418037095
+          ],
+          "ci95_two_stage": [
+            0.9205050654118417,
+            1.0223824692965742
+          ]
+        },
+        "propulsion_energy_ratio_runs": [
+          0.9377843140290878,
+          1.0250862078501892
+        ],
+        "propulsion_energy_ratio_leave_one_run_out": [
+          0.9536370929011718,
+          0.9943616860514664
+        ],
+        "propulsion_energy_ratio_runs_hotel_shift": [
+          0.9265540644568473,
+          1.0369371220766066
+        ],
+        "sensitivity": {
+          "lag_0.0s": 1.0114085571562017,
+          "lag_0.4s": 0.9925550244694659,
+          "lag_0.8s": 0.9765919079525052,
+          "lag_1.2s": 0.9593320708720252,
+          "voltage_drop": 0.9665553927861608,
+          "guard_0s": 0.9750550550812819,
+          "guard_2s": 0.9788611709698402,
+          "hotel_minus_2W": 0.9613503647402727,
+          "hotel_plus_2W": 0.9929860810364386,
+          "hotel_settled_3s_lights_pooled": 0.9742597476791214
+        },
+        "command_level_split": {
+          "high_commands": {
+            "propulsion_measured_Wh": 13.89468580847121,
+            "propulsion_energy_ratio": 1.0418268162765096
+          },
+          "other": {
+            "propulsion_measured_Wh": 11.251103975124446,
+            "propulsion_energy_ratio": 0.89674505376943
+          }
+        },
+        "group_gains": {
+          "all": {
+            "1-4": 0.9509136240168761,
+            "5-6": 1.1051886680258494,
+            "7-8": 1.2685003420587662
+          },
+          "leave_one_run_out": {
+            "1-4": [
+              0.9165007254761396,
+              0.9838386728249154
+            ],
+            "5-6": [
+              0.9564979286643249,
+              1.248224822208365
+            ],
+            "7-8": [
+              1.1832173957974579,
+              1.3131409273956982
+            ]
+          }
+        }
+      },
+      "runs": {
+        "random_waves_10cm_2024-08-22-23-23-10": {
+          "compared_s": 148.49734234809875,
+          "lag_s": 0.7,
+          "hotel_W": -6.628138987068933,
+          "energy_measured_Wh": 3.4131646692222533,
+          "energy_predicted_Wh": 3.2743854883882237,
+          "energy_error_pct": -4.065997227893861,
+          "propulsion_energy_measured_Wh": 3.6865705093037966,
+          "propulsion_energy_predicted_Wh": 3.547791328469767,
+          "propulsion_energy_ratio": 0.9623554790329406,
+          "propulsion_energy_ratio_hotel_minus_2W": 0.9412911510950559,
+          "propulsion_energy_ratio_hotel_plus_2W": 0.9843841472841245,
+          "predicted_share_by_group": {
+            "1-4": 0.6352344597350515,
+            "5-6": 0.06732556110499527,
+            "7-8": 0.2974399791599424
+          },
+          "power_rmse_W": 26.824685301996947,
+          "power_bias_W": -3.3766989991705474,
+          "pearson_r": 0.9469964422367355,
+          "measured_power_max_W": 296.7274244424433,
+          "measured_above_predicted_max_s": 0.0,
+          "segment_ratio_range": [
+            0.8204651907371099,
+            1.0083039534615377
+          ]
+        },
+        "random_waves_10cm_2024-08-22-23-27-49": {
+          "compared_s": 180.586492061615,
+          "lag_s": 0.7,
+          "hotel_W": -6.628138987068933,
+          "energy_measured_Wh": 4.057200969315511,
+          "energy_predicted_Wh": 3.8980869882534557,
+          "energy_error_pct": -3.9217673037502925,
+          "propulsion_energy_measured_Wh": 4.389687738363179,
+          "propulsion_energy_predicted_Wh": 4.230573757301124,
+          "propulsion_energy_ratio": 0.9637527791164969,
+          "propulsion_energy_ratio_hotel_minus_2W": 0.9422184797223281,
+          "propulsion_energy_ratio_hotel_plus_2W": 0.9862944294792299,
+          "predicted_share_by_group": {
+            "1-4": 0.6407776980371248,
+            "5-6": 0.05948574150700872,
+            "7-8": 0.2997365604558655
+          },
+          "power_rmse_W": 28.940391277487898,
+          "power_bias_W": -3.159528264188526,
+          "pearson_r": 0.939413514416159,
+          "measured_power_max_W": 309.4501605570995,
+          "measured_above_predicted_max_s": 0.0,
+          "segment_ratio_range": [
+            0.8641941543200102,
+            1.0322061794820503
+          ]
+        },
+        "random_waves_10cm_2024-08-22-23-47-10": {
+          "compared_s": 168.51227164268494,
+          "lag_s": 0.9,
+          "hotel_W": -5.222102031385948,
+          "energy_measured_Wh": 7.946986384483816,
+          "energy_predicted_Wh": 8.152478239151751,
+          "energy_error_pct": 2.585783399215958,
+          "propulsion_energy_measured_Wh": 8.191427572277906,
+          "propulsion_energy_predicted_Wh": 8.396919426945841,
+          "propulsion_energy_ratio": 1.0250862078501892,
+          "propulsion_energy_ratio_hotel_minus_2W": 1.0135031154583856,
+          "propulsion_energy_ratio_hotel_plus_2W": 1.0369371220766066,
+          "predicted_share_by_group": {
+            "1-4": 0.8439857439335247,
+            "5-6": 0.027521081949876448,
+            "7-8": 0.1284931741166007
+          },
+          "power_rmse_W": 41.08919068465806,
+          "power_bias_W": 4.354429478547342,
+          "pearson_r": 0.9868291377335117,
+          "measured_power_max_W": 655.2872865457823,
+          "measured_above_predicted_max_s": 0.0,
+          "segment_ratio_range": [
+            0.897778088619316,
+            1.0567300441691152
+          ]
+        },
+        "random_waves_10cm_2024-08-22-23-53-14": {
+          "compared_s": 169.19868755340576,
+          "lag_s": 0.8,
+          "hotel_W": -5.222102031385948,
+          "energy_measured_Wh": 7.509992399009449,
+          "energy_predicted_Wh": 7.027483045691467,
+          "energy_error_pct": -6.424898024951719,
+          "propulsion_energy_measured_Wh": 7.755429290670692,
+          "propulsion_energy_predicted_Wh": 7.27291993735271,
+          "propulsion_energy_ratio": 0.9377843140290878,
+          "propulsion_energy_ratio_hotel_minus_2W": 0.9265540644568473,
+          "propulsion_energy_ratio_hotel_plus_2W": 0.9492901349421017,
+          "predicted_share_by_group": {
+            "1-4": 0.8145717227369473,
+            "5-6": 0.03979475829662416,
+            "7-8": 0.1456335189664323
+          },
+          "power_rmse_W": 63.52138595788256,
+          "power_bias_W": -10.267078875607504,
+          "pearson_r": 0.9575280193134518,
+          "measured_power_max_W": 917.7206981619462,
+          "measured_above_predicted_max_s": 7.21042013168335,
+          "segment_ratio_range": [
+            0.8140622989672687,
+            1.0335019645956858
+          ]
+        },
+        "waves_30cm_regular_optimal": {
+          "compared_s": 65.88822627067566,
+          "lag_s": 0.4,
+          "hotel_W": -6.628138987068933,
+          "energy_measured_Wh": 1.0013645837207816,
+          "energy_predicted_Wh": 0.9957135788116411,
+          "energy_error_pct": -0.564330414816849,
+          "propulsion_energy_measured_Wh": 1.122674672980083,
+          "propulsion_energy_predicted_Wh": 1.1170236680709424,
+          "propulsion_energy_ratio": 0.9949664804549833,
+          "propulsion_energy_ratio_hotel_minus_2W": 0.9635501322827008,
+          "propulsion_energy_ratio_hotel_plus_2W": 1.0285005223517218,
+          "predicted_share_by_group": {
+            "1-4": 0.5498211216309077,
+            "5-6": 0.05809129018250164,
+            "7-8": 0.39208758818658895
+          },
+          "power_rmse_W": 8.566492705236614,
+          "power_bias_W": -0.3002506043189449,
+          "pearson_r": 0.701901334949138,
+          "measured_power_max_W": 106.46699621963997,
+          "measured_above_predicted_max_s": 1.612013578414917,
+          "segment_ratio_range": [
+            0.9288801287512274,
+            1.0766433473649422
+          ]
+        }
+      }
+    }
+  }
+}

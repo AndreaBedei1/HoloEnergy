@@ -1,0 +1,59 @@
+name: package checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.11', '3.12', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install locked development environment
+        run: |
+          python -m pip install uv
+          uv sync --extra dev --locked --python ${{ matrix.python }}
+      - name: Unit tests (no native simulator launch)
+        run: uv run --no-sync pytest -q
+      - name: Lint
+        run: uv run --no-sync ruff check holoenergy examples tools tests experiments
+      - name: Format
+        run: uv run --no-sync ruff format --check holoenergy examples tools tests experiments
+      - name: Reproduce manufacturer import
+        run: |
+          uv run --no-sync python tools/import_t200.py
+          git diff --exit-code -- holoenergy/profiles/thrusters/bluerobotics_t200.json
+      - name: Build wheel and source distribution
+        run: uv build --out-dir dist
+      - name: Verify installed wheel resources and generic profiles
+        shell: bash
+        run: |
+          uv venv wheel-check --python ${{ matrix.python }}
+          # Runtime dependencies (NumPy, PyYAML) at the locked versions, without the project itself.
+          uv export --locked --no-dev --no-emit-project --no-hashes --format requirements-txt -o runtime-requirements.txt
+          uv pip install --python wheel-check -r runtime-requirements.txt
+          # The package itself may only come from the freshly built wheel file (never an index
+          # or a cached wheel of the same version).
+          WHEEL=$(ls dist/holoenergy-*.whl)
+          uv pip install --python wheel-check --no-index --reinstall-package holoenergy "$WHEEL"
+          if [ -f wheel-check/Scripts/python.exe ]; then
+            WHEEL_BIN=wheel-check/Scripts
+          else
+            WHEEL_BIN=wheel-check/bin
+          fi
+          "$WHEEL_BIN/python" -I tools/check_installed_wheel.py
+          "$WHEEL_BIN/holoenergy" profiles
+          "$WHEEL_BIN/holoenergy" validate bluerov2-heavy > /dev/null
+          "$WHEEL_BIN/holoenergy" evidence bluerov2-heavy > /dev/null
+          "$WHEEL_BIN/holoenergy" evidence bluerov2_standard.restrained_inline_load_head_on > /dev/null
+          "$WHEEL_BIN/holoenergy" validate torpedo-remus-like > /dev/null
+          "$WHEEL_BIN/holoenergy" audit-sensors PoseSensor RGBCamera > /dev/null
