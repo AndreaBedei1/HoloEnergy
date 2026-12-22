@@ -66,7 +66,7 @@ python -m pip install -e .
 
 **With HoloOcean (Windows).** HoloOcean 2.3.0 applies 1 % of the drag force its vehicle model
 declares ([details](docs/holoocean_backend.md)). The installer of
-[HoloOcean-Research-Patches](https://github.com/AndreaBedei1/HoloOcean-Research-Patches) builds a
+[HoloOcean-Research-Patches v1.2.0](https://github.com/AndreaBedei1/HoloOcean-Research-Patches/releases/tag/v1.2.0) ([Zenodo archive](https://doi.org/10.5281/zenodo.25521993)) builds a
 corrected copy in a new folder with its own Python environment, leaving any existing installation
 untouched. It needs Git, Python 3.12, Unreal Engine 5.3, Visual Studio 2022 with the C++ desktop
 tools and HoloOcean 2.3.0 access ([HoloOcean installation guide](https://byu-holoocean.github.io/holoocean-docs/v2.3.0/usage/installation.html));
