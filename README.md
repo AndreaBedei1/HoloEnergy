@@ -1,5 +1,7 @@
 # HoloEnergy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25523601.svg)](https://doi.org/10.5281/zenodo.25523601)
+
 [![CI](https://github.com/AndreaBedei1/HoloEnergy/actions/workflows/ci.yml/badge.svg)](https://github.com/AndreaBedei1/HoloEnergy/actions/workflows/ci.yml)
 [![Python 3.10–3.13](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)](pyproject.toml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
@@ -174,7 +176,8 @@ are best used to compare configurations and missions ([verification](docs/verifi
 
 ## Citation and licence
 
-If you use HoloEnergy, please cite the software with its version ([CITATION.cff](CITATION.cff)) and
+If you use HoloEnergy, please cite the software with its version ([CITATION.cff](CITATION.cff); release
+v1.0.0 is archived at Zenodo, [doi:10.5281/zenodo.25523602](https://doi.org/10.5281/zenodo.25523602)) and
 cite [HoloOcean](https://byu-holoocean.github.io/holoocean-docs/v2.3.0/) and
 [DESERT Underwater](https://github.com/signetlabdei/DESERT_Underwater) where you use them.
 
